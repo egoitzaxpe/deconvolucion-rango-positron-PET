@@ -94,7 +94,7 @@
 
 \title{\parbox{0.72\paperwidth}{\centering Deconvolución del rango del positrón en PET con kernels\\ Monte Carlo (PeneloPET): Wiener frente a Richardson-Lucy}}
 \author{\autor}
-\institute{Procesado de Señales $\cdot$ Máster Universitario en Física Biomédica $\cdot$ Universidad Complutense de Madrid}
+\institute{Procesado de Señales $\cdot$ Máster en Física Biomédica $\cdot$ Universidad Complutense de Madrid}
 
 \tikzposterlatexaffectionproofoff
 \begin{document}
@@ -105,19 +105,21 @@
 % ---------------- banda de mensaje clave ----------------
 \block{}{%
   \centering\fontsize{33}{42}\selectfont
-  \textbf{\color{navy}Mensaje clave:} en un medio homogéneo, el rango del positrón \clave{equivale a desenfocar la imagen} con un kernel que calcula PeneloPET.
-  Deshaciendo ese desenfoque, Richardson-Lucy reduce el \emph{spill-over} de \iso{68}{Ga} \clave{del 37\,\% al 1\,\%}.
+  \textbf{\color{navy}Abstract:} en un medio homogéneo, el rango del positrón \clave{equivale a desenfocar la imagen} con un kernel que calcula PeneloPET.
+  Deshaciendo ese desenfoque, Richardson-Lucy reduce el \emph{spill-over} de \iso{68}{Ga} \clave{del 37.6\,\% al 1\,\%}.
   Cerca del aire, un mismo kernel para toda la imagen deja de valer.
 }
 
 \begin{columns}
 % =============================== COLUMNA 1 ===============================
-\column{0.305}
+\column{0.68}
+\begin{subcolumns}
+\subcolumn{0.45}
 \block{1. Introducción y objetivo}{
   \begin{itemize}
-    \item Rango medio del positrón antes de aniquilarse: 0.5 (\iso{18}{F}), 2.6 (\iso{68}{Ga}, PSMA) y 5.4\,mm (\iso{82}{Rb}: perfusión cardiaca) en agua~[4], frente a $\approx$1.5\,mm de resolución del Inveon preclínico~[5].
+    \item Rango medio del positrón antes de aniquilarse: 0.5 (\iso{18}{F}), 2.6 (\iso{68}{Ga}) y 5.4\,mm (\iso{82}{Rb}) en agua~[4], frente a $\approx$1.5\,mm de resolución del Inveon preclínico~[5].
     \item \textbf{Estado del arte:} el rango se corrige dentro de la reconstrucción o deconvolucionando la imagen con Wiener o Richardson-Lucy (RL)~[2], que suponen \textbf{el mismo desenfoque en todo el objeto} (modelo LSI).
-    \item \textbf{Objetivo:} calcular el kernel, validarlo y comparar Wiener y RL en un maniquí tipo NEMA NU4~[5].
+    \item \textbf{Objetivo:} calcular el kernel, validarlo y comparar Wiener y RL en un maniquí tipo NEMA NU4 (\fig{2})~[5].
   \end{itemize}
 }
 \block{2. Modelo de señal y kernel Monte Carlo}{
@@ -126,33 +128,33 @@
   \vspace{-0.9em}
   \begin{itemize}
     \item $f$: actividad real; $g$: imagen medida; $h_{\text{rango}}$: \textbf{mancha que deja un punto} por el rango (PeneloPET~[1], \fig{1}); $h_{\text{det}}$: \textbf{desenfoque del detector}, gaussiana de 1.5\,mm de anchura; $n$: ruido de Poisson.
-    \item \textbf{Modo rápido:} desplazamiento sorteado de tablas de agua; \textbf{transporte completo:} cada positrón seguido por el material real.
-    \item Se pierden los detalles menores de 0.43 (\iso{18}{F}), \clave{2.9} (\iso{68}{Ga}) y \clave{6.9\,mm} (\iso{82}{Rb}); el detector solo, 1.9\,mm.
+    \item \textbf{Modo rápido (cálculo):} desplazamiento sorteado de tablas de agua. \textbf{Transporte completo:} cada positrón seguido por el material real.
+    \item Se pierden los detalles menores de 0.43 (\iso{18}{F}), \clave{2.9} (\iso{68}{Ga}) y \clave{6.9\,mm} (\iso{82}{Rb}); el detector solo, pierde los menores a 1.9\,mm.
   \end{itemize}
   \vspace{0.3em}
   \includegraphics[width=\linewidth]{figs/fig1_psf.pdf}
-  \pie{\fig{1} Kernel del rango en agua; discontinua: transporte completo.}
+  \pie{\fig{1} Kernel del rango en agua. Línea discontinua: transporte completo.}
 }
 \block{3. Validación del modelo}{
   \begin{itemize}
     \item Maniquí de 30\,mm (\textbf{$A$ = actividad relativa}): fondo $A{=}1$, varillas de 1--5\,mm con $A{=}4$ y cámaras frías ($A{=}0$) de agua y aire.
     \item Convolucionar el mapa real de átomos con el kernel \clave{reproduce la imagen de PeneloPET salvo ruido}.
-    \item Modo rápido y transporte completo dan el mismo rango medio (2.62 y 2.63\,mm).
+    \item Modo rápido y transporte completo dan el mismo rango medio (2.62 y 2.63\,mm) (para \iso{68}{Ga} en agua).
   \end{itemize}
 }
 
 % =============================== COLUMNA 2 ===============================
-\column{0.375}
+\subcolumn{0.55}
 \block{4. Algoritmos de deconvolución}{
   \begin{minipage}[t]{0.47\linewidth}
     \textbf{\color{navy}Wiener} (Fourier)
     \[ \hat F(\mathbf u)=\frac{G(\mathbf u)\,H^{*}(\mathbf u)}{|H(\mathbf u)|^{2}+K} \]
-    Lineal; no garantiza positividad.
+    Lineal, no garantiza positividad.
   \end{minipage}\hfill
   \begin{minipage}[t]{0.49\linewidth}
     \textbf{\color{ucmred}Richardson-Lucy} (Poisson)
     \[ f^{(k+1)}=f^{(k)}\Big[\Big(\frac{g}{f^{(k)}*h}\Big)\star h\Big] \]
-    $\equiv$ MLEM: positiva; semiconvergencia.
+    $\equiv$ MLEM: positiva, semiconvergencia.
   \end{minipage}
 }
 \block{5. Resultados: \iso{68}{Ga} con detector y $2\cdot10^{6}$ cuentas}{
@@ -173,7 +175,7 @@
   \end{tikzpicture}\par}
   \vspace{0.8em}
   \includegraphics[width=\linewidth]{figs/fig2_ga68.pdf}
-  \pie{\fig{2} \textbf{Escenario realista} (detector y ruido), modo rápido: todo se comporta como agua. (e) Perfil horizontal por las varillas (línea discontinua de a); (f) error (RMSE) y ruido de RL según la iteración.}
+  \pie{\fig{2} \textbf{Escenario realista} (detector y ruido), modo rápido: todo se comporta como agua. (e) Perfil horizontal por las varillas (línea discontinua de a). (f) Error (RMSE) y ruido de RL según la iteración.}
   \vspace{0.4em}
   \begin{itemize}
     \item RL recupera las varillas $\geq$\,2\,mm y \clave{vacía las cámaras frías} (SOR 37.6 $\rightarrow$ 1.0\,\%).
@@ -192,40 +194,47 @@
     RL $k{=}212$ & 0.72 & \textbf{0.309} & 1.22 & \textbf{1.0} & 10.8 \\
     \bottomrule
   \end{tabular}\par}
-  \pie{\textbf{Tabla 1} Ideal: SSIM\,=\,1 (parecido), RMSE\,=\,0 (error), RC\,=\,1 (contraste), SOR\,=\,0 (actividad en cámara fría); \%STD: ruido del fondo.}
+  \pie{\textbf{Tabla 1} Ideal: SSIM\,=\,1 (parecido), RMSE\,=\,0 (error), RC\,=\,1 (contraste), SOR\,=\,0 (actividad en cámara fría). \%STD: ruido del fondo.}
 
 }
 
+\end{subcolumns}
+\block[bodyinnersep=2mm]{}{%
+  {\fontsize{15}{18}\selectfont\color{pizarra}
+  \begin{minipage}[t]{0.49\linewidth}\vspace{0pt}
+    \noindent [1] España \emph{et al.}, Phys.\ Med.\ Biol.\ 54, 1723 (2009).\par
+    \noindent [2] Richardson, JOSA 62, 55 (1972); Lucy, AJ 79, 745 (1974).\par
+    \noindent [3] Herraiz \emph{et al.}, Appl.\ Sci.\ 11, 266 (2021).\par
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.49\linewidth}\vspace{0pt}
+    \noindent [4] Conti y Eriksson, EJNMMI Phys.\ 3, 8 (2016).\par
+    \noindent [5] NEMA NU 4-2008; Constantinescu y Mukherjee, Phys.\ Med.\ Biol.\ 54, 2885 (2009).\par
+  \end{minipage}\par\vspace*{9mm}}
+}
 % =============================== COLUMNA 3 ===============================
 \column{0.32}
 \block{6. Análisis cuantitativo}{
   \includegraphics[width=\linewidth]{figs/fig3_metricas.pdf}
-  \pie{\fig{3} (a) Escenario realista; (b, c) \textbf{solo rango} (sin detector ni ruido), tres isótopos.}
+  \pie{\fig{3} (a) Escenario realista; (b, c) teniendo en cuenta \textbf{solo rango} (sin detector ni ruido).}
   \begin{itemize}
-    \item Sin detector, el SOR del \iso{68}{Ga} es 34\,\%: \clave{el detector solo añade $\sim$4 puntos}; domina el rango. \iso{82}{Rb}: SOR 81 $\rightarrow$ 13\,\%.
-    \item RL mejora la imagen iteración a iteración, pero acumula ruido: parar pronto ($k{=}20$) da la imagen más suave y el mejor SSIM (Fig.~3c); seguir ($k{\approx}110$--$210$) recupera más contraste (Fig.~3a).
+    \item Sin detector, el SOR del \iso{68}{Ga} es 34\,\%: \clave{el detector solo añade 3.7 puntos} $\Rightarrow$ domina el rango. \iso{82}{Rb}: SOR 81 $\rightarrow$ 13\,\%.
+    \item RL mejora la imagen iteración a iteración, pero acumula ruido: parar pronto ($k{=}20$) da la imagen más suave y el mejor SSIM (Fig.~3c), mientras que seguir ($k=212$) recupera más contraste (Fig.~3a).
   \end{itemize}
 }
-\block{7. Más allá del modelo LSI: interfaces}{
+\block{7. Más allá del modelo LSI: interfases}{
   \includegraphics[width=\linewidth]{figs/fig4_transporte.pdf}
   \pie{\fig{4} \iso{68}{Ga} sin corregir, \textbf{solo rango}: kernel de agua frente a transporte completo.}
   \vspace{0.2em}
-  Los positrones \clave{cruzan el aire y se aniquilan en la pared de enfrente}: el aire queda vacío (SOR 0\,\%), aunque el kernel de agua supone 33.7\,\%. Corrigiendo con él, Wiener deja \textbf{el aire} en \clave{$-57$\,\%}.
+  Los positrones \clave{cruzan el aire y se aniquilan en la pared de enfrente}: el aire queda vacío (SOR 0\,\%), aunque el kernel de agua supone 33.7\,\%. Corrigiendo con él, Wiener deja \textbf{el aire} en \clave{$-57$\,\%} (supone que todo el medio está formado por agua).
 }
 \block{8. Conclusiones}{
   \begin{itemize}
     \item En este maniquí simulado, RL supera a Wiener: sin valores negativos y SOR $\approx$\,1\,\%.
-    \item Corregir el rango compensa en \iso{68}{Ga} y \iso{82}{Rb}; en \iso{18}{F} domina el detector.
+    \item Corregir el rango compensa en \iso{68}{Ga} y \iso{82}{Rb}. En \iso{18}{F} domina el detector.
     \item Cerca del aire (pulmón, bordes) hará falta \textbf{un kernel según el tejido} (del TAC) o redes neuronales~[3].
     \item \textbf{Limitaciones:} maniquí 2D simulado, sin reconstrucción y con parámetros elegidos conociendo la verdad.
   \end{itemize}
-  \vspace{0.2em}
-  {\fontsize{18}{22}\selectfont\color{pizarra}
-  [1] España \emph{et al.}, Phys.\ Med.\ Biol.\ 54, 1723 (2009).
-  [2] Richardson, JOSA 62, 55 (1972); Lucy, AJ 79, 745 (1974).
-  [3] Herraiz \emph{et al.}, Appl.\ Sci.\ 11, 266 (2021).
-  [4] Conti y Eriksson, EJNMMI Phys.\ 3, 8 (2016).
-  [5] NEMA NU 4-2008; Constantinescu y Mukherjee, Phys.\ Med.\ Biol.\ 54, 2885 (2009).\par}
 }
+
 \end{columns}
 \end{document}
