@@ -1,0 +1,1464 @@
+
+ ------------------------------------------------------------------
+ PPPPP   EEEEEE  N    N  EEEEEE L      OOOOOO PPPPP  EEEEEE TTTTTTT
+ P    P  E       NN   N  E      L      0    0 P    P E         T   
+ P    P  E       N N  N  E      L      0    0 P    P E         T   
+ PPPPP   EEEE    N  N N  EEEEE  L      0    0 PPPPP  EEEEE     T   
+ P       E       N   NN  E      L      0    0 P      E         T   
+ P       EEEEEE  N    N  EEEEEE LLLLLL 000000 P      EEEEEE    T   
+ ------------------------------------------------------------------
+                    VERSION 3.0
+ ------------------------------------------------------------------
+
+ WORKING DIRECTORY: fan_Rb82/
+
+ --> GENERAL SIMULATION PARAMETERS. READING main.inp FILE...
+
+                           RANDOM SEEDS:     12345      54321
+                  REAL TIME TO SIMULATE:     1.00 SEC
+                        FRAME & TIME [SEC]:   1     1.00
+                        READ ALIGNMENTS:F
+                READ COINCIDENCE MATRIX:F
+                     READ MODULE MATRIX:F
+         MAXIMUM NUMBER OF INTERACTIONS: 1000
+                         POSITRON RANGE:T
+                      NON-COLLINERARITY:T
+                 START ANGULAR POSITION:     0.00
+                   END ANGULAR POSITION:     0.00
+    NUMBER OF SCANNER ANGULAR POSITIONS:      1
+                         TIME PER CYCLE:     1.00
+          SECONDARY PARTICLE SIMULATION:F
+               RANGE PROFILE SIMULATION:F
+                          ENERGY WINDOW:  425000.00 -   650000.00 eV
+                COINCIDENCE TIME WINDOW:     4.50 ns
+                              DEAD_TIME:     0.10 ns
+                       INTEGRATION TIME:    80.00 ns
+                              DEAD_TIME:     0.10 ns
+                    WRITE BUFFER OUTPUT:F
+              WRITE LIST SINGLES OUTPUT:F
+         WRITE LIST COINCIDENCES OUTPUT:F
+                            WRITE IMAGE:T
+                              X Y Z VOXELS:  220  220   31
+                  TRANSAXIAL AND AXIAL FOV:     4.40     3.10  CM
+                           WRITE POINTS:F
+                         VERBOSE OPTION:T
+              GET RID MULTICOINCIDENCES:T
+
+ --> SCANNER PARATEMERS (file=scanner.inp)...
+
+                        DETECTOR NUMBER:    6
+       DETECTORS IN COINCIDENCE BY RING:    3
+                                    FROM    2  TO    4
+               DETECTOR ANGLE [DEGREES]:    60.00
+                            RING NUMBER:    2
+                          RING GAP [cm]:     0.62
+                        CRYSTAL COLUMNS:   13
+                           CRYSTAL ROWS:   13
+                           LAYER NUMBER:    2
+                                  LAYER: 0
+                                  MATERIAL:   13
+                               LENGTH [cm]:     0.70
+              ENERGY RESOLUTION AT 511 KEV:18.00 %
+                            RISE TIME [ns]:     1.00
+                            FALL TIME [ns]:    40.00
+                         TIMING RESOLUTION:     0.01 NS
+                                  LAYER: 1
+                                  MATERIAL:    6
+                               LENGTH [cm]:     0.80
+              ENERGY RESOLUTION AT 511 KEV:33.00 %
+                            RISE TIME [ns]:    10.00
+                            FALL TIME [ns]:    60.00
+                         TIMING RESOLUTION:     0.01 NS
+                  TRANSAXIAL PITCH [cm]:     0.15
+                       AXIAL PITCH [cm]:     0.15
+               REFLECTOR THICKNESS [cm]:     0.01
+                    DETECTOR RADIO [cm]:     2.00
+                AXIAL FIEL OF VIEW [cm]:     4.65
+           TOTAL NUMBER OF LORS BY RING:   1028196
+                   TOTAL NUMBER OF LORS:   4112784
+ !
+                       NUMBER OF MATERIALS:            3
+
+ --> MATERIAL DEFINITION...
+
+                             MATERIAL FILE:../mat/lyso_0.9.mat 
+                             MATERIAL FILE:../mat/gso.mat      
+                             MATERIAL FILE:../mat/water.mat    
+
+
+ --> READING FILE WITH SOURCE PARAMETERS(source.inp)...
+
+                     READ SOURCE NUMBER:    1
+                                      TYPE:  C
+          CONCENTRATION UNITS FOR ACTIVITY:T
+                             SOURCE VOLUME:    21.21          CC
+                                  ACTIVITY:   12723450.25 BECQUERELS
+                                   ISOTOPE:    7
+               MATERIAL CONTAINING ISOTOPE:    1
+                                  X CENTER:     0.00 centimeters
+                                  Y CENTER:     0.00 centimeters
+                                  Z CENTER:     0.00 centimeters
+                            INTERNAL RADIO:     0.00 centimeters
+                            EXTERNAL RADIO:     1.50 centimeters
+                                    HEIGHT:     3.00 centimeters
+                           PHI INCLINATION:     0.00       [DEG]
+                         THETA INCLINATION:     0.00       [DEG]
+                             DIRECTION PHI:     0.00 [DEG]
+                           DIRECTION THETA:     0.00 [DEG]
+                             INITIAL THETA:     0.00 [DEG]
+                               FINAL THETA:   180.00 [DEG]
+                     READ SOURCE NUMBER:    2
+                                      TYPE:  C
+          CONCENTRATION UNITS FOR ACTIVITY:T
+                             SOURCE VOLUME:     0.02          CC
+                                  ACTIVITY:      42411.50 BECQUERELS
+                                   ISOTOPE:    7
+               MATERIAL CONTAINING ISOTOPE:    1
+                                  X CENTER:    -1.10 centimeters
+                                  Y CENTER:    -0.50 centimeters
+                                  Z CENTER:     0.00 centimeters
+                            INTERNAL RADIO:     0.00 centimeters
+                            EXTERNAL RADIO:     0.05 centimeters
+                                    HEIGHT:     3.00 centimeters
+                           PHI INCLINATION:     0.00       [DEG]
+                         THETA INCLINATION:     0.00       [DEG]
+                             DIRECTION PHI:     0.00 [DEG]
+                           DIRECTION THETA:     0.00 [DEG]
+                             INITIAL THETA:     0.00 [DEG]
+                               FINAL THETA:   180.00 [DEG]
+                     READ SOURCE NUMBER:    3
+                                      TYPE:  C
+          CONCENTRATION UNITS FOR ACTIVITY:T
+                             SOURCE VOLUME:     0.09          CC
+                                  ACTIVITY:     169646.00 BECQUERELS
+                                   ISOTOPE:    7
+               MATERIAL CONTAINING ISOTOPE:    1
+                                  X CENTER:    -0.75 centimeters
+                                  Y CENTER:    -0.50 centimeters
+                                  Z CENTER:     0.00 centimeters
+                            INTERNAL RADIO:     0.00 centimeters
+                            EXTERNAL RADIO:     0.10 centimeters
+                                    HEIGHT:     3.00 centimeters
+                           PHI INCLINATION:     0.00       [DEG]
+                         THETA INCLINATION:     0.00       [DEG]
+                             DIRECTION PHI:     0.00 [DEG]
+                           DIRECTION THETA:     0.00 [DEG]
+                             INITIAL THETA:     0.00 [DEG]
+                               FINAL THETA:   180.00 [DEG]
+                     READ SOURCE NUMBER:    4
+                                      TYPE:  C
+          CONCENTRATION UNITS FOR ACTIVITY:T
+                             SOURCE VOLUME:     0.21          CC
+                                  ACTIVITY:     381703.51 BECQUERELS
+                                   ISOTOPE:    7
+               MATERIAL CONTAINING ISOTOPE:    1
+                                  X CENTER:    -0.30 centimeters
+                                  Y CENTER:    -0.50 centimeters
+                                  Z CENTER:     0.00 centimeters
+                            INTERNAL RADIO:     0.00 centimeters
+                            EXTERNAL RADIO:     0.15 centimeters
+                                    HEIGHT:     3.00 centimeters
+                           PHI INCLINATION:     0.00       [DEG]
+                         THETA INCLINATION:     0.00       [DEG]
+                             DIRECTION PHI:     0.00 [DEG]
+                           DIRECTION THETA:     0.00 [DEG]
+                             INITIAL THETA:     0.00 [DEG]
+                               FINAL THETA:   180.00 [DEG]
+                     READ SOURCE NUMBER:    5
+                                      TYPE:  C
+          CONCENTRATION UNITS FOR ACTIVITY:T
+                             SOURCE VOLUME:     0.38          CC
+                                  ACTIVITY:     678584.01 BECQUERELS
+                                   ISOTOPE:    7
+               MATERIAL CONTAINING ISOTOPE:    1
+                                  X CENTER:     0.25 centimeters
+                                  Y CENTER:    -0.50 centimeters
+                                  Z CENTER:     0.00 centimeters
+                            INTERNAL RADIO:     0.00 centimeters
+                            EXTERNAL RADIO:     0.20 centimeters
+                                    HEIGHT:     3.00 centimeters
+                           PHI INCLINATION:     0.00       [DEG]
+                         THETA INCLINATION:     0.00       [DEG]
+                             DIRECTION PHI:     0.00 [DEG]
+                           DIRECTION THETA:     0.00 [DEG]
+                             INITIAL THETA:     0.00 [DEG]
+                               FINAL THETA:   180.00 [DEG]
+                     READ SOURCE NUMBER:    6
+                                      TYPE:  C
+          CONCENTRATION UNITS FOR ACTIVITY:T
+                             SOURCE VOLUME:     0.59          CC
+                                  ACTIVITY:    1060287.52 BECQUERELS
+                                   ISOTOPE:    7
+               MATERIAL CONTAINING ISOTOPE:    1
+                                  X CENTER:     0.90 centimeters
+                                  Y CENTER:    -0.50 centimeters
+                                  Z CENTER:     0.00 centimeters
+                            INTERNAL RADIO:     0.00 centimeters
+                            EXTERNAL RADIO:     0.25 centimeters
+                                    HEIGHT:     3.00 centimeters
+                           PHI INCLINATION:     0.00       [DEG]
+                         THETA INCLINATION:     0.00       [DEG]
+                             DIRECTION PHI:     0.00 [DEG]
+                           DIRECTION THETA:     0.00 [DEG]
+                             INITIAL THETA:     0.00 [DEG]
+                               FINAL THETA:   180.00 [DEG]
+ READING COLD REGION
+ READING COLD REGION
+                            TOTAL ACTIVITY:   15056082.79 BECQUERELS
+ -------------- NSOURCES =            6
+ SOURCE FILE HAS BEEN READ
+
+ --> ISOTOPE DEFINITION. READING FILE isotope.inp...
+
+ READING INFORMATION FOR ISOTOPE:           7
+                          ATOMIC MASS Z:   37
+                           ISOTOPE NAME:Rb82   
+                      LIST OF PARTICLES:
+                                   CASCADE:    1
+                                      TYPE:   B+
+                    INITIAL OR MEAN ENERGY: 511000.00000 eV
+                   FRACTION(CASCADE/TOTAL):      0.81760      0.81760
+                                   CASCADE:    2
+                                      TYPE:   B+
+                    INITIAL OR MEAN ENERGY: 511000.00000 eV
+                   FRACTION(CASCADE/TOTAL):      0.13130      0.13130
+                                      TYPE:   G 
+                    INITIAL OR MEAN ENERGY: 776200.00000 eV
+                   FRACTION(CASCADE/TOTAL):      0.13130      0.13130
+                                   CASCADE:    3
+                                      TYPE:   G 
+                    INITIAL OR MEAN ENERGY:1395100.00000 eV
+                   FRACTION(CASCADE/TOTAL):      0.05110      0.00530
+                                      TYPE:   G 
+                    INITIAL OR MEAN ENERGY: 776200.00000 eV
+                   FRACTION(CASCADE/TOTAL):      0.05110      0.01950
+                                      TYPE:   G 
+                    INITIAL OR MEAN ENERGY: 698370.00000 eV
+                   FRACTION(CASCADE/TOTAL):      0.05110      0.00149
+
+ THE MAXIMUM ENERGY IS:   1395100.0000000000       eV
+
+ --> CREATING PENELOPE CROSS SECTION DATABASE... 
+
+ --> READING POSITRON RANGE FILE (rangefile.inp)...
+ NUMBER OF BETA SPECTRA:           0
+
+ ---------------------------------------------
+ |            START SIMULATION               |
+ ---------------------------------------------
+
+ANGLE:     0.00 DEG
+
+TIME [SEC]:          0.006 DECAYS:         100000 BUFFER STATUS:   8.36 %
+TIME [SEC]:          0.009 DECAYS:         150000 BUFFER STATUS:  12.56 %
+TIME [SEC]:          0.012 DECAYS:         200000 BUFFER STATUS:  16.75 %
+TIME [SEC]:          0.016 DECAYS:         250000 BUFFER STATUS:  20.94 %
+TIME [SEC]:          0.019 DECAYS:         300000 BUFFER STATUS:  25.13 %
+TIME [SEC]:          0.022 DECAYS:         350000 BUFFER STATUS:  29.34 %
+TIME [SEC]:          0.025 DECAYS:         400000 BUFFER STATUS:  33.52 %
+TIME [SEC]:          0.028 DECAYS:         450000 BUFFER STATUS:  37.71 %
+TIME [SEC]:          0.031 DECAYS:         500000 BUFFER STATUS:  41.90 %
+TIME [SEC]:          0.034 DECAYS:         550000 BUFFER STATUS:  46.10 %
+TIME [SEC]:          0.037 DECAYS:         600000 BUFFER STATUS:  50.30 %
+TIME [SEC]:          0.041 DECAYS:         650000 BUFFER STATUS:  54.48 %
+TIME [SEC]:          0.044 DECAYS:         700000 BUFFER STATUS:  58.67 %
+TIME [SEC]:          0.047 DECAYS:         750000 BUFFER STATUS:  62.86 %
+TIME [SEC]:          0.050 DECAYS:         800000 BUFFER STATUS:  67.03 %
+TIME [SEC]:          0.053 DECAYS:         850000 BUFFER STATUS:  71.21 %
+TIME [SEC]:          0.056 DECAYS:         900000 BUFFER STATUS:  75.40 %
+TIME [SEC]:          0.059 DECAYS:         950000 BUFFER STATUS:  79.58 %
+TIME [SEC]:          0.062 DECAYS:        1000000 BUFFER STATUS:  83.76 %
+TIME [SEC]:          0.066 DECAYS:        1050000 BUFFER STATUS:  87.95 %
+TIME [SEC]:          0.069 DECAYS:        1100000 BUFFER STATUS:  92.15 %
+TIME [SEC]:          0.072 DECAYS:        1150000 BUFFER STATUS:  96.33 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990001
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS        1126220
+
+->             SINGLES:         779527
+          SINGLES RATE: 10479828.33 SINGLES/SEC
+            EFFICIENCY:                   34.61 %
+  TRIGGERS   SING/TRIG:         779541        1.00
+   COINCIDENCE SINGLES:         119377
+           ENERGY LOST:         131930 --      110.52 %
+               PILE-UP:          10756 --        9.01 %
+                GAMMAS:              0 --        0.00 %
+
+->        COINCIDENCES:          28359
+     COINCIDENCIE RATE:   381253.57 COINC/SEC
+            EFFICIENCY:                    2.52 %
+                 TRUES:          20324 --       71.67 %
+               RANDOMS:           3908 --       13.78 %
+               SCATTER:           2091 --        7.37 %
+               PILE-UP:           1987 --        7.01 %
+            SELF-COINC:             49 --        0.17 %
+                   NEC:      210962.85
+
+            COINC/SING:   0.0364
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  7.43835657688412533E-002
+ FRAME:           1  FRAME TIME [SEC]=  7.43835657688412533E-002
+ WRITING log.dat FILE
+ WRITING OUTPUT FILES IN fan_Rb82/
+ WRITING FILE histo_row.dat
+ WRITING FILE histo_row_row.dat
+ WRITING FILE histo_bodyscatt.dat
+ WRITING FILE histo_scatter.dat
+ WRITING FILE image.raw
+ fan_Rb82/image_decay.raw                                                                                                                                                                                                                                                220         220          31
+         220         220          31
+ fan_Rb82/image_decay.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_decay.raw                                                                            
+
+         220         220          31
+ fan_Rb82/image_emiss.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_emiss.raw                                                                            
+
+         220         220          31
+ fan_Rb82/image_detec.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_detec.raw                                                                            
+
+         220         220          31
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.075 DECAYS:        1200000 BUFFER STATUS:   0.72 %
+TIME [SEC]:          0.078 DECAYS:        1250000 BUFFER STATUS:   4.90 %
+TIME [SEC]:          0.081 DECAYS:        1300000 BUFFER STATUS:   9.08 %
+TIME [SEC]:          0.084 DECAYS:        1350000 BUFFER STATUS:  13.28 %
+TIME [SEC]:          0.087 DECAYS:        1400000 BUFFER STATUS:  17.47 %
+TIME [SEC]:          0.091 DECAYS:        1450000 BUFFER STATUS:  21.64 %
+TIME [SEC]:          0.094 DECAYS:        1500000 BUFFER STATUS:  25.85 %
+TIME [SEC]:          0.097 DECAYS:        1550000 BUFFER STATUS:  30.03 %
+TIME [SEC]:          0.100 DECAYS:        1600000 BUFFER STATUS:  34.23 %
+TIME [SEC]:          0.103 DECAYS:        1650000 BUFFER STATUS:  38.43 %
+TIME [SEC]:          0.106 DECAYS:        1700000 BUFFER STATUS:  42.62 %
+TIME [SEC]:          0.109 DECAYS:        1750000 BUFFER STATUS:  46.80 %
+TIME [SEC]:          0.119 DECAYS:        1900000 BUFFER STATUS:  59.33 %
+TIME [SEC]:          0.122 DECAYS:        1950000 BUFFER STATUS:  63.52 %
+TIME [SEC]:          0.125 DECAYS:        2000000 BUFFER STATUS:  67.70 %
+TIME [SEC]:          0.128 DECAYS:        2050000 BUFFER STATUS:  71.90 %
+TIME [SEC]:          0.131 DECAYS:        2100000 BUFFER STATUS:  76.08 %
+TIME [SEC]:          0.134 DECAYS:        2150000 BUFFER STATUS:  80.27 %
+TIME [SEC]:          0.137 DECAYS:        2200000 BUFFER STATUS:  84.45 %
+TIME [SEC]:          0.141 DECAYS:        2250000 BUFFER STATUS:  88.65 %
+TIME [SEC]:          0.144 DECAYS:        2300000 BUFFER STATUS:  92.81 %
+TIME [SEC]:          0.147 DECAYS:        2350000 BUFFER STATUS:  96.99 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990007
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS        2252798
+
+->             SINGLES:        1558529
+          SINGLES RATE: 10468301.36 SINGLES/SEC
+            EFFICIENCY:                   34.59 %
+  TRIGGERS   SING/TRIG:        1558564        1.00
+   COINCIDENCE SINGLES:         238688
+           ENERGY LOST:         264052 --      110.63 %
+               PILE-UP:          21474 --        9.00 %
+                GAMMAS:              0 --        0.00 %
+
+->        COINCIDENCES:          57095
+     COINCIDENCIE RATE:   383494.74 COINC/SEC
+            EFFICIENCY:                    2.53 %
+                 TRUES:          40840 --       71.53 %
+               RANDOMS:           7959 --       13.94 %
+               SCATTER:           4211 --        7.38 %
+               PILE-UP:           3990 --        6.99 %
+            SELF-COINC:             95 --        0.17 %
+                   NEC:      211336.73
+
+            COINC/SING:   0.0366
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  0.14888079225749903     
+ FRAME:           1  FRAME TIME [SEC]=  0.14888079225749903     
+ WRITING log.dat FILE
+ WRITING OUTPUT FILES IN fan_Rb82/
+ WRITING FILE histo_row.dat
+ WRITING FILE histo_row_row.dat
+ WRITING FILE histo_bodyscatt.dat
+ WRITING FILE histo_scatter.dat
+ WRITING FILE image.raw
+ fan_Rb82/image_decay.raw                                                                                                                                                                                                                                                220         220          31
+         220         220          31
+ fan_Rb82/image_decay.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_decay.raw                                                                            
+
+         220         220          31
+ fan_Rb82/image_emiss.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_emiss.raw                                                                            
+
+         220         220          31
+ fan_Rb82/image_detec.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_detec.raw                                                                            
+
+         220         220          31
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.150 DECAYS:        2400000 BUFFER STATUS:   1.39 %
+TIME [SEC]:          0.153 DECAYS:        2450000 BUFFER STATUS:   5.59 %
+TIME [SEC]:          0.156 DECAYS:        2500000 BUFFER STATUS:   9.77 %
+TIME [SEC]:          0.159 DECAYS:        2550000 BUFFER STATUS:  13.95 %
+TIME [SEC]:          0.162 DECAYS:        2600000 BUFFER STATUS:  18.14 %
+TIME [SEC]:          0.165 DECAYS:        2650000 BUFFER STATUS:  22.33 %
+TIME [SEC]:          0.172 DECAYS:        2750000 BUFFER STATUS:  30.70 %
+TIME [SEC]:          0.175 DECAYS:        2800000 BUFFER STATUS:  34.91 %
+TIME [SEC]:          0.178 DECAYS:        2850000 BUFFER STATUS:  39.11 %
+TIME [SEC]:          0.181 DECAYS:        2900000 BUFFER STATUS:  43.31 %
+TIME [SEC]:          0.184 DECAYS:        2950000 BUFFER STATUS:  47.48 %
+TIME [SEC]:          0.187 DECAYS:        3000000 BUFFER STATUS:  51.66 %
+TIME [SEC]:          0.190 DECAYS:        3050000 BUFFER STATUS:  55.86 %
+TIME [SEC]:          0.194 DECAYS:        3100000 BUFFER STATUS:  60.06 %
+TIME [SEC]:          0.197 DECAYS:        3150000 BUFFER STATUS:  64.25 %
+TIME [SEC]:          0.200 DECAYS:        3200000 BUFFER STATUS:  68.43 %
+TIME [SEC]:          0.203 DECAYS:        3250000 BUFFER STATUS:  72.62 %
+TIME [SEC]:          0.206 DECAYS:        3300000 BUFFER STATUS:  76.83 %
+TIME [SEC]:          0.209 DECAYS:        3350000 BUFFER STATUS:  81.01 %
+TIME [SEC]:          0.212 DECAYS:        3400000 BUFFER STATUS:  85.21 %
+TIME [SEC]:          0.215 DECAYS:        3450000 BUFFER STATUS:  89.40 %
+TIME [SEC]:          0.219 DECAYS:        3500000 BUFFER STATUS:  93.58 %
+TIME [SEC]:          0.222 DECAYS:        3550000 BUFFER STATUS:  97.79 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990002
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS        3378055
+
+->             SINGLES:        2338207
+          SINGLES RATE: 10473465.98 SINGLES/SEC
+            EFFICIENCY:                   34.61 %
+  TRIGGERS   SING/TRIG:        2338263        1.00
+   COINCIDENCE SINGLES:         357860
+           ENERGY LOST:         396317 --      110.75 %
+               PILE-UP:          32263 --        9.02 %
+                GAMMAS:              0 --        0.00 %
+
+->        COINCIDENCES:          85597
+     COINCIDENCIE RATE:   383412.28 COINC/SEC
+            EFFICIENCY:                    2.53 %
+                 TRUES:          61186 --       71.48 %
+               RANDOMS:          11887 --       13.89 %
+               SCATTER:           6269 --        7.32 %
+               PILE-UP:           6115 --        7.14 %
+            SELF-COINC:            140 --        0.16 %
+                   NEC:      211353.02
+
+            COINC/SING:   0.0366
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  0.22325054604641600     
+ FRAME:           1  FRAME TIME [SEC]=  0.22325054604641600     
+ WRITING log.dat FILE
+ WRITING OUTPUT FILES IN fan_Rb82/
+ WRITING FILE histo_row.dat
+ WRITING FILE histo_row_row.dat
+ WRITING FILE histo_bodyscatt.dat
+ WRITING FILE histo_scatter.dat
+ WRITING FILE image.raw
+ fan_Rb82/image_decay.raw                                                                                                                                                                                                                                                220         220          31
+         220         220          31
+ fan_Rb82/image_decay.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_decay.raw                                                                            
+
+         220         220          31
+ fan_Rb82/image_emiss.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_emiss.raw                                                                            
+
+         220         220          31
+ fan_Rb82/image_detec.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_detec.raw                                                                            
+
+         220         220          31
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.225 DECAYS:        3600000 BUFFER STATUS:   2.17 %
+TIME [SEC]:          0.228 DECAYS:        3650000 BUFFER STATUS:   6.35 %
+TIME [SEC]:          0.231 DECAYS:        3700000 BUFFER STATUS:  10.55 %
+TIME [SEC]:          0.237 DECAYS:        3800000 BUFFER STATUS:  18.92 %
+TIME [SEC]:          0.241 DECAYS:        3850000 BUFFER STATUS:  23.11 %
+TIME [SEC]:          0.244 DECAYS:        3900000 BUFFER STATUS:  27.31 %
+TIME [SEC]:          0.247 DECAYS:        3950000 BUFFER STATUS:  31.49 %
+TIME [SEC]:          0.250 DECAYS:        4000000 BUFFER STATUS:  35.68 %
+TIME [SEC]:          0.253 DECAYS:        4050000 BUFFER STATUS:  39.87 %
+TIME [SEC]:          0.256 DECAYS:        4100000 BUFFER STATUS:  44.06 %
+TIME [SEC]:          0.259 DECAYS:        4150000 BUFFER STATUS:  48.26 %
+TIME [SEC]:          0.262 DECAYS:        4200000 BUFFER STATUS:  52.44 %
+TIME [SEC]:          0.266 DECAYS:        4250000 BUFFER STATUS:  56.64 %
+TIME [SEC]:          0.269 DECAYS:        4300000 BUFFER STATUS:  60.82 %
+TIME [SEC]:          0.272 DECAYS:        4350000 BUFFER STATUS:  65.01 %
+TIME [SEC]:          0.275 DECAYS:        4400000 BUFFER STATUS:  69.19 %
+TIME [SEC]:          0.278 DECAYS:        4450000 BUFFER STATUS:  73.37 %
+TIME [SEC]:          0.281 DECAYS:        4500000 BUFFER STATUS:  77.55 %
+TIME [SEC]:          0.284 DECAYS:        4550000 BUFFER STATUS:  81.73 %
+TIME [SEC]:          0.287 DECAYS:        4600000 BUFFER STATUS:  85.92 %
+TIME [SEC]:          0.294 DECAYS:        4700000 BUFFER STATUS:  94.30 %
+TIME [SEC]:          0.297 DECAYS:        4750000 BUFFER STATUS:  98.49 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990002
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS        4504610
+
+->             SINGLES:        3117277
+          SINGLES RATE: 10465509.90 SINGLES/SEC
+            EFFICIENCY:                   34.60 %
+  TRIGGERS   SING/TRIG:        3117345        1.00
+   COINCIDENCE SINGLES:         477346
+           ENERGY LOST:         528480 --      110.71 %
+               PILE-UP:          42907 --        8.99 %
+                GAMMAS:              0 --        0.00 %
+
+->        COINCIDENCES:         114347
+     COINCIDENCIE RATE:   383892.63 COINC/SEC
+            EFFICIENCY:                    2.54 %
+                 TRUES:          81769 --       71.51 %
+               RANDOMS:          15946 --       13.95 %
+               SCATTER:           8322 --        7.28 %
+               PILE-UP:           8125 --        7.11 %
+            SELF-COINC:            185 --        0.16 %
+                   NEC:      211692.25
+
+            COINC/SING:   0.0367
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  0.29786193210287426     
+ FRAME:           1  FRAME TIME [SEC]=  0.29786193210287426     
+ WRITING log.dat FILE
+ WRITING OUTPUT FILES IN fan_Rb82/
+ WRITING FILE histo_row.dat
+ WRITING FILE histo_row_row.dat
+ WRITING FILE histo_bodyscatt.dat
+ WRITING FILE histo_scatter.dat
+ WRITING FILE image.raw
+ fan_Rb82/image_decay.raw                                                                                                                                                                                                                                                220         220          31
+         220         220          31
+ fan_Rb82/image_decay.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_decay.raw                                                                            
+
+         220         220          31
+ fan_Rb82/image_emiss.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_emiss.raw                                                                            
+
+         220         220          31
+ fan_Rb82/image_detec.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_detec.raw                                                                            
+
+         220         220          31
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.300 DECAYS:        4800000 BUFFER STATUS:   2.87 %
+TIME [SEC]:          0.303 DECAYS:        4850000 BUFFER STATUS:   7.07 %
+TIME [SEC]:          0.306 DECAYS:        4900000 BUFFER STATUS:  11.26 %
+TIME [SEC]:          0.313 DECAYS:        5000000 BUFFER STATUS:  19.64 %
+TIME [SEC]:          0.316 DECAYS:        5050000 BUFFER STATUS:  23.83 %
+TIME [SEC]:          0.319 DECAYS:        5100000 BUFFER STATUS:  28.03 %
+TIME [SEC]:          0.322 DECAYS:        5150000 BUFFER STATUS:  32.22 %
+TIME [SEC]:          0.325 DECAYS:        5200000 BUFFER STATUS:  36.40 %
+TIME [SEC]:          0.328 DECAYS:        5250000 BUFFER STATUS:  40.60 %
+TIME [SEC]:          0.331 DECAYS:        5300000 BUFFER STATUS:  44.77 %
+TIME [SEC]:          0.334 DECAYS:        5350000 BUFFER STATUS:  48.96 %
+TIME [SEC]:          0.337 DECAYS:        5400000 BUFFER STATUS:  53.15 %
+TIME [SEC]:          0.341 DECAYS:        5450000 BUFFER STATUS:  57.33 %
+TIME [SEC]:          0.344 DECAYS:        5500000 BUFFER STATUS:  61.52 %
+TIME [SEC]:          0.347 DECAYS:        5550000 BUFFER STATUS:  65.71 %
+TIME [SEC]:          0.350 DECAYS:        5600000 BUFFER STATUS:  69.90 %
+TIME [SEC]:          0.353 DECAYS:        5650000 BUFFER STATUS:  74.09 %
+TIME [SEC]:          0.356 DECAYS:        5700000 BUFFER STATUS:  78.27 %
+TIME [SEC]:          0.359 DECAYS:        5750000 BUFFER STATUS:  82.47 %
+TIME [SEC]:          0.362 DECAYS:        5800000 BUFFER STATUS:  86.66 %
+TIME [SEC]:          0.366 DECAYS:        5850000 BUFFER STATUS:  90.84 %
+TIME [SEC]:          0.369 DECAYS:        5900000 BUFFER STATUS:  95.04 %
+TIME [SEC]:          0.372 DECAYS:        5950000 BUFFER STATUS:  99.23 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990002
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS        5630351
+
+->             SINGLES:        3897029
+          SINGLES RATE: 10467719.65 SINGLES/SEC
+            EFFICIENCY:                   34.61 %
+  TRIGGERS   SING/TRIG:        3897115        1.00
+   COINCIDENCE SINGLES:         596684
+           ENERGY LOST:         660951 --      110.77 %
+               PILE-UP:          53716 --        9.00 %
+                GAMMAS:              0 --        0.00 %
+
+->        COINCIDENCES:         142612
+     COINCIDENCIE RATE:   383066.80 COINC/SEC
+            EFFICIENCY:                    2.53 %
+                 TRUES:         101921 --       71.47 %
+               RANDOMS:          19913 --       13.96 %
+               SCATTER:          10328 --        7.24 %
+               PILE-UP:          10231 --        7.17 %
+            SELF-COINC:            219 --        0.15 %
+                   NEC:      211124.77
+
+            COINC/SING:   0.0366
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  0.37229015774224355     
+ FRAME:           1  FRAME TIME [SEC]=  0.37229015774224355     
+ WRITING log.dat FILE
+ WRITING OUTPUT FILES IN fan_Rb82/
+ WRITING FILE histo_row.dat
+ WRITING FILE histo_row_row.dat
+ WRITING FILE histo_bodyscatt.dat
+ WRITING FILE histo_scatter.dat
+ WRITING FILE image.raw
+ fan_Rb82/image_decay.raw                                                                                                                                                                                                                                                220         220          31
+         220         220          31
+ fan_Rb82/image_decay.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_decay.raw                                                                            
+
+         220         220          31
+ fan_Rb82/image_emiss.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_emiss.raw                                                                            
+
+         220         220          31
+ fan_Rb82/image_detec.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_detec.raw                                                                            
+
+         220         220          31
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.375 DECAYS:        6000000 BUFFER STATUS:   3.62 %
+TIME [SEC]:          0.378 DECAYS:        6050000 BUFFER STATUS:   7.81 %
+TIME [SEC]:          0.381 DECAYS:        6100000 BUFFER STATUS:  12.00 %
+TIME [SEC]:          0.384 DECAYS:        6150000 BUFFER STATUS:  16.20 %
+TIME [SEC]:          0.388 DECAYS:        6200000 BUFFER STATUS:  20.40 %
+TIME [SEC]:          0.391 DECAYS:        6250000 BUFFER STATUS:  24.58 %
+TIME [SEC]:          0.394 DECAYS:        6300000 BUFFER STATUS:  28.78 %
+TIME [SEC]:          0.397 DECAYS:        6350000 BUFFER STATUS:  32.97 %
+TIME [SEC]:          0.400 DECAYS:        6400000 BUFFER STATUS:  37.16 %
+TIME [SEC]:          0.403 DECAYS:        6450000 BUFFER STATUS:  41.36 %
+TIME [SEC]:          0.406 DECAYS:        6500000 BUFFER STATUS:  45.55 %
+TIME [SEC]:          0.409 DECAYS:        6550000 BUFFER STATUS:  49.75 %
+TIME [SEC]:          0.413 DECAYS:        6600000 BUFFER STATUS:  53.94 %
+TIME [SEC]:          0.416 DECAYS:        6650000 BUFFER STATUS:  58.12 %
+TIME [SEC]:          0.419 DECAYS:        6700000 BUFFER STATUS:  62.30 %
+TIME [SEC]:          0.422 DECAYS:        6750000 BUFFER STATUS:  66.50 %
+TIME [SEC]:          0.425 DECAYS:        6800000 BUFFER STATUS:  70.68 %
+TIME [SEC]:          0.428 DECAYS:        6850000 BUFFER STATUS:  74.85 %
+TIME [SEC]:          0.431 DECAYS:        6900000 BUFFER STATUS:  79.04 %
+TIME [SEC]:          0.434 DECAYS:        6950000 BUFFER STATUS:  83.24 %
+TIME [SEC]:          0.438 DECAYS:        7000000 BUFFER STATUS:  87.42 %
+TIME [SEC]:          0.441 DECAYS:        7050000 BUFFER STATUS:  91.60 %
+TIME [SEC]:          0.444 DECAYS:        7100000 BUFFER STATUS:  95.79 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990004
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS        6755916
+
+->             SINGLES:        4676342
+          SINGLES RATE: 10465783.53 SINGLES/SEC
+            EFFICIENCY:                   34.61 %
+  TRIGGERS   SING/TRIG:        4676450        1.00
+   COINCIDENCE SINGLES:         715969
+           ENERGY LOST:         793584 --      110.84 %
+               PILE-UP:          64631 --        9.03 %
+                GAMMAS:              0 --        0.00 %
+
+->        COINCIDENCES:         171084
+     COINCIDENCIE RATE:   382890.75 COINC/SEC
+            EFFICIENCY:                    2.53 %
+                 TRUES:         122138 --       71.39 %
+               RANDOMS:          23950 --       14.00 %
+               SCATTER:          12371 --        7.23 %
+               PILE-UP:          12374 --        7.23 %
+            SELF-COINC:            251 --        0.15 %
+                   NEC:      210693.04
+
+            COINC/SING:   0.0366
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  0.44682196869646795     
+ FRAME:           1  FRAME TIME [SEC]=  0.44682196869646795     
+ WRITING log.dat FILE
+ WRITING OUTPUT FILES IN fan_Rb82/
+ WRITING FILE histo_row.dat
+ WRITING FILE histo_row_row.dat
+ WRITING FILE histo_bodyscatt.dat
+ WRITING FILE histo_scatter.dat
+ WRITING FILE image.raw
+ fan_Rb82/image_decay.raw                                                                                                                                                                                                                                                220         220          31
+         220         220          31
+ fan_Rb82/image_decay.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_decay.raw                                                                            
+
+         220         220          31
+ fan_Rb82/image_emiss.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_emiss.raw                                                                            
+
+         220         220          31
+ fan_Rb82/image_detec.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_detec.raw                                                                            
+
+         220         220          31
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.447 DECAYS:        7150000 BUFFER STATUS:   0.17 %
+TIME [SEC]:          0.450 DECAYS:        7200000 BUFFER STATUS:   4.36 %
+TIME [SEC]:          0.453 DECAYS:        7250000 BUFFER STATUS:   8.55 %
+TIME [SEC]:          0.456 DECAYS:        7300000 BUFFER STATUS:  12.73 %
+TIME [SEC]:          0.463 DECAYS:        7400000 BUFFER STATUS:  21.09 %
+TIME [SEC]:          0.466 DECAYS:        7450000 BUFFER STATUS:  25.28 %
+TIME [SEC]:          0.469 DECAYS:        7500000 BUFFER STATUS:  29.46 %
+TIME [SEC]:          0.472 DECAYS:        7550000 BUFFER STATUS:  33.65 %
+TIME [SEC]:          0.475 DECAYS:        7600000 BUFFER STATUS:  37.84 %
+TIME [SEC]:          0.478 DECAYS:        7650000 BUFFER STATUS:  42.04 %
+TIME [SEC]:          0.481 DECAYS:        7700000 BUFFER STATUS:  46.23 %
+TIME [SEC]:          0.484 DECAYS:        7750000 BUFFER STATUS:  50.43 %
+TIME [SEC]:          0.488 DECAYS:        7800000 BUFFER STATUS:  54.61 %
+TIME [SEC]:          0.491 DECAYS:        7850000 BUFFER STATUS:  58.80 %
+TIME [SEC]:          0.494 DECAYS:        7900000 BUFFER STATUS:  62.98 %
+TIME [SEC]:          0.497 DECAYS:        7950000 BUFFER STATUS:  67.17 %
+TIME [SEC]:          0.500 DECAYS:        8000000 BUFFER STATUS:  71.37 %
+TIME [SEC]:          0.503 DECAYS:        8050000 BUFFER STATUS:  75.56 %
+TIME [SEC]:          0.506 DECAYS:        8100000 BUFFER STATUS:  79.74 %
+TIME [SEC]:          0.510 DECAYS:        8150000 BUFFER STATUS:  83.92 %
+TIME [SEC]:          0.513 DECAYS:        8200000 BUFFER STATUS:  88.11 %
+TIME [SEC]:          0.516 DECAYS:        8250000 BUFFER STATUS:  92.29 %
+TIME [SEC]:          0.519 DECAYS:        8300000 BUFFER STATUS:  96.47 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990004
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS        7882157
+
+->             SINGLES:        5456184
+          SINGLES RATE: 10464447.93 SINGLES/SEC
+            EFFICIENCY:                   34.61 %
+  TRIGGERS   SING/TRIG:        5456309        1.00
+   COINCIDENCE SINGLES:         834979
+           ENERGY LOST:         926519 --      110.96 %
+               PILE-UP:          75188 --        9.00 %
+                GAMMAS:              0 --        0.00 %
+
+->        COINCIDENCES:         199413
+     COINCIDENCIE RATE:   382455.39 COINC/SEC
+            EFFICIENCY:                    2.53 %
+                 TRUES:         142406 --       71.41 %
+               RANDOMS:          27892 --       13.99 %
+               SCATTER:          14411 --        7.23 %
+               PILE-UP:          14413 --        7.23 %
+            SELF-COINC:            291 --        0.15 %
+                   NEC:      210569.67
+
+            COINC/SING:   0.0365
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  0.52140199244406882     
+ FRAME:           1  FRAME TIME [SEC]=  0.52140199244406882     
+ WRITING log.dat FILE
+ WRITING OUTPUT FILES IN fan_Rb82/
+ WRITING FILE histo_row.dat
+ WRITING FILE histo_row_row.dat
+ WRITING FILE histo_bodyscatt.dat
+ WRITING FILE histo_scatter.dat
+ WRITING FILE image.raw
+ fan_Rb82/image_decay.raw                                                                                                                                                                                                                                                220         220          31
+         220         220          31
+ fan_Rb82/image_decay.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_decay.raw                                                                            
+
+         220         220          31
+ fan_Rb82/image_emiss.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_emiss.raw                                                                            
+
+         220         220          31
+ fan_Rb82/image_detec.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_detec.raw                                                                            
+
+         220         220          31
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.522 DECAYS:        8350000 BUFFER STATUS:   0.87 %
+TIME [SEC]:          0.525 DECAYS:        8400000 BUFFER STATUS:   5.06 %
+TIME [SEC]:          0.528 DECAYS:        8450000 BUFFER STATUS:   9.26 %
+TIME [SEC]:          0.531 DECAYS:        8500000 BUFFER STATUS:  13.45 %
+TIME [SEC]:          0.535 DECAYS:        8550000 BUFFER STATUS:  17.66 %
+TIME [SEC]:          0.538 DECAYS:        8600000 BUFFER STATUS:  21.85 %
+TIME [SEC]:          0.541 DECAYS:        8650000 BUFFER STATUS:  26.03 %
+TIME [SEC]:          0.544 DECAYS:        8700000 BUFFER STATUS:  30.22 %
+TIME [SEC]:          0.547 DECAYS:        8750000 BUFFER STATUS:  34.40 %
+TIME [SEC]:          0.550 DECAYS:        8800000 BUFFER STATUS:  38.58 %
+TIME [SEC]:          0.553 DECAYS:        8850000 BUFFER STATUS:  42.76 %
+TIME [SEC]:          0.557 DECAYS:        8900000 BUFFER STATUS:  46.95 %
+TIME [SEC]:          0.560 DECAYS:        8950000 BUFFER STATUS:  51.13 %
+TIME [SEC]:          0.563 DECAYS:        9000000 BUFFER STATUS:  55.32 %
+TIME [SEC]:          0.566 DECAYS:        9050000 BUFFER STATUS:  59.50 %
+TIME [SEC]:          0.569 DECAYS:        9100000 BUFFER STATUS:  63.69 %
+TIME [SEC]:          0.572 DECAYS:        9150000 BUFFER STATUS:  67.88 %
+TIME [SEC]:          0.575 DECAYS:        9200000 BUFFER STATUS:  72.06 %
+TIME [SEC]:          0.578 DECAYS:        9250000 BUFFER STATUS:  76.25 %
+TIME [SEC]:          0.581 DECAYS:        9300000 BUFFER STATUS:  80.44 %
+TIME [SEC]:          0.585 DECAYS:        9350000 BUFFER STATUS:  84.62 %
+TIME [SEC]:          0.588 DECAYS:        9400000 BUFFER STATUS:  88.81 %
+TIME [SEC]:          0.591 DECAYS:        9450000 BUFFER STATUS:  93.00 %
+TIME [SEC]:          0.594 DECAYS:        9500000 BUFFER STATUS:  97.19 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990004
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS        9008469
+
+->             SINGLES:        6235194
+          SINGLES RATE: 10462649.64 SINGLES/SEC
+            EFFICIENCY:                   34.61 %
+  TRIGGERS   SING/TRIG:        6235335        1.00
+   COINCIDENCE SINGLES:         954489
+           ENERGY LOST:        1058207 --      110.87 %
+               PILE-UP:          85885 --        9.00 %
+                GAMMAS:              0 --        0.00 %
+
+->        COINCIDENCES:         228018
+     COINCIDENCIE RATE:   382613.99 COINC/SEC
+            EFFICIENCY:                    2.53 %
+                 TRUES:         162806 --       71.40 %
+               RANDOMS:          31885 --       13.98 %
+               SCATTER:          16481 --        7.23 %
+               PILE-UP:          16503 --        7.24 %
+            SELF-COINC:            343 --        0.15 %
+                   NEC:      210618.34
+
+            COINC/SING:   0.0366
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  0.59594789231016987     
+ FRAME:           1  FRAME TIME [SEC]=  0.59594789231016987     
+ WRITING log.dat FILE
+ WRITING OUTPUT FILES IN fan_Rb82/
+ WRITING FILE histo_row.dat
+ WRITING FILE histo_row_row.dat
+ WRITING FILE histo_bodyscatt.dat
+ WRITING FILE histo_scatter.dat
+ WRITING FILE image.raw
+ fan_Rb82/image_decay.raw                                                                                                                                                                                                                                                220         220          31
+         220         220          31
+ fan_Rb82/image_decay.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_decay.raw                                                                            
+
+         220         220          31
+ fan_Rb82/image_emiss.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_emiss.raw                                                                            
+
+         220         220          31
+ fan_Rb82/image_detec.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_detec.raw                                                                            
+
+         220         220          31
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.597 DECAYS:        9550000 BUFFER STATUS:   1.58 %
+TIME [SEC]:          0.600 DECAYS:        9600000 BUFFER STATUS:   5.77 %
+TIME [SEC]:          0.603 DECAYS:        9650000 BUFFER STATUS:   9.96 %
+TIME [SEC]:          0.607 DECAYS:        9700000 BUFFER STATUS:  14.16 %
+TIME [SEC]:          0.610 DECAYS:        9750000 BUFFER STATUS:  18.35 %
+TIME [SEC]:          0.613 DECAYS:        9800000 BUFFER STATUS:  22.54 %
+TIME [SEC]:          0.616 DECAYS:        9850000 BUFFER STATUS:  26.73 %
+TIME [SEC]:          0.619 DECAYS:        9900000 BUFFER STATUS:  30.92 %
+TIME [SEC]:          0.622 DECAYS:        9950000 BUFFER STATUS:  35.10 %
+TIME [SEC]:          0.625 DECAYS:       10000000 BUFFER STATUS:  39.31 %
+TIME [SEC]:          0.628 DECAYS:       10050000 BUFFER STATUS:  43.48 %
+TIME [SEC]:          0.632 DECAYS:       10100000 BUFFER STATUS:  47.68 %
+TIME [SEC]:          0.635 DECAYS:       10150000 BUFFER STATUS:  51.87 %
+TIME [SEC]:          0.638 DECAYS:       10200000 BUFFER STATUS:  56.07 %
+TIME [SEC]:          0.641 DECAYS:       10250000 BUFFER STATUS:  60.25 %
+TIME [SEC]:          0.644 DECAYS:       10300000 BUFFER STATUS:  64.45 %
+TIME [SEC]:          0.647 DECAYS:       10350000 BUFFER STATUS:  68.64 %
+TIME [SEC]:          0.650 DECAYS:       10400000 BUFFER STATUS:  72.84 %
+TIME [SEC]:          0.654 DECAYS:       10450000 BUFFER STATUS:  77.03 %
+TIME [SEC]:          0.657 DECAYS:       10500000 BUFFER STATUS:  81.20 %
+TIME [SEC]:          0.660 DECAYS:       10550000 BUFFER STATUS:  85.40 %
+TIME [SEC]:          0.663 DECAYS:       10600000 BUFFER STATUS:  89.59 %
+TIME [SEC]:          0.666 DECAYS:       10650000 BUFFER STATUS:  93.77 %
+TIME [SEC]:          0.669 DECAYS:       10700000 BUFFER STATUS:  97.95 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990003
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS       10133794
+
+->             SINGLES:        7014390
+          SINGLES RATE: 10458815.66 SINGLES/SEC
+            EFFICIENCY:                   34.61 %
+  TRIGGERS   SING/TRIG:        7014555        1.00
+   COINCIDENCE SINGLES:        1073920
+           ENERGY LOST:        1190680 --      110.87 %
+               PILE-UP:          96502 --        8.99 %
+                GAMMAS:              0 --        0.00 %
+
+->        COINCIDENCES:         256360
+     COINCIDENCIE RATE:   382245.92 COINC/SEC
+            EFFICIENCY:                    2.53 %
+                 TRUES:         183029 --       71.40 %
+               RANDOMS:          35860 --       13.99 %
+               SCATTER:          18593 --        7.25 %
+               PILE-UP:          18495 --        7.21 %
+            SELF-COINC:            383 --        0.15 %
+                   NEC:      210330.24
+
+            COINC/SING:   0.0365
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  0.67066771506116796     
+ FRAME:           1  FRAME TIME [SEC]=  0.67066771506116796     
+ WRITING log.dat FILE
+ WRITING OUTPUT FILES IN fan_Rb82/
+ WRITING FILE histo_row.dat
+ WRITING FILE histo_row_row.dat
+ WRITING FILE histo_bodyscatt.dat
+ WRITING FILE histo_scatter.dat
+ WRITING FILE image.raw
+ fan_Rb82/image_decay.raw                                                                                                                                                                                                                                                220         220          31
+         220         220          31
+ fan_Rb82/image_decay.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_decay.raw                                                                            
+
+         220         220          31
+ fan_Rb82/image_emiss.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_emiss.raw                                                                            
+
+         220         220          31
+ fan_Rb82/image_detec.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_detec.raw                                                                            
+
+         220         220          31
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.672 DECAYS:       10750000 BUFFER STATUS:   2.35 %
+TIME [SEC]:          0.676 DECAYS:       10800000 BUFFER STATUS:   6.53 %
+TIME [SEC]:          0.679 DECAYS:       10850000 BUFFER STATUS:  10.72 %
+TIME [SEC]:          0.682 DECAYS:       10900000 BUFFER STATUS:  14.90 %
+TIME [SEC]:          0.685 DECAYS:       10950000 BUFFER STATUS:  19.09 %
+TIME [SEC]:          0.688 DECAYS:       11000000 BUFFER STATUS:  23.28 %
+TIME [SEC]:          0.691 DECAYS:       11050000 BUFFER STATUS:  27.48 %
+TIME [SEC]:          0.694 DECAYS:       11100000 BUFFER STATUS:  31.67 %
+TIME [SEC]:          0.698 DECAYS:       11150000 BUFFER STATUS:  35.86 %
+TIME [SEC]:          0.701 DECAYS:       11200000 BUFFER STATUS:  40.05 %
+TIME [SEC]:          0.704 DECAYS:       11250000 BUFFER STATUS:  44.23 %
+TIME [SEC]:          0.707 DECAYS:       11300000 BUFFER STATUS:  48.42 %
+TIME [SEC]:          0.713 DECAYS:       11400000 BUFFER STATUS:  56.80 %
+TIME [SEC]:          0.716 DECAYS:       11450000 BUFFER STATUS:  61.00 %
+TIME [SEC]:          0.719 DECAYS:       11500000 BUFFER STATUS:  65.18 %
+TIME [SEC]:          0.723 DECAYS:       11550000 BUFFER STATUS:  69.35 %
+TIME [SEC]:          0.726 DECAYS:       11600000 BUFFER STATUS:  73.55 %
+TIME [SEC]:          0.729 DECAYS:       11650000 BUFFER STATUS:  77.73 %
+TIME [SEC]:          0.732 DECAYS:       11700000 BUFFER STATUS:  81.93 %
+TIME [SEC]:          0.735 DECAYS:       11750000 BUFFER STATUS:  86.12 %
+TIME [SEC]:          0.738 DECAYS:       11800000 BUFFER STATUS:  90.30 %
+TIME [SEC]:          0.741 DECAYS:       11850000 BUFFER STATUS:  94.50 %
+TIME [SEC]:          0.745 DECAYS:       11900000 BUFFER STATUS:  98.69 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990002
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS       11260053
+
+->             SINGLES:        7793140
+          SINGLES RATE: 10454895.72 SINGLES/SEC
+            EFFICIENCY:                   34.61 %
+  TRIGGERS   SING/TRIG:        7793320        1.00
+   COINCIDENCE SINGLES:        1193517
+           ENERGY LOST:        1322653 --      110.82 %
+               PILE-UP:         107179 --        8.98 %
+                GAMMAS:              0 --        0.00 %
+
+->        COINCIDENCES:         284923
+     COINCIDENCIE RATE:   382238.77 COINC/SEC
+            EFFICIENCY:                    2.53 %
+                 TRUES:         203368 --       71.38 %
+               RANDOMS:          39888 --       14.00 %
+               SCATTER:          20683 --        7.26 %
+               PILE-UP:          20568 --        7.22 %
+            SELF-COINC:            416 --        0.15 %
+                   NEC:      210217.52
+
+            COINC/SING:   0.0366
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  0.74540580879789786     
+ FRAME:           1  FRAME TIME [SEC]=  0.74540580879789786     
+ WRITING log.dat FILE
+ WRITING OUTPUT FILES IN fan_Rb82/
+ WRITING FILE histo_row.dat
+ WRITING FILE histo_row_row.dat
+ WRITING FILE histo_bodyscatt.dat
+ WRITING FILE histo_scatter.dat
+ WRITING FILE image.raw
+ fan_Rb82/image_decay.raw                                                                                                                                                                                                                                                220         220          31
+         220         220          31
+ fan_Rb82/image_decay.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_decay.raw                                                                            
+
+         220         220          31
+ fan_Rb82/image_emiss.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_emiss.raw                                                                            
+
+         220         220          31
+ fan_Rb82/image_detec.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_detec.raw                                                                            
+
+         220         220          31
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.748 DECAYS:       11950000 BUFFER STATUS:   3.07 %
+TIME [SEC]:          0.751 DECAYS:       12000000 BUFFER STATUS:   7.25 %
+TIME [SEC]:          0.754 DECAYS:       12050000 BUFFER STATUS:  11.46 %
+TIME [SEC]:          0.760 DECAYS:       12150000 BUFFER STATUS:  19.84 %
+TIME [SEC]:          0.763 DECAYS:       12200000 BUFFER STATUS:  24.03 %
+TIME [SEC]:          0.767 DECAYS:       12250000 BUFFER STATUS:  28.23 %
+TIME [SEC]:          0.770 DECAYS:       12300000 BUFFER STATUS:  32.42 %
+TIME [SEC]:          0.773 DECAYS:       12350000 BUFFER STATUS:  36.62 %
+TIME [SEC]:          0.776 DECAYS:       12400000 BUFFER STATUS:  40.80 %
+TIME [SEC]:          0.779 DECAYS:       12450000 BUFFER STATUS:  44.98 %
+TIME [SEC]:          0.782 DECAYS:       12500000 BUFFER STATUS:  49.18 %
+TIME [SEC]:          0.785 DECAYS:       12550000 BUFFER STATUS:  53.37 %
+TIME [SEC]:          0.789 DECAYS:       12600000 BUFFER STATUS:  57.56 %
+TIME [SEC]:          0.792 DECAYS:       12650000 BUFFER STATUS:  61.74 %
+TIME [SEC]:          0.795 DECAYS:       12700000 BUFFER STATUS:  65.94 %
+TIME [SEC]:          0.798 DECAYS:       12750000 BUFFER STATUS:  70.13 %
+TIME [SEC]:          0.801 DECAYS:       12800000 BUFFER STATUS:  74.32 %
+TIME [SEC]:          0.804 DECAYS:       12850000 BUFFER STATUS:  78.50 %
+TIME [SEC]:          0.807 DECAYS:       12900000 BUFFER STATUS:  82.71 %
+TIME [SEC]:          0.811 DECAYS:       12950000 BUFFER STATUS:  86.89 %
+TIME [SEC]:          0.814 DECAYS:       13000000 BUFFER STATUS:  91.07 %
+TIME [SEC]:          0.820 DECAYS:       13100000 BUFFER STATUS:  99.45 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990001
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS       12385754
+
+->             SINGLES:        8572696
+          SINGLES RATE: 10451238.04 SINGLES/SEC
+            EFFICIENCY:                   34.61 %
+  TRIGGERS   SING/TRIG:        8572896        1.00
+   COINCIDENCE SINGLES:        1312569
+           ENERGY LOST:        1454821 --      110.84 %
+               PILE-UP:         117821 --        8.98 %
+                GAMMAS:              0 --        0.00 %
+
+->        COINCIDENCES:         313330
+     COINCIDENCIE RATE:   381990.26 COINC/SEC
+            EFFICIENCY:                    2.53 %
+                 TRUES:         223682 --       71.39 %
+               RANDOMS:          43842 --       13.99 %
+               SCATTER:          22781 --        7.27 %
+               PILE-UP:          22560 --        7.20 %
+            SELF-COINC:            465 --        0.15 %
+                   NEC:      210115.39
+
+            COINC/SING:   0.0365
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  0.82025650608219347     
+ FRAME:           1  FRAME TIME [SEC]=  0.82025650608219347     
+ WRITING log.dat FILE
+ WRITING OUTPUT FILES IN fan_Rb82/
+ WRITING FILE histo_row.dat
+ WRITING FILE histo_row_row.dat
+ WRITING FILE histo_bodyscatt.dat
+ WRITING FILE histo_scatter.dat
+ WRITING FILE image.raw
+ fan_Rb82/image_decay.raw                                                                                                                                                                                                                                                220         220          31
+         220         220          31
+ fan_Rb82/image_decay.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_decay.raw                                                                            
+
+         220         220          31
+ fan_Rb82/image_emiss.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_emiss.raw                                                                            
+
+         220         220          31
+ fan_Rb82/image_detec.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_detec.raw                                                                            
+
+         220         220          31
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.823 DECAYS:       13150000 BUFFER STATUS:   3.84 %
+TIME [SEC]:          0.826 DECAYS:       13200000 BUFFER STATUS:   8.02 %
+TIME [SEC]:          0.829 DECAYS:       13250000 BUFFER STATUS:  12.21 %
+TIME [SEC]:          0.833 DECAYS:       13300000 BUFFER STATUS:  16.40 %
+TIME [SEC]:          0.836 DECAYS:       13350000 BUFFER STATUS:  20.59 %
+TIME [SEC]:          0.839 DECAYS:       13400000 BUFFER STATUS:  24.78 %
+TIME [SEC]:          0.842 DECAYS:       13450000 BUFFER STATUS:  28.97 %
+TIME [SEC]:          0.845 DECAYS:       13500000 BUFFER STATUS:  33.15 %
+TIME [SEC]:          0.848 DECAYS:       13550000 BUFFER STATUS:  37.35 %
+TIME [SEC]:          0.851 DECAYS:       13600000 BUFFER STATUS:  41.55 %
+TIME [SEC]:          0.854 DECAYS:       13650000 BUFFER STATUS:  45.75 %
+TIME [SEC]:          0.858 DECAYS:       13700000 BUFFER STATUS:  49.93 %
+TIME [SEC]:          0.861 DECAYS:       13750000 BUFFER STATUS:  54.12 %
+TIME [SEC]:          0.864 DECAYS:       13800000 BUFFER STATUS:  58.30 %
+TIME [SEC]:          0.867 DECAYS:       13850000 BUFFER STATUS:  62.47 %
+TIME [SEC]:          0.870 DECAYS:       13900000 BUFFER STATUS:  66.67 %
+TIME [SEC]:          0.873 DECAYS:       13950000 BUFFER STATUS:  70.86 %
+TIME [SEC]:          0.877 DECAYS:       14000000 BUFFER STATUS:  75.04 %
+TIME [SEC]:          0.880 DECAYS:       14050000 BUFFER STATUS:  79.24 %
+TIME [SEC]:          0.883 DECAYS:       14100000 BUFFER STATUS:  83.43 %
+TIME [SEC]:          0.886 DECAYS:       14150000 BUFFER STATUS:  87.61 %
+TIME [SEC]:          0.889 DECAYS:       14200000 BUFFER STATUS:  91.80 %
+TIME [SEC]:          0.892 DECAYS:       14250000 BUFFER STATUS:  95.99 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990006
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS       13511855
+
+->             SINGLES:        9351955
+          SINGLES RATE: 10447907.80 SINGLES/SEC
+            EFFICIENCY:                   34.61 %
+  TRIGGERS   SING/TRIG:        9352173        1.00
+   COINCIDENCE SINGLES:        1431868
+           ENERGY LOST:        1586674 --      110.81 %
+               PILE-UP:         128535 --        8.98 %
+                GAMMAS:              0 --        0.00 %
+
+->        COINCIDENCES:         341852
+     COINCIDENCIE RATE:   381913.53 COINC/SEC
+            EFFICIENCY:                    2.53 %
+                 TRUES:         244089 --       71.40 %
+               RANDOMS:          47741 --       13.97 %
+               SCATTER:          24849 --        7.27 %
+               PILE-UP:          24663 --        7.21 %
+            SELF-COINC:            510 --        0.15 %
+                   NEC:      210186.14
+
+            COINC/SING:   0.0366
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  0.89510313273334030     
+ FRAME:           1  FRAME TIME [SEC]=  0.89510313273334030     
+ WRITING log.dat FILE
+ WRITING OUTPUT FILES IN fan_Rb82/
+ WRITING FILE histo_row.dat
+ WRITING FILE histo_row_row.dat
+ WRITING FILE histo_bodyscatt.dat
+ WRITING FILE histo_scatter.dat
+ WRITING FILE image.raw
+ fan_Rb82/image_decay.raw                                                                                                                                                                                                                                                220         220          31
+         220         220          31
+ fan_Rb82/image_decay.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_decay.raw                                                                            
+
+         220         220          31
+ fan_Rb82/image_emiss.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_emiss.raw                                                                            
+
+         220         220          31
+ fan_Rb82/image_detec.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_detec.raw                                                                            
+
+         220         220          31
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.895 DECAYS:       14300000 BUFFER STATUS:   0.37 %
+TIME [SEC]:          0.899 DECAYS:       14350000 BUFFER STATUS:   4.54 %
+TIME [SEC]:          0.902 DECAYS:       14400000 BUFFER STATUS:   8.74 %
+TIME [SEC]:          0.905 DECAYS:       14450000 BUFFER STATUS:  12.93 %
+TIME [SEC]:          0.908 DECAYS:       14500000 BUFFER STATUS:  17.12 %
+TIME [SEC]:          0.911 DECAYS:       14550000 BUFFER STATUS:  21.32 %
+TIME [SEC]:          0.914 DECAYS:       14600000 BUFFER STATUS:  25.50 %
+TIME [SEC]:          0.917 DECAYS:       14650000 BUFFER STATUS:  29.67 %
+TIME [SEC]:          0.921 DECAYS:       14700000 BUFFER STATUS:  33.87 %
+TIME [SEC]:          0.924 DECAYS:       14750000 BUFFER STATUS:  38.06 %
+TIME [SEC]:          0.927 DECAYS:       14800000 BUFFER STATUS:  42.24 %
+TIME [SEC]:          0.930 DECAYS:       14850000 BUFFER STATUS:  46.42 %
+TIME [SEC]:          0.933 DECAYS:       14900000 BUFFER STATUS:  50.61 %
+TIME [SEC]:          0.936 DECAYS:       14950000 BUFFER STATUS:  54.79 %
+
+ANGLE:     0.00 DEG
+
+TIME [SEC]:          0.942 DECAYS:          50000 BUFFER STATUS:  62.08 %
+TIME [SEC]:          0.945 DECAYS:         100000 BUFFER STATUS:  66.26 %
+TIME [SEC]:          0.948 DECAYS:         150000 BUFFER STATUS:  70.44 %
+TIME [SEC]:          0.954 DECAYS:         250000 BUFFER STATUS:  78.80 %
+TIME [SEC]:          0.957 DECAYS:         300000 BUFFER STATUS:  82.98 %
+TIME [SEC]:          0.961 DECAYS:         350000 BUFFER STATUS:  87.18 %
+TIME [SEC]:          0.964 DECAYS:         400000 BUFFER STATUS:  91.37 %
+TIME [SEC]:          0.967 DECAYS:         450000 BUFFER STATUS:  95.57 %
+TIME [SEC]:          0.970 DECAYS:         500000 BUFFER STATUS:  99.76 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990002
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS       14638037
+
+->             SINGLES:       10131528
+          SINGLES RATE: 10444032.27 SINGLES/SEC
+            EFFICIENCY:                   34.61 %
+  TRIGGERS   SING/TRIG:       10131765        1.00
+   COINCIDENCE SINGLES:        1551283
+           ENERGY LOST:        1718702 --      110.79 %
+               PILE-UP:         139253 --        8.98 %
+                GAMMAS:              0 --        0.00 %
+
+->        COINCIDENCES:         370560
+     COINCIDENCIE RATE:   381989.82 COINC/SEC
+            EFFICIENCY:                    2.53 %
+                 TRUES:         264618 --       71.41 %
+               RANDOMS:          51756 --       13.97 %
+               SCATTER:          26922 --        7.27 %
+               PILE-UP:          26718 --        7.21 %
+            SELF-COINC:            546 --        0.15 %
+                   NEC:      210263.20
+
+            COINC/SING:   0.0366
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  0.97007819762613146     
+ FRAME:           1  FRAME TIME [SEC]=  0.97007819762613146     
+ WRITING log.dat FILE
+ WRITING OUTPUT FILES IN fan_Rb82/
+ WRITING FILE histo_row.dat
+ WRITING FILE histo_row_row.dat
+ WRITING FILE histo_bodyscatt.dat
+ WRITING FILE histo_scatter.dat
+ WRITING FILE image.raw
+ fan_Rb82/image_decay.raw                                                                                                                                                                                                                                                220         220          31
+         220         220          31
+ fan_Rb82/image_decay.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_decay.raw                                                                            
+
+         220         220          31
+ fan_Rb82/image_emiss.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_emiss.raw                                                                            
+
+         220         220          31
+ fan_Rb82/image_detec.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_detec.raw                                                                            
+
+         220         220          31
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.973 DECAYS:         550000 BUFFER STATUS:   4.16 %
+TIME [SEC]:          0.976 DECAYS:         600000 BUFFER STATUS:   8.35 %
+TIME [SEC]:          0.986 DECAYS:         750000 BUFFER STATUS:  20.93 %
+TIME [SEC]:          0.989 DECAYS:         800000 BUFFER STATUS:  25.12 %
+TIME [SEC]:          0.992 DECAYS:         850000 BUFFER STATUS:  29.31 %
+TIME [SEC]:          0.995 DECAYS:         900000 BUFFER STATUS:  33.50 %
+TIME [SEC]:          0.998 DECAYS:         950000 BUFFER STATUS:  37.69 %
+ END OF FRAME:           1
+
+ HITS ANALYSIS...
+ NBUFF =      1989670
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS       15086736
+
+->             SINGLES:       10442315
+          SINGLES RATE: 10442315.74 SINGLES/SEC
+            EFFICIENCY:                   34.61 %
+  TRIGGERS   SING/TRIG:       10442558        1.00
+   COINCIDENCE SINGLES:        1598801
+           ENERGY LOST:        1771051 --      110.77 %
+               PILE-UP:         143421 --        8.97 %
+                GAMMAS:              0 --        0.00 %
+
+->        COINCIDENCES:         381963
+     COINCIDENCIE RATE:   381963.03 COINC/SEC
+            EFFICIENCY:                    2.53 %
+                 TRUES:         272810 --       71.42 %
+               RANDOMS:          53371 --       13.97 %
+               SCATTER:          27737 --        7.26 %
+               PILE-UP:          27485 --        7.20 %
+            SELF-COINC:            560 --        0.15 %
+                   NEC:      210289.67
+
+            COINC/SING:   0.0366
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  0.99999992896771273     
+ FRAME:           1  FRAME TIME [SEC]=   1.0000000213942402     
+ WRITING log.dat FILE
+ WRITING OUTPUT FILES IN fan_Rb82/
+ WRITING FILE histo_row.dat
+ WRITING FILE histo_row_row.dat
+ WRITING FILE histo_bodyscatt.dat
+ WRITING FILE histo_scatter.dat
+ WRITING FILE image.raw
+ fan_Rb82/image_decay.raw                                                                                                                                                                                                                                                220         220          31
+         220         220          31
+ fan_Rb82/image_decay.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_decay.raw                                                                            
+
+         220         220          31
+ fan_Rb82/image_emiss.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_emiss.raw                                                                            
+
+         220         220          31
+ fan_Rb82/image_detec.raw                                                                                                                                                                                                                                       
+ Opening.. fan_Rb82/image_detec.raw                                                                            
+
+         220         220          31
+ ANALYSIS COMPLETED.
+
+
+
+ TOTAL SIMULATION TIME:
+                 0  DAYS
+                 0  HOURS
+                 4  MINUTES
+         38.972007751464844       SECONDS
+
+ ---------------------------------------------
+ |            END OF SIMULATION              |
+ ---------------------------------------------
+
+real	4m44.916s
+user	2m24.598s
+sys	2m20.273s

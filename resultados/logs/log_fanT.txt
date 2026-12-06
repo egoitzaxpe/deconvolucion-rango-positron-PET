@@ -1,0 +1,2222 @@
+
+ ------------------------------------------------------------------
+ PPPPP   EEEEEE  N    N  EEEEEE L      OOOOOO PPPPP  EEEEEE TTTTTTT
+ P    P  E       NN   N  E      L      0    0 P    P E         T   
+ P    P  E       N N  N  E      L      0    0 P    P E         T   
+ PPPPP   EEEE    N  N N  EEEEE  L      0    0 PPPPP  EEEEE     T   
+ P       E       N   NN  E      L      0    0 P      E         T   
+ P       EEEEEE  N    N  EEEEEE LLLLLL 000000 P      EEEEEE    T   
+ ------------------------------------------------------------------
+                    VERSION 3.0
+ ------------------------------------------------------------------
+
+ WORKING DIRECTORY: fanT_Ga68/
+
+ --> GENERAL SIMULATION PARAMETERS. READING main.inp FILE...
+
+                           RANDOM SEEDS:     12345      54321
+                  REAL TIME TO SIMULATE:     0.02 SEC
+                        FRAME & TIME [SEC]:   1     0.02
+                        READ ALIGNMENTS:F
+                READ COINCIDENCE MATRIX:F
+                     READ MODULE MATRIX:F
+         MAXIMUM NUMBER OF INTERACTIONS: 1000
+                         POSITRON RANGE:T
+                      NON-COLLINERARITY:T
+                 START ANGULAR POSITION:     0.00
+                   END ANGULAR POSITION:     0.00
+    NUMBER OF SCANNER ANGULAR POSITIONS:      1
+                         TIME PER CYCLE:     1.00
+          SECONDARY PARTICLE SIMULATION:T
+ Warning! Positron range option has been turned off
+ to avoid taking it twice into account as you are
+ simulating secondary particle
+               RANGE PROFILE SIMULATION:F
+                          ENERGY WINDOW:  425000.00 -   650000.00 eV
+                COINCIDENCE TIME WINDOW:     4.50 ns
+                              DEAD_TIME:     0.10 ns
+                       INTEGRATION TIME:    80.00 ns
+                              DEAD_TIME:     0.10 ns
+                    WRITE BUFFER OUTPUT:F
+              WRITE LIST SINGLES OUTPUT:F
+         WRITE LIST COINCIDENCES OUTPUT:F
+                            WRITE IMAGE:T
+                              X Y Z VOXELS:  220  220   31
+                  TRANSAXIAL AND AXIAL FOV:     4.40     3.10  CM
+                           WRITE POINTS:F
+                         VERBOSE OPTION:F
+              GET RID MULTICOINCIDENCES:T
+
+ --> SCANNER PARATEMERS (file=scanner.inp)...
+
+                        DETECTOR NUMBER:    6
+       DETECTORS IN COINCIDENCE BY RING:    3
+                                    FROM    2  TO    4
+               DETECTOR ANGLE [DEGREES]:    60.00
+                            RING NUMBER:    2
+                          RING GAP [cm]:     0.62
+                        CRYSTAL COLUMNS:   13
+                           CRYSTAL ROWS:   13
+                           LAYER NUMBER:    2
+                                  LAYER: 0
+                                  MATERIAL:   13
+                               LENGTH [cm]:     0.70
+              ENERGY RESOLUTION AT 511 KEV:18.00 %
+                            RISE TIME [ns]:     1.00
+                            FALL TIME [ns]:    40.00
+                         TIMING RESOLUTION:     0.01 NS
+                                  LAYER: 1
+                                  MATERIAL:    6
+                               LENGTH [cm]:     0.80
+              ENERGY RESOLUTION AT 511 KEV:33.00 %
+                            RISE TIME [ns]:    10.00
+                            FALL TIME [ns]:    60.00
+                         TIMING RESOLUTION:     0.01 NS
+                  TRANSAXIAL PITCH [cm]:     0.15
+                       AXIAL PITCH [cm]:     0.15
+               REFLECTOR THICKNESS [cm]:     0.01
+                    DETECTOR RADIO [cm]:     2.00
+                AXIAL FIEL OF VIEW [cm]:     4.65
+           TOTAL NUMBER OF LORS BY RING:   1028196
+                   TOTAL NUMBER OF LORS:   4112784
+ !
+                       NUMBER OF MATERIALS:            4
+
+ --> MATERIAL DEFINITION...
+
+                             MATERIAL FILE:../mat/lyso_0.9.mat 
+                             MATERIAL FILE:../mat/gso.mat      
+                             MATERIAL FILE:../mat/air.mat      
+                             MATERIAL FILE:../mat/water.mat    
+
+
+ --> READING FILE WITH SOURCE PARAMETERS(source.inp)...
+
+                     READ SOURCE NUMBER:    1
+                                      TYPE:  C
+          CONCENTRATION UNITS FOR ACTIVITY:T
+                             SOURCE VOLUME:    21.21          CC
+                                  ACTIVITY:   12723450.25 BECQUERELS
+                                   ISOTOPE:    6
+               MATERIAL CONTAINING ISOTOPE:    1
+                                  X CENTER:     0.00 centimeters
+                                  Y CENTER:     0.00 centimeters
+                                  Z CENTER:     0.00 centimeters
+                            INTERNAL RADIO:     0.00 centimeters
+                            EXTERNAL RADIO:     1.50 centimeters
+                                    HEIGHT:     3.00 centimeters
+                           PHI INCLINATION:     0.00       [DEG]
+                         THETA INCLINATION:     0.00       [DEG]
+                             DIRECTION PHI:     0.00 [DEG]
+                           DIRECTION THETA:     0.00 [DEG]
+                             INITIAL THETA:     0.00 [DEG]
+                               FINAL THETA:   180.00 [DEG]
+                     READ SOURCE NUMBER:    2
+                                      TYPE:  C
+          CONCENTRATION UNITS FOR ACTIVITY:T
+                             SOURCE VOLUME:     0.02          CC
+                                  ACTIVITY:      42411.50 BECQUERELS
+                                   ISOTOPE:    6
+               MATERIAL CONTAINING ISOTOPE:    1
+                                  X CENTER:    -1.10 centimeters
+                                  Y CENTER:    -0.50 centimeters
+                                  Z CENTER:     0.00 centimeters
+                            INTERNAL RADIO:     0.00 centimeters
+                            EXTERNAL RADIO:     0.05 centimeters
+                                    HEIGHT:     3.00 centimeters
+                           PHI INCLINATION:     0.00       [DEG]
+                         THETA INCLINATION:     0.00       [DEG]
+                             DIRECTION PHI:     0.00 [DEG]
+                           DIRECTION THETA:     0.00 [DEG]
+                             INITIAL THETA:     0.00 [DEG]
+                               FINAL THETA:   180.00 [DEG]
+                     READ SOURCE NUMBER:    3
+                                      TYPE:  C
+          CONCENTRATION UNITS FOR ACTIVITY:T
+                             SOURCE VOLUME:     0.09          CC
+                                  ACTIVITY:     169646.00 BECQUERELS
+                                   ISOTOPE:    6
+               MATERIAL CONTAINING ISOTOPE:    1
+                                  X CENTER:    -0.75 centimeters
+                                  Y CENTER:    -0.50 centimeters
+                                  Z CENTER:     0.00 centimeters
+                            INTERNAL RADIO:     0.00 centimeters
+                            EXTERNAL RADIO:     0.10 centimeters
+                                    HEIGHT:     3.00 centimeters
+                           PHI INCLINATION:     0.00       [DEG]
+                         THETA INCLINATION:     0.00       [DEG]
+                             DIRECTION PHI:     0.00 [DEG]
+                           DIRECTION THETA:     0.00 [DEG]
+                             INITIAL THETA:     0.00 [DEG]
+                               FINAL THETA:   180.00 [DEG]
+                     READ SOURCE NUMBER:    4
+                                      TYPE:  C
+          CONCENTRATION UNITS FOR ACTIVITY:T
+                             SOURCE VOLUME:     0.21          CC
+                                  ACTIVITY:     381703.51 BECQUERELS
+                                   ISOTOPE:    6
+               MATERIAL CONTAINING ISOTOPE:    1
+                                  X CENTER:    -0.30 centimeters
+                                  Y CENTER:    -0.50 centimeters
+                                  Z CENTER:     0.00 centimeters
+                            INTERNAL RADIO:     0.00 centimeters
+                            EXTERNAL RADIO:     0.15 centimeters
+                                    HEIGHT:     3.00 centimeters
+                           PHI INCLINATION:     0.00       [DEG]
+                         THETA INCLINATION:     0.00       [DEG]
+                             DIRECTION PHI:     0.00 [DEG]
+                           DIRECTION THETA:     0.00 [DEG]
+                             INITIAL THETA:     0.00 [DEG]
+                               FINAL THETA:   180.00 [DEG]
+                     READ SOURCE NUMBER:    5
+                                      TYPE:  C
+          CONCENTRATION UNITS FOR ACTIVITY:T
+                             SOURCE VOLUME:     0.38          CC
+                                  ACTIVITY:     678584.01 BECQUERELS
+                                   ISOTOPE:    6
+               MATERIAL CONTAINING ISOTOPE:    1
+                                  X CENTER:     0.25 centimeters
+                                  Y CENTER:    -0.50 centimeters
+                                  Z CENTER:     0.00 centimeters
+                            INTERNAL RADIO:     0.00 centimeters
+                            EXTERNAL RADIO:     0.20 centimeters
+                                    HEIGHT:     3.00 centimeters
+                           PHI INCLINATION:     0.00       [DEG]
+                         THETA INCLINATION:     0.00       [DEG]
+                             DIRECTION PHI:     0.00 [DEG]
+                           DIRECTION THETA:     0.00 [DEG]
+                             INITIAL THETA:     0.00 [DEG]
+                               FINAL THETA:   180.00 [DEG]
+                     READ SOURCE NUMBER:    6
+                                      TYPE:  C
+          CONCENTRATION UNITS FOR ACTIVITY:T
+                             SOURCE VOLUME:     0.59          CC
+                                  ACTIVITY:    1060287.52 BECQUERELS
+                                   ISOTOPE:    6
+               MATERIAL CONTAINING ISOTOPE:    1
+                                  X CENTER:     0.90 centimeters
+                                  Y CENTER:    -0.50 centimeters
+                                  Z CENTER:     0.00 centimeters
+                            INTERNAL RADIO:     0.00 centimeters
+                            EXTERNAL RADIO:     0.25 centimeters
+                                    HEIGHT:     3.00 centimeters
+                           PHI INCLINATION:     0.00       [DEG]
+                         THETA INCLINATION:     0.00       [DEG]
+                             DIRECTION PHI:     0.00 [DEG]
+                           DIRECTION THETA:     0.00 [DEG]
+                             INITIAL THETA:     0.00 [DEG]
+                               FINAL THETA:   180.00 [DEG]
+ READING COLD REGION
+ READING COLD REGION
+                            TOTAL ACTIVITY:   15056082.79 BECQUERELS
+ -------------- NSOURCES =            6
+ SOURCE FILE HAS BEEN READ
+
+ --> ISOTOPE DEFINITION. READING FILE isotope.inp...
+
+ READING INFORMATION FOR ISOTOPE:           6
+                          ATOMIC MASS Z:   31
+                           ISOTOPE NAME:Ga68   
+                      LIST OF PARTICLES:
+                                   CASCADE:    1
+                                      TYPE:   B+
+                    INITIAL OR MEAN ENERGY:1899100.00000 eV
+                   FRACTION(CASCADE/TOTAL):      0.87900      0.87900
+                                   CASCADE:    2
+                                      TYPE:   B+
+                    INITIAL OR MEAN ENERGY: 821800.00000 eV
+                   FRACTION(CASCADE/TOTAL):      0.01200      0.01200
+                                      TYPE:   G 
+                    INITIAL OR MEAN ENERGY:1077300.00000 eV
+                   FRACTION(CASCADE/TOTAL):      0.01200      0.01200
+                                   CASCADE:    3
+                                   CASCADE:    4
+                                      TYPE:   G 
+                    INITIAL OR MEAN ENERGY:1077300.00000 eV
+                   FRACTION(CASCADE/TOTAL):      0.01800      0.01800
+
+ THE MAXIMUM ENERGY IS:   2917431.0000000000       eV
+
+ --> CREATING PENELOPE CROSS SECTION DATABASE... 
+ C_ALLOW =            0
+ IFORB =            0
+ IENERGY(NISOT,IN),NISOT,IN   1899100.0000000000                1           1
+ C_ALLOW =            0
+ IFORB =            0
+ IENERGY(NISOT,IN),NISOT,IN   821800.00000000000                1           2
+ NUMBER OF BETA SPECTRA:           2
+
+ ---------------------------------------------
+ |            START SIMULATION               |
+ ---------------------------------------------
+
+ANGLE:     0.00 DEG
+
+TIME [SEC]:          0.000 DECAYS:            500 BUFFER STATUS:   4.67 %
+TIME [SEC]:          0.000 DECAYS:           1000 BUFFER STATUS:   9.26 %
+TIME [SEC]:          0.000 DECAYS:           1500 BUFFER STATUS:  13.78 %
+TIME [SEC]:          0.000 DECAYS:           2000 BUFFER STATUS:  18.48 %
+TIME [SEC]:          0.000 DECAYS:           2500 BUFFER STATUS:  23.38 %
+TIME [SEC]:          0.000 DECAYS:           3000 BUFFER STATUS:  27.93 %
+TIME [SEC]:          0.000 DECAYS:           3500 BUFFER STATUS:  32.56 %
+TIME [SEC]:          0.000 DECAYS:           4000 BUFFER STATUS:  37.39 %
+TIME [SEC]:          0.000 DECAYS:           4500 BUFFER STATUS:  41.88 %
+TIME [SEC]:          0.000 DECAYS:           5000 BUFFER STATUS:  46.69 %
+TIME [SEC]:          0.000 DECAYS:           5500 BUFFER STATUS:  51.46 %
+TIME [SEC]:          0.000 DECAYS:           6000 BUFFER STATUS:  56.16 %
+TIME [SEC]:          0.000 DECAYS:           6500 BUFFER STATUS:  61.04 %
+TIME [SEC]:          0.000 DECAYS:           7000 BUFFER STATUS:  65.95 %
+TIME [SEC]:          0.000 DECAYS:           7500 BUFFER STATUS:  70.67 %
+TIME [SEC]:          0.000 DECAYS:           8000 BUFFER STATUS:  75.29 %
+TIME [SEC]:          0.001 DECAYS:           8500 BUFFER STATUS:  79.80 %
+TIME [SEC]:          0.001 DECAYS:           9000 BUFFER STATUS:  84.60 %
+TIME [SEC]:          0.001 DECAYS:           9500 BUFFER STATUS:  89.24 %
+TIME [SEC]:          0.001 DECAYS:          10000 BUFFER STATUS:  93.87 %
+TIME [SEC]:          0.001 DECAYS:          10500 BUFFER STATUS:  98.60 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990055
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS          10045
+
+->             SINGLES:           8374
+          SINGLES RATE: 12750770.74 SINGLES/SEC
+            EFFICIENCY:                   41.68 %
+  TRIGGERS   SING/TRIG:           8374        1.00
+   COINCIDENCE SINGLES:            516
+           ENERGY LOST:           2900 --      562.02 %
+               PILE-UP:             72 --       13.95 %
+                GAMMAS:              0 --        0.00 %
+
+->        COINCIDENCES:             38
+     COINCIDENCIE RATE:    57861.15 COINC/SEC
+            EFFICIENCY:                    0.38 %
+                 TRUES:              5 --       13.16 %
+               RANDOMS:             17 --       44.74 %
+               SCATTER:              2 --        5.26 %
+               PILE-UP:              2 --        5.26 %
+            SELF-COINC:             12 --       31.58 %
+                   NEC:        1586.11
+
+            COINC/SING:   0.0045
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  6.56744613374462237E-004
+ FRAME:           1  FRAME TIME [SEC]=  6.56744613374462237E-004
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.001 DECAYS:          11000 BUFFER STATUS:   3.31 %
+TIME [SEC]:          0.001 DECAYS:          11500 BUFFER STATUS:   8.20 %
+TIME [SEC]:          0.001 DECAYS:          12000 BUFFER STATUS:  13.13 %
+TIME [SEC]:          0.001 DECAYS:          12500 BUFFER STATUS:  17.95 %
+TIME [SEC]:          0.001 DECAYS:          13000 BUFFER STATUS:  22.54 %
+TIME [SEC]:          0.001 DECAYS:          13500 BUFFER STATUS:  27.13 %
+TIME [SEC]:          0.001 DECAYS:          14000 BUFFER STATUS:  31.83 %
+TIME [SEC]:          0.001 DECAYS:          14500 BUFFER STATUS:  36.53 %
+TIME [SEC]:          0.001 DECAYS:          15000 BUFFER STATUS:  41.24 %
+TIME [SEC]:          0.001 DECAYS:          15500 BUFFER STATUS:  45.77 %
+TIME [SEC]:          0.001 DECAYS:          16000 BUFFER STATUS:  50.44 %
+TIME [SEC]:          0.001 DECAYS:          16500 BUFFER STATUS:  54.85 %
+TIME [SEC]:          0.001 DECAYS:          17000 BUFFER STATUS:  59.34 %
+TIME [SEC]:          0.001 DECAYS:          17500 BUFFER STATUS:  64.24 %
+TIME [SEC]:          0.001 DECAYS:          18000 BUFFER STATUS:  68.94 %
+TIME [SEC]:          0.001 DECAYS:          18500 BUFFER STATUS:  73.61 %
+TIME [SEC]:          0.001 DECAYS:          19000 BUFFER STATUS:  78.49 %
+TIME [SEC]:          0.001 DECAYS:          19500 BUFFER STATUS:  83.26 %
+TIME [SEC]:          0.001 DECAYS:          20000 BUFFER STATUS:  87.86 %
+TIME [SEC]:          0.001 DECAYS:          20500 BUFFER STATUS:  92.40 %
+TIME [SEC]:          0.001 DECAYS:          21000 BUFFER STATUS:  97.32 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990183
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS          20126
+
+->             SINGLES:          16587
+          SINGLES RATE: 12487666.52 SINGLES/SEC
+            EFFICIENCY:                   41.21 %
+  TRIGGERS   SING/TRIG:          16587        1.00
+   COINCIDENCE SINGLES:            994
+           ENERGY LOST:           5600 --      563.38 %
+               PILE-UP:            135 --       13.58 %
+                GAMMAS:              0 --        0.00 %
+
+->        COINCIDENCES:             69
+     COINCIDENCIE RATE:    51947.25 COINC/SEC
+            EFFICIENCY:                    0.34 %
+                 TRUES:             13 --       18.84 %
+               RANDOMS:             28 --       40.58 %
+               SCATTER:              2 --        2.90 %
+               PILE-UP:              2 --        2.90 %
+            SELF-COINC:             24 --       34.78 %
+                   NEC:        2958.91
+
+            COINC/SING:   0.0042
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  1.32827057600990112E-003
+ FRAME:           1  FRAME TIME [SEC]=  1.32827057600990112E-003
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.001 DECAYS:          21500 BUFFER STATUS:   1.94 %
+TIME [SEC]:          0.001 DECAYS:          22500 BUFFER STATUS:  11.45 %
+TIME [SEC]:          0.001 DECAYS:          23000 BUFFER STATUS:  16.09 %
+TIME [SEC]:          0.001 DECAYS:          23500 BUFFER STATUS:  20.84 %
+TIME [SEC]:          0.001 DECAYS:          24000 BUFFER STATUS:  25.75 %
+TIME [SEC]:          0.002 DECAYS:          24500 BUFFER STATUS:  30.46 %
+TIME [SEC]:          0.002 DECAYS:          25000 BUFFER STATUS:  35.16 %
+TIME [SEC]:          0.002 DECAYS:          25500 BUFFER STATUS:  39.69 %
+TIME [SEC]:          0.002 DECAYS:          26000 BUFFER STATUS:  44.65 %
+TIME [SEC]:          0.002 DECAYS:          26500 BUFFER STATUS:  49.51 %
+TIME [SEC]:          0.002 DECAYS:          27000 BUFFER STATUS:  54.22 %
+TIME [SEC]:          0.002 DECAYS:          27500 BUFFER STATUS:  58.85 %
+TIME [SEC]:          0.002 DECAYS:          28000 BUFFER STATUS:  63.40 %
+TIME [SEC]:          0.002 DECAYS:          28500 BUFFER STATUS:  67.98 %
+TIME [SEC]:          0.002 DECAYS:          29000 BUFFER STATUS:  72.81 %
+TIME [SEC]:          0.002 DECAYS:          29500 BUFFER STATUS:  77.83 %
+TIME [SEC]:          0.002 DECAYS:          30000 BUFFER STATUS:  82.51 %
+TIME [SEC]:          0.002 DECAYS:          30500 BUFFER STATUS:  87.23 %
+TIME [SEC]:          0.002 DECAYS:          31000 BUFFER STATUS:  91.74 %
+TIME [SEC]:          0.002 DECAYS:          31500 BUFFER STATUS:  96.23 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990625
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS          30140
+
+->             SINGLES:          24851
+          SINGLES RATE: 12464558.29 SINGLES/SEC
+            EFFICIENCY:                   41.23 %
+  TRIGGERS   SING/TRIG:          24851        1.00
+   COINCIDENCE SINGLES:           1464
+           ENERGY LOST:           8474 --      578.83 %
+               PILE-UP:            186 --       12.70 %
+                GAMMAS:              0 --        0.00 %
+
+->        COINCIDENCES:             93
+     COINCIDENCIE RATE:    46646.17 COINC/SEC
+            EFFICIENCY:                    0.31 %
+                 TRUES:             22 --       23.66 %
+               RANDOMS:             35 --       37.63 %
+               SCATTER:              4 --        4.30 %
+               PILE-UP:              2 --        2.15 %
+            SELF-COINC:             30 --       32.26 %
+                   NEC:        3979.68
+
+            COINC/SING:   0.0037
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  1.99373290499621969E-003
+ FRAME:           1  FRAME TIME [SEC]=  1.99373290499621969E-003
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.002 DECAYS:          32000 BUFFER STATUS:   1.16 %
+TIME [SEC]:          0.002 DECAYS:          32500 BUFFER STATUS:   6.02 %
+TIME [SEC]:          0.002 DECAYS:          33000 BUFFER STATUS:  10.73 %
+TIME [SEC]:          0.002 DECAYS:          33500 BUFFER STATUS:  15.65 %
+TIME [SEC]:          0.002 DECAYS:          34000 BUFFER STATUS:  20.39 %
+TIME [SEC]:          0.002 DECAYS:          34500 BUFFER STATUS:  25.07 %
+TIME [SEC]:          0.002 DECAYS:          35000 BUFFER STATUS:  29.89 %
+TIME [SEC]:          0.002 DECAYS:          35500 BUFFER STATUS:  34.61 %
+TIME [SEC]:          0.002 DECAYS:          36500 BUFFER STATUS:  44.43 %
+TIME [SEC]:          0.002 DECAYS:          37000 BUFFER STATUS:  49.05 %
+TIME [SEC]:          0.002 DECAYS:          37500 BUFFER STATUS:  53.62 %
+TIME [SEC]:          0.002 DECAYS:          38000 BUFFER STATUS:  58.38 %
+TIME [SEC]:          0.002 DECAYS:          38500 BUFFER STATUS:  63.03 %
+TIME [SEC]:          0.002 DECAYS:          39000 BUFFER STATUS:  67.75 %
+TIME [SEC]:          0.002 DECAYS:          39500 BUFFER STATUS:  72.30 %
+TIME [SEC]:          0.002 DECAYS:          40000 BUFFER STATUS:  76.92 %
+TIME [SEC]:          0.003 DECAYS:          40500 BUFFER STATUS:  81.80 %
+TIME [SEC]:          0.003 DECAYS:          41500 BUFFER STATUS:  91.25 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990682
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS          40057
+
+->             SINGLES:          33146
+          SINGLES RATE: 12549983.76 SINGLES/SEC
+            EFFICIENCY:                   41.37 %
+  TRIGGERS   SING/TRIG:          33146        1.00
+   COINCIDENCE SINGLES:           1991
+           ENERGY LOST:          11260 --      565.54 %
+               PILE-UP:            246 --       12.36 %
+                GAMMAS:              0 --        0.00 %
+
+->        COINCIDENCES:            129
+     COINCIDENCIE RATE:    48842.93 COINC/SEC
+            EFFICIENCY:                    0.32 %
+                 TRUES:             36 --       27.91 %
+               RANDOMS:             44 --       34.11 %
+               SCATTER:              4 --        3.10 %
+               PILE-UP:              5 --        3.88 %
+            SELF-COINC:             40 --       31.01 %
+                   NEC:        5841.68
+
+            COINC/SING:   0.0039
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  2.64111895609061426E-003
+ FRAME:           1  FRAME TIME [SEC]=  2.64111895609061426E-003
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.003 DECAYS:          42500 BUFFER STATUS:   0.83 %
+TIME [SEC]:          0.003 DECAYS:          43000 BUFFER STATUS:   5.77 %
+TIME [SEC]:          0.003 DECAYS:          44000 BUFFER STATUS:  15.22 %
+TIME [SEC]:          0.003 DECAYS:          44500 BUFFER STATUS:  20.03 %
+TIME [SEC]:          0.003 DECAYS:          45000 BUFFER STATUS:  24.75 %
+TIME [SEC]:          0.003 DECAYS:          45500 BUFFER STATUS:  29.19 %
+TIME [SEC]:          0.003 DECAYS:          46000 BUFFER STATUS:  33.89 %
+TIME [SEC]:          0.003 DECAYS:          46500 BUFFER STATUS:  38.89 %
+TIME [SEC]:          0.003 DECAYS:          47000 BUFFER STATUS:  43.84 %
+TIME [SEC]:          0.003 DECAYS:          47500 BUFFER STATUS:  48.65 %
+TIME [SEC]:          0.003 DECAYS:          48000 BUFFER STATUS:  53.06 %
+TIME [SEC]:          0.003 DECAYS:          48500 BUFFER STATUS:  57.47 %
+TIME [SEC]:          0.003 DECAYS:          49000 BUFFER STATUS:  62.15 %
+TIME [SEC]:          0.003 DECAYS:          49500 BUFFER STATUS:  67.11 %
+TIME [SEC]:          0.003 DECAYS:          50500 BUFFER STATUS:  76.53 %
+TIME [SEC]:          0.003 DECAYS:          51000 BUFFER STATUS:  81.28 %
+TIME [SEC]:          0.003 DECAYS:          51500 BUFFER STATUS:  85.55 %
+TIME [SEC]:          0.003 DECAYS:          52000 BUFFER STATUS:  90.61 %
+TIME [SEC]:          0.003 DECAYS:          52500 BUFFER STATUS:  95.45 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990896
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS          50054
+
+->             SINGLES:          41335
+          SINGLES RATE: 12508941.03 SINGLES/SEC
+            EFFICIENCY:                   41.29 %
+  TRIGGERS   SING/TRIG:          41335        1.00
+   COINCIDENCE SINGLES:           2472
+           ENERGY LOST:          14014 --      566.91 %
+               PILE-UP:            312 --       12.62 %
+                GAMMAS:              0 --        0.00 %
+
+->        COINCIDENCES:            151
+     COINCIDENCIE RATE:    45696.14 COINC/SEC
+            EFFICIENCY:                    0.30 %
+                 TRUES:             39 --       25.83 %
+               RANDOMS:             52 --       34.44 %
+               SCATTER:              7 --        4.64 %
+               PILE-UP:              9 --        5.96 %
+            SELF-COINC:             44 --       29.14 %
+                   NEC:        4696.84
+
+            COINC/SING:   0.0037
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  3.30443639470000576E-003
+ FRAME:           1  FRAME TIME [SEC]=  3.30443639470000576E-003
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.003 DECAYS:          53000 BUFFER STATUS:   0.65 %
+TIME [SEC]:          0.003 DECAYS:          53500 BUFFER STATUS:   5.58 %
+TIME [SEC]:          0.003 DECAYS:          54000 BUFFER STATUS:  10.55 %
+TIME [SEC]:          0.003 DECAYS:          54500 BUFFER STATUS:  15.07 %
+TIME [SEC]:          0.003 DECAYS:          55500 BUFFER STATUS:  24.58 %
+TIME [SEC]:          0.003 DECAYS:          56000 BUFFER STATUS:  29.32 %
+TIME [SEC]:          0.004 DECAYS:          56500 BUFFER STATUS:  34.22 %
+TIME [SEC]:          0.004 DECAYS:          57000 BUFFER STATUS:  38.88 %
+TIME [SEC]:          0.004 DECAYS:          57500 BUFFER STATUS:  43.58 %
+TIME [SEC]:          0.004 DECAYS:          58500 BUFFER STATUS:  53.04 %
+TIME [SEC]:          0.004 DECAYS:          59000 BUFFER STATUS:  57.50 %
+TIME [SEC]:          0.004 DECAYS:          59500 BUFFER STATUS:  62.38 %
+TIME [SEC]:          0.004 DECAYS:          60000 BUFFER STATUS:  67.30 %
+TIME [SEC]:          0.004 DECAYS:          60500 BUFFER STATUS:  72.30 %
+TIME [SEC]:          0.004 DECAYS:          61000 BUFFER STATUS:  77.03 %
+TIME [SEC]:          0.004 DECAYS:          61500 BUFFER STATUS:  81.74 %
+TIME [SEC]:          0.004 DECAYS:          62000 BUFFER STATUS:  86.68 %
+TIME [SEC]:          0.004 DECAYS:          62500 BUFFER STATUS:  91.67 %
+TIME [SEC]:          0.004 DECAYS:          63000 BUFFER STATUS:  96.27 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990298
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS          59962
+
+->             SINGLES:          49729
+          SINGLES RATE: 12570088.45 SINGLES/SEC
+            EFFICIENCY:                   41.47 %
+  TRIGGERS   SING/TRIG:          49729        1.00
+   COINCIDENCE SINGLES:           2994
+           ENERGY LOST:          16827 --      562.02 %
+               PILE-UP:            386 --       12.89 %
+                GAMMAS:              0 --        0.00 %
+
+->        COINCIDENCES:            191
+     COINCIDENCIE RATE:    48279.41 COINC/SEC
+            EFFICIENCY:                    0.32 %
+                 TRUES:             49 --       25.65 %
+               RANDOMS:             62 --       32.46 %
+               SCATTER:              8 --        4.19 %
+               PILE-UP:             14 --        7.33 %
+            SELF-COINC:             58 --       30.37 %
+                   NEC:        5100.04
+
+            COINC/SING:   0.0038
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  3.95613763509130353E-003
+ FRAME:           1  FRAME TIME [SEC]=  3.95613763509130353E-003
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.004 DECAYS:          63500 BUFFER STATUS:   1.10 %
+TIME [SEC]:          0.004 DECAYS:          64000 BUFFER STATUS:   5.94 %
+TIME [SEC]:          0.004 DECAYS:          65000 BUFFER STATUS:  15.15 %
+TIME [SEC]:          0.004 DECAYS:          65500 BUFFER STATUS:  19.91 %
+TIME [SEC]:          0.004 DECAYS:          66000 BUFFER STATUS:  24.84 %
+TIME [SEC]:          0.004 DECAYS:          66500 BUFFER STATUS:  29.50 %
+TIME [SEC]:          0.004 DECAYS:          67000 BUFFER STATUS:  34.08 %
+TIME [SEC]:          0.004 DECAYS:          67500 BUFFER STATUS:  38.83 %
+TIME [SEC]:          0.004 DECAYS:          68000 BUFFER STATUS:  43.42 %
+TIME [SEC]:          0.004 DECAYS:          68500 BUFFER STATUS:  48.18 %
+TIME [SEC]:          0.004 DECAYS:          69000 BUFFER STATUS:  53.02 %
+TIME [SEC]:          0.004 DECAYS:          69500 BUFFER STATUS:  57.72 %
+TIME [SEC]:          0.004 DECAYS:          70000 BUFFER STATUS:  62.46 %
+TIME [SEC]:          0.004 DECAYS:          70500 BUFFER STATUS:  67.14 %
+TIME [SEC]:          0.004 DECAYS:          71000 BUFFER STATUS:  72.14 %
+TIME [SEC]:          0.004 DECAYS:          71500 BUFFER STATUS:  76.80 %
+TIME [SEC]:          0.004 DECAYS:          72000 BUFFER STATUS:  81.44 %
+TIME [SEC]:          0.005 DECAYS:          72500 BUFFER STATUS:  86.36 %
+TIME [SEC]:          0.005 DECAYS:          73000 BUFFER STATUS:  91.21 %
+TIME [SEC]:          0.005 DECAYS:          73500 BUFFER STATUS:  95.88 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990232
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS          69929
+
+->             SINGLES:          58045
+          SINGLES RATE: 12578025.45 SINGLES/SEC
+            EFFICIENCY:                   41.50 %
+  TRIGGERS   SING/TRIG:          58045        1.00
+   COINCIDENCE SINGLES:           3505
+           ENERGY LOST:          19659 --      560.88 %
+               PILE-UP:            457 --       13.04 %
+                GAMMAS:              0 --        0.00 %
+
+->        COINCIDENCES:            227
+     COINCIDENCIE RATE:    49189.62 COINC/SEC
+            EFFICIENCY:                    0.32 %
+                 TRUES:             63 --       27.75 %
+               RANDOMS:             72 --       31.72 %
+               SCATTER:             10 --        4.41 %
+               PILE-UP:             16 --        7.05 %
+            SELF-COINC:             66 --       29.07 %
+                   NEC:        5931.45
+
+            COINC/SING:   0.0039
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  4.61479428642051336E-003
+ FRAME:           1  FRAME TIME [SEC]=  4.61479428642051336E-003
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.005 DECAYS:          74000 BUFFER STATUS:   0.83 %
+TIME [SEC]:          0.005 DECAYS:          74500 BUFFER STATUS:   5.37 %
+TIME [SEC]:          0.005 DECAYS:          75000 BUFFER STATUS:  10.14 %
+TIME [SEC]:          0.005 DECAYS:          75500 BUFFER STATUS:  14.91 %
+TIME [SEC]:          0.005 DECAYS:          76000 BUFFER STATUS:  19.65 %
+TIME [SEC]:          0.005 DECAYS:          76500 BUFFER STATUS:  24.24 %
+TIME [SEC]:          0.005 DECAYS:          77000 BUFFER STATUS:  28.98 %
+TIME [SEC]:          0.005 DECAYS:          77500 BUFFER STATUS:  33.81 %
+TIME [SEC]:          0.005 DECAYS:          78000 BUFFER STATUS:  38.54 %
+TIME [SEC]:          0.005 DECAYS:          78500 BUFFER STATUS:  43.17 %
+TIME [SEC]:          0.005 DECAYS:          79000 BUFFER STATUS:  47.73 %
+TIME [SEC]:          0.005 DECAYS:          79500 BUFFER STATUS:  52.59 %
+TIME [SEC]:          0.005 DECAYS:          80000 BUFFER STATUS:  57.21 %
+TIME [SEC]:          0.005 DECAYS:          81000 BUFFER STATUS:  66.51 %
+TIME [SEC]:          0.005 DECAYS:          81500 BUFFER STATUS:  71.32 %
+TIME [SEC]:          0.005 DECAYS:          82000 BUFFER STATUS:  76.03 %
+TIME [SEC]:          0.005 DECAYS:          82500 BUFFER STATUS:  80.76 %
+TIME [SEC]:          0.005 DECAYS:          83000 BUFFER STATUS:  85.28 %
+TIME [SEC]:          0.005 DECAYS:          83500 BUFFER STATUS:  89.93 %
+TIME [SEC]:          0.005 DECAYS:          84000 BUFFER STATUS:  94.57 %
+TIME [SEC]:          0.005 DECAYS:          84500 BUFFER STATUS:  99.22 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990793
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS          79976
+
+->             SINGLES:          66324
+          SINGLES RATE: 12577400.34 SINGLES/SEC
+            EFFICIENCY:                   41.46 %
+  TRIGGERS   SING/TRIG:          66324        1.00
+   COINCIDENCE SINGLES:           3988
+           ENERGY LOST:          22327 --      559.85 %
+               PILE-UP:            535 --       13.42 %
+                GAMMAS:              0 --        0.00 %
+
+->        COINCIDENCES:            257
+     COINCIDENCIE RATE:    48736.38 COINC/SEC
+            EFFICIENCY:                    0.32 %
+                 TRUES:             72 --       28.02 %
+               RANDOMS:             77 --       29.96 %
+               SCATTER:             13 --        5.06 %
+               PILE-UP:             19 --        7.39 %
+            SELF-COINC:             76 --       29.57 %
+                   NEC:        6068.34
+
+            COINC/SING:   0.0039
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  5.27326778127602119E-003
+ FRAME:           1  FRAME TIME [SEC]=  5.27326778127602119E-003
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.005 DECAYS:          85000 BUFFER STATUS:   4.19 %
+TIME [SEC]:          0.005 DECAYS:          85500 BUFFER STATUS:   8.92 %
+TIME [SEC]:          0.005 DECAYS:          86000 BUFFER STATUS:  13.62 %
+TIME [SEC]:          0.005 DECAYS:          86500 BUFFER STATUS:  18.28 %
+TIME [SEC]:          0.005 DECAYS:          87000 BUFFER STATUS:  22.92 %
+TIME [SEC]:          0.005 DECAYS:          87500 BUFFER STATUS:  27.80 %
+TIME [SEC]:          0.005 DECAYS:          88000 BUFFER STATUS:  32.55 %
+TIME [SEC]:          0.006 DECAYS:          88500 BUFFER STATUS:  37.02 %
+TIME [SEC]:          0.006 DECAYS:          89000 BUFFER STATUS:  41.80 %
+TIME [SEC]:          0.006 DECAYS:          89500 BUFFER STATUS:  46.43 %
+TIME [SEC]:          0.006 DECAYS:          90000 BUFFER STATUS:  51.08 %
+TIME [SEC]:          0.006 DECAYS:          91000 BUFFER STATUS:  60.49 %
+TIME [SEC]:          0.006 DECAYS:          91500 BUFFER STATUS:  65.19 %
+TIME [SEC]:          0.006 DECAYS:          92000 BUFFER STATUS:  69.88 %
+TIME [SEC]:          0.006 DECAYS:          92500 BUFFER STATUS:  74.66 %
+TIME [SEC]:          0.006 DECAYS:          93000 BUFFER STATUS:  79.38 %
+TIME [SEC]:          0.006 DECAYS:          93500 BUFFER STATUS:  84.07 %
+TIME [SEC]:          0.006 DECAYS:          94500 BUFFER STATUS:  93.18 %
+TIME [SEC]:          0.006 DECAYS:          95000 BUFFER STATUS:  97.92 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990049
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS          90070
+
+->             SINGLES:          74532
+          SINGLES RATE: 12557851.66 SINGLES/SEC
+            EFFICIENCY:                   41.37 %
+  TRIGGERS   SING/TRIG:          74532        1.00
+   COINCIDENCE SINGLES:           4453
+           ENERGY LOST:          25111 --      563.91 %
+               PILE-UP:            594 --       13.34 %
+                GAMMAS:              0 --        0.00 %
+
+->        COINCIDENCES:            279
+     COINCIDENCIE RATE:    47008.54 COINC/SEC
+            EFFICIENCY:                    0.31 %
+                 TRUES:             77 --       27.60 %
+               RANDOMS:             86 --       30.82 %
+               SCATTER:             13 --        4.66 %
+               PILE-UP:             20 --        7.17 %
+            SELF-COINC:             83 --       29.75 %
+                   NEC:        5675.99
+
+            COINC/SING:   0.0037
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  5.93509160587447904E-003
+ FRAME:           1  FRAME TIME [SEC]=  5.93509160587447904E-003
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.006 DECAYS:          95500 BUFFER STATUS:   2.58 %
+TIME [SEC]:          0.006 DECAYS:          96000 BUFFER STATUS:   7.34 %
+TIME [SEC]:          0.006 DECAYS:          96500 BUFFER STATUS:  12.10 %
+TIME [SEC]:          0.006 DECAYS:          97500 BUFFER STATUS:  21.62 %
+TIME [SEC]:          0.006 DECAYS:          98000 BUFFER STATUS:  26.40 %
+TIME [SEC]:          0.006 DECAYS:          98500 BUFFER STATUS:  31.00 %
+TIME [SEC]:          0.006 DECAYS:          99000 BUFFER STATUS:  35.76 %
+TIME [SEC]:          0.006 DECAYS:          99500 BUFFER STATUS:  40.32 %
+TIME [SEC]:          0.006 DECAYS:         100000 BUFFER STATUS:  45.08 %
+TIME [SEC]:          0.006 DECAYS:         100500 BUFFER STATUS:  49.78 %
+TIME [SEC]:          0.006 DECAYS:         101000 BUFFER STATUS:  54.35 %
+TIME [SEC]:          0.006 DECAYS:         101500 BUFFER STATUS:  58.95 %
+TIME [SEC]:          0.006 DECAYS:         102000 BUFFER STATUS:  63.52 %
+TIME [SEC]:          0.006 DECAYS:         102500 BUFFER STATUS:  68.31 %
+TIME [SEC]:          0.006 DECAYS:         103000 BUFFER STATUS:  72.91 %
+TIME [SEC]:          0.006 DECAYS:         104000 BUFFER STATUS:  82.35 %
+TIME [SEC]:          0.007 DECAYS:         104500 BUFFER STATUS:  87.02 %
+TIME [SEC]:          0.007 DECAYS:         105000 BUFFER STATUS:  91.82 %
+TIME [SEC]:          0.007 DECAYS:         105500 BUFFER STATUS:  96.53 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990120
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS         100092
+
+->             SINGLES:          82737
+          SINGLES RATE: 12560691.52 SINGLES/SEC
+            EFFICIENCY:                   41.33 %
+  TRIGGERS   SING/TRIG:          82737        1.00
+   COINCIDENCE SINGLES:           4964
+           ENERGY LOST:          27858 --      561.20 %
+               PILE-UP:            674 --       13.58 %
+                GAMMAS:              0 --        0.00 %
+
+->        COINCIDENCES:            301
+     COINCIDENCIE RATE:    45696.22 COINC/SEC
+            EFFICIENCY:                    0.30 %
+                 TRUES:             79 --       26.25 %
+               RANDOMS:             97 --       32.23 %
+               SCATTER:             16 --        5.32 %
+               PILE-UP:             21 --        6.98 %
+            SELF-COINC:             88 --       29.24 %
+                   NEC:        4934.77
+
+            COINC/SING:   0.0036
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  6.58697810364667746E-003
+ FRAME:           1  FRAME TIME [SEC]=  6.58697810364667746E-003
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.007 DECAYS:         106000 BUFFER STATUS:   1.62 %
+TIME [SEC]:          0.007 DECAYS:         106500 BUFFER STATUS:   6.05 %
+TIME [SEC]:          0.007 DECAYS:         107000 BUFFER STATUS:  10.76 %
+TIME [SEC]:          0.007 DECAYS:         107500 BUFFER STATUS:  15.44 %
+TIME [SEC]:          0.007 DECAYS:         108000 BUFFER STATUS:  20.35 %
+TIME [SEC]:          0.007 DECAYS:         108500 BUFFER STATUS:  25.03 %
+TIME [SEC]:          0.007 DECAYS:         109000 BUFFER STATUS:  29.74 %
+TIME [SEC]:          0.007 DECAYS:         109500 BUFFER STATUS:  34.80 %
+TIME [SEC]:          0.007 DECAYS:         110000 BUFFER STATUS:  39.24 %
+TIME [SEC]:          0.007 DECAYS:         110500 BUFFER STATUS:  44.05 %
+TIME [SEC]:          0.007 DECAYS:         111000 BUFFER STATUS:  48.51 %
+TIME [SEC]:          0.007 DECAYS:         111500 BUFFER STATUS:  53.19 %
+TIME [SEC]:          0.007 DECAYS:         112000 BUFFER STATUS:  58.01 %
+TIME [SEC]:          0.007 DECAYS:         112500 BUFFER STATUS:  62.64 %
+TIME [SEC]:          0.007 DECAYS:         113000 BUFFER STATUS:  67.34 %
+TIME [SEC]:          0.007 DECAYS:         113500 BUFFER STATUS:  72.05 %
+TIME [SEC]:          0.007 DECAYS:         114000 BUFFER STATUS:  77.00 %
+TIME [SEC]:          0.007 DECAYS:         115000 BUFFER STATUS:  86.63 %
+TIME [SEC]:          0.007 DECAYS:         115500 BUFFER STATUS:  91.76 %
+TIME [SEC]:          0.007 DECAYS:         116000 BUFFER STATUS:  96.49 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990457
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS         109989
+
+->             SINGLES:          91086
+          SINGLES RATE: 12587131.26 SINGLES/SEC
+            EFFICIENCY:                   41.41 %
+  TRIGGERS   SING/TRIG:          91086        1.00
+   COINCIDENCE SINGLES:           5478
+           ENERGY LOST:          30732 --      561.01 %
+               PILE-UP:            742 --       13.55 %
+                GAMMAS:              0 --        0.00 %
+
+->        COINCIDENCES:            328
+     COINCIDENCIE RATE:    45326.16 COINC/SEC
+            EFFICIENCY:                    0.30 %
+                 TRUES:             94 --       28.66 %
+               RANDOMS:            103 --       31.40 %
+               SCATTER:             18 --        5.49 %
+               PILE-UP:             21 --        6.40 %
+            SELF-COINC:             92 --       28.05 %
+                   NEC:        5679.27
+
+            COINC/SING:   0.0036
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  7.23643839892322994E-003
+ FRAME:           1  FRAME TIME [SEC]=  7.23643839892322994E-003
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.007 DECAYS:         116500 BUFFER STATUS:   1.47 %
+TIME [SEC]:          0.007 DECAYS:         117000 BUFFER STATUS:   6.20 %
+TIME [SEC]:          0.007 DECAYS:         117500 BUFFER STATUS:  10.71 %
+TIME [SEC]:          0.007 DECAYS:         118000 BUFFER STATUS:  15.35 %
+TIME [SEC]:          0.007 DECAYS:         118500 BUFFER STATUS:  20.15 %
+TIME [SEC]:          0.007 DECAYS:         119000 BUFFER STATUS:  24.85 %
+TIME [SEC]:          0.007 DECAYS:         119500 BUFFER STATUS:  29.63 %
+TIME [SEC]:          0.007 DECAYS:         120000 BUFFER STATUS:  34.34 %
+TIME [SEC]:          0.007 DECAYS:         120500 BUFFER STATUS:  39.03 %
+TIME [SEC]:          0.008 DECAYS:         121000 BUFFER STATUS:  43.63 %
+TIME [SEC]:          0.008 DECAYS:         121500 BUFFER STATUS:  48.24 %
+TIME [SEC]:          0.008 DECAYS:         122000 BUFFER STATUS:  53.16 %
+TIME [SEC]:          0.008 DECAYS:         122500 BUFFER STATUS:  57.88 %
+TIME [SEC]:          0.008 DECAYS:         123000 BUFFER STATUS:  62.63 %
+TIME [SEC]:          0.008 DECAYS:         123500 BUFFER STATUS:  67.53 %
+TIME [SEC]:          0.008 DECAYS:         124000 BUFFER STATUS:  72.31 %
+TIME [SEC]:          0.008 DECAYS:         124500 BUFFER STATUS:  76.94 %
+TIME [SEC]:          0.008 DECAYS:         125000 BUFFER STATUS:  81.81 %
+TIME [SEC]:          0.008 DECAYS:         125500 BUFFER STATUS:  86.54 %
+TIME [SEC]:          0.008 DECAYS:         126000 BUFFER STATUS:  91.30 %
+TIME [SEC]:          0.008 DECAYS:         126500 BUFFER STATUS:  95.81 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990220
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS         119963
+
+->             SINGLES:          99372
+          SINGLES RATE: 12581667.54 SINGLES/SEC
+            EFFICIENCY:                   41.42 %
+  TRIGGERS   SING/TRIG:          99372        1.00
+   COINCIDENCE SINGLES:           5968
+           ENERGY LOST:          33590 --      562.84 %
+               PILE-UP:            800 --       13.40 %
+                GAMMAS:              0 --        0.00 %
+
+->        COINCIDENCES:            358
+     COINCIDENCIE RATE:    45327.02 COINC/SEC
+            EFFICIENCY:                    0.30 %
+                 TRUES:            102 --       28.49 %
+               RANDOMS:            117 --       32.68 %
+               SCATTER:             18 --        5.03 %
+               PILE-UP:             23 --        6.42 %
+            SELF-COINC:             98 --       27.37 %
+                   NEC:        5558.10
+
+            COINC/SING:   0.0036
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  7.89815814523354802E-003
+ FRAME:           1  FRAME TIME [SEC]=  7.89815814523354802E-003
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.008 DECAYS:         127000 BUFFER STATUS:   0.85 %
+TIME [SEC]:          0.008 DECAYS:         127500 BUFFER STATUS:   5.48 %
+TIME [SEC]:          0.008 DECAYS:         128000 BUFFER STATUS:  10.27 %
+TIME [SEC]:          0.008 DECAYS:         128500 BUFFER STATUS:  14.74 %
+TIME [SEC]:          0.008 DECAYS:         129000 BUFFER STATUS:  19.36 %
+TIME [SEC]:          0.008 DECAYS:         129500 BUFFER STATUS:  23.94 %
+TIME [SEC]:          0.008 DECAYS:         130000 BUFFER STATUS:  28.52 %
+TIME [SEC]:          0.008 DECAYS:         130500 BUFFER STATUS:  33.27 %
+TIME [SEC]:          0.008 DECAYS:         131000 BUFFER STATUS:  37.81 %
+TIME [SEC]:          0.008 DECAYS:         131500 BUFFER STATUS:  42.62 %
+TIME [SEC]:          0.008 DECAYS:         132000 BUFFER STATUS:  47.41 %
+TIME [SEC]:          0.008 DECAYS:         132500 BUFFER STATUS:  52.14 %
+TIME [SEC]:          0.008 DECAYS:         133000 BUFFER STATUS:  56.89 %
+TIME [SEC]:          0.008 DECAYS:         133500 BUFFER STATUS:  61.68 %
+TIME [SEC]:          0.008 DECAYS:         134000 BUFFER STATUS:  66.43 %
+TIME [SEC]:          0.008 DECAYS:         134500 BUFFER STATUS:  70.96 %
+TIME [SEC]:          0.008 DECAYS:         135000 BUFFER STATUS:  75.83 %
+TIME [SEC]:          0.008 DECAYS:         135500 BUFFER STATUS:  80.40 %
+TIME [SEC]:          0.008 DECAYS:         136000 BUFFER STATUS:  85.14 %
+TIME [SEC]:          0.008 DECAYS:         136500 BUFFER STATUS:  90.06 %
+TIME [SEC]:          0.009 DECAYS:         137000 BUFFER STATUS:  94.83 %
+TIME [SEC]:          0.009 DECAYS:         137500 BUFFER STATUS:  99.63 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990264
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS         129916
+
+->             SINGLES:         107577
+          SINGLES RATE: 12579798.45 SINGLES/SEC
+            EFFICIENCY:                   41.40 %
+  TRIGGERS   SING/TRIG:         107577        1.00
+   COINCIDENCE SINGLES:           6413
+           ENERGY LOST:          36304 --      566.10 %
+               PILE-UP:            855 --       13.33 %
+                GAMMAS:              0 --        0.00 %
+
+->        COINCIDENCES:            384
+     COINCIDENCIE RATE:    44904.05 COINC/SEC
+            EFFICIENCY:                    0.30 %
+                 TRUES:            109 --       28.39 %
+               RANDOMS:            123 --       32.03 %
+               SCATTER:             19 --        4.95 %
+               PILE-UP:             25 --        6.51 %
+            SELF-COINC:            108 --       28.13 %
+                   NEC:        5535.20
+
+            COINC/SING:   0.0036
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  8.55156784981343614E-003
+ FRAME:           1  FRAME TIME [SEC]=  8.55156784981343614E-003
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.009 DECAYS:         138500 BUFFER STATUS:   9.24 %
+TIME [SEC]:          0.009 DECAYS:         139000 BUFFER STATUS:  13.80 %
+TIME [SEC]:          0.009 DECAYS:         139500 BUFFER STATUS:  18.31 %
+TIME [SEC]:          0.009 DECAYS:         140000 BUFFER STATUS:  22.87 %
+TIME [SEC]:          0.009 DECAYS:         140500 BUFFER STATUS:  27.81 %
+TIME [SEC]:          0.009 DECAYS:         141000 BUFFER STATUS:  32.42 %
+TIME [SEC]:          0.009 DECAYS:         141500 BUFFER STATUS:  37.19 %
+TIME [SEC]:          0.009 DECAYS:         142000 BUFFER STATUS:  41.92 %
+TIME [SEC]:          0.009 DECAYS:         142500 BUFFER STATUS:  46.36 %
+TIME [SEC]:          0.009 DECAYS:         143000 BUFFER STATUS:  50.87 %
+TIME [SEC]:          0.009 DECAYS:         143500 BUFFER STATUS:  55.65 %
+TIME [SEC]:          0.009 DECAYS:         144000 BUFFER STATUS:  60.21 %
+TIME [SEC]:          0.009 DECAYS:         144500 BUFFER STATUS:  65.00 %
+TIME [SEC]:          0.009 DECAYS:         145000 BUFFER STATUS:  69.83 %
+TIME [SEC]:          0.009 DECAYS:         145500 BUFFER STATUS:  74.62 %
+TIME [SEC]:          0.009 DECAYS:         146000 BUFFER STATUS:  79.28 %
+TIME [SEC]:          0.009 DECAYS:         146500 BUFFER STATUS:  83.84 %
+TIME [SEC]:          0.009 DECAYS:         147000 BUFFER STATUS:  88.63 %
+TIME [SEC]:          0.009 DECAYS:         147500 BUFFER STATUS:  93.47 %
+TIME [SEC]:          0.009 DECAYS:         148000 BUFFER STATUS:  98.15 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990135
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS         140021
+
+->             SINGLES:         115893
+          SINGLES RATE: 12585616.90 SINGLES/SEC
+            EFFICIENCY:                   41.38 %
+  TRIGGERS   SING/TRIG:         115893        1.00
+   COINCIDENCE SINGLES:           6907
+           ENERGY LOST:          39041 --      565.24 %
+               PILE-UP:            918 --       13.29 %
+                GAMMAS:              0 --        0.00 %
+
+->        COINCIDENCES:            414
+     COINCIDENCIE RATE:    44959.10 COINC/SEC
+            EFFICIENCY:                    0.30 %
+                 TRUES:            118 --       28.50 %
+               RANDOMS:            134 --       32.37 %
+               SCATTER:             23 --        5.56 %
+               PILE-UP:             27 --        6.52 %
+            SELF-COINC:            112 --       27.05 %
+                   NEC:        5498.56
+
+            COINC/SING:   0.0036
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  9.20836863931510582E-003
+ FRAME:           1  FRAME TIME [SEC]=  9.20836863931510582E-003
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.009 DECAYS:         148500 BUFFER STATUS:   3.20 %
+TIME [SEC]:          0.009 DECAYS:         149000 BUFFER STATUS:   8.04 %
+TIME [SEC]:          0.009 DECAYS:         149500 BUFFER STATUS:  12.75 %
+TIME [SEC]:          0.009 DECAYS:         150000 BUFFER STATUS:  17.25 %
+TIME [SEC]:          0.009 DECAYS:         150500 BUFFER STATUS:  21.86 %
+TIME [SEC]:          0.009 DECAYS:         151000 BUFFER STATUS:  26.51 %
+TIME [SEC]:          0.009 DECAYS:         151500 BUFFER STATUS:  31.00 %
+TIME [SEC]:          0.009 DECAYS:         152000 BUFFER STATUS:  35.55 %
+TIME [SEC]:          0.009 DECAYS:         152500 BUFFER STATUS:  40.39 %
+TIME [SEC]:          0.010 DECAYS:         153000 BUFFER STATUS:  45.33 %
+TIME [SEC]:          0.010 DECAYS:         153500 BUFFER STATUS:  49.88 %
+TIME [SEC]:          0.010 DECAYS:         154000 BUFFER STATUS:  54.65 %
+TIME [SEC]:          0.010 DECAYS:         154500 BUFFER STATUS:  59.31 %
+TIME [SEC]:          0.010 DECAYS:         155000 BUFFER STATUS:  63.84 %
+TIME [SEC]:          0.010 DECAYS:         155500 BUFFER STATUS:  68.49 %
+TIME [SEC]:          0.010 DECAYS:         156000 BUFFER STATUS:  73.02 %
+TIME [SEC]:          0.010 DECAYS:         156500 BUFFER STATUS:  77.75 %
+TIME [SEC]:          0.010 DECAYS:         157000 BUFFER STATUS:  82.31 %
+TIME [SEC]:          0.010 DECAYS:         157500 BUFFER STATUS:  86.96 %
+TIME [SEC]:          0.010 DECAYS:         158000 BUFFER STATUS:  91.83 %
+TIME [SEC]:          0.010 DECAYS:         158500 BUFFER STATUS:  96.46 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990036
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS         150089
+
+->             SINGLES:         124076
+          SINGLES RATE: 12571339.82 SINGLES/SEC
+            EFFICIENCY:                   41.33 %
+  TRIGGERS   SING/TRIG:         124076        1.00
+   COINCIDENCE SINGLES:           7373
+           ENERGY LOST:          41834 --      567.39 %
+               PILE-UP:            975 --       13.22 %
+                GAMMAS:              1 --        0.01 %
+
+->        COINCIDENCES:            447
+     COINCIDENCIE RATE:    45289.89 COINC/SEC
+            EFFICIENCY:                    0.30 %
+                 TRUES:            125 --       27.96 %
+               RANDOMS:            142 --       31.77 %
+               SCATTER:             25 --        5.59 %
+               PILE-UP:             30 --        6.71 %
+            SELF-COINC:            125 --       27.96 %
+                   NEC:        5421.64
+
+            COINC/SING:   0.0036
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  9.86975149705818407E-003
+ FRAME:           1  FRAME TIME [SEC]=  9.86975149705818407E-003
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.010 DECAYS:         159000 BUFFER STATUS:   1.50 %
+TIME [SEC]:          0.010 DECAYS:         159500 BUFFER STATUS:   6.09 %
+TIME [SEC]:          0.010 DECAYS:         160000 BUFFER STATUS:  10.62 %
+TIME [SEC]:          0.010 DECAYS:         160500 BUFFER STATUS:  15.23 %
+TIME [SEC]:          0.010 DECAYS:         161000 BUFFER STATUS:  19.87 %
+TIME [SEC]:          0.010 DECAYS:         161500 BUFFER STATUS:  24.32 %
+TIME [SEC]:          0.010 DECAYS:         162000 BUFFER STATUS:  28.92 %
+TIME [SEC]:          0.010 DECAYS:         162500 BUFFER STATUS:  33.95 %
+TIME [SEC]:          0.010 DECAYS:         163000 BUFFER STATUS:  38.61 %
+TIME [SEC]:          0.010 DECAYS:         163500 BUFFER STATUS:  42.99 %
+TIME [SEC]:          0.010 DECAYS:         164000 BUFFER STATUS:  47.57 %
+TIME [SEC]:          0.010 DECAYS:         164500 BUFFER STATUS:  52.25 %
+TIME [SEC]:          0.010 DECAYS:         165000 BUFFER STATUS:  56.93 %
+TIME [SEC]:          0.010 DECAYS:         166000 BUFFER STATUS:  66.64 %
+TIME [SEC]:          0.010 DECAYS:         166500 BUFFER STATUS:  71.19 %
+TIME [SEC]:          0.010 DECAYS:         167000 BUFFER STATUS:  75.84 %
+TIME [SEC]:          0.010 DECAYS:         167500 BUFFER STATUS:  80.29 %
+TIME [SEC]:          0.010 DECAYS:         168000 BUFFER STATUS:  85.02 %
+TIME [SEC]:          0.010 DECAYS:         168500 BUFFER STATUS:  89.83 %
+TIME [SEC]:          0.011 DECAYS:         169000 BUFFER STATUS:  94.58 %
+TIME [SEC]:          0.011 DECAYS:         169500 BUFFER STATUS:  99.40 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990311
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS         160197
+
+->             SINGLES:         132365
+          SINGLES RATE: 12557778.98 SINGLES/SEC
+            EFFICIENCY:                   41.31 %
+  TRIGGERS   SING/TRIG:         132365        1.00
+   COINCIDENCE SINGLES:           7833
+           ENERGY LOST:          44601 --      569.40 %
+               PILE-UP:           1035 --       13.21 %
+                GAMMAS:              1 --        0.01 %
+
+->        COINCIDENCES:            465
+     COINCIDENCIE RATE:    44115.64 COINC/SEC
+            EFFICIENCY:                    0.29 %
+                 TRUES:            132 --       28.39 %
+               RANDOMS:            146 --       31.40 %
+               SCATTER:             27 --        5.81 %
+               PILE-UP:             33 --        7.10 %
+            SELF-COINC:            127 --       27.31 %
+                   NEC:        5419.86
+
+            COINC/SING:   0.0035
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  1.05404785544429003E-002
+ FRAME:           1  FRAME TIME [SEC]=  1.05404785544429003E-002
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.011 DECAYS:         170000 BUFFER STATUS:   4.60 %
+TIME [SEC]:          0.011 DECAYS:         170500 BUFFER STATUS:   9.61 %
+TIME [SEC]:          0.011 DECAYS:         171000 BUFFER STATUS:  14.35 %
+TIME [SEC]:          0.011 DECAYS:         171500 BUFFER STATUS:  19.03 %
+TIME [SEC]:          0.011 DECAYS:         172000 BUFFER STATUS:  23.76 %
+TIME [SEC]:          0.011 DECAYS:         173000 BUFFER STATUS:  33.17 %
+TIME [SEC]:          0.011 DECAYS:         173500 BUFFER STATUS:  37.61 %
+TIME [SEC]:          0.011 DECAYS:         174000 BUFFER STATUS:  42.34 %
+TIME [SEC]:          0.011 DECAYS:         174500 BUFFER STATUS:  47.35 %
+TIME [SEC]:          0.011 DECAYS:         175000 BUFFER STATUS:  51.83 %
+TIME [SEC]:          0.011 DECAYS:         175500 BUFFER STATUS:  56.35 %
+TIME [SEC]:          0.011 DECAYS:         176000 BUFFER STATUS:  60.97 %
+TIME [SEC]:          0.011 DECAYS:         176500 BUFFER STATUS:  65.82 %
+TIME [SEC]:          0.011 DECAYS:         177000 BUFFER STATUS:  70.73 %
+TIME [SEC]:          0.011 DECAYS:         177500 BUFFER STATUS:  75.44 %
+TIME [SEC]:          0.011 DECAYS:         178000 BUFFER STATUS:  80.12 %
+TIME [SEC]:          0.011 DECAYS:         178500 BUFFER STATUS:  84.85 %
+TIME [SEC]:          0.011 DECAYS:         179500 BUFFER STATUS:  94.13 %
+TIME [SEC]:          0.011 DECAYS:         180000 BUFFER STATUS:  98.84 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990362
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS         170191
+
+->             SINGLES:         140646
+          SINGLES RATE: 12559825.13 SINGLES/SEC
+            EFFICIENCY:                   41.32 %
+  TRIGGERS   SING/TRIG:         140646        1.00
+   COINCIDENCE SINGLES:           8311
+           ENERGY LOST:          47342 --      569.63 %
+               PILE-UP:           1091 --       13.13 %
+                GAMMAS:              1 --        0.01 %
+
+->        COINCIDENCES:            493
+     COINCIDENCIE RATE:    44025.38 COINC/SEC
+            EFFICIENCY:                    0.29 %
+                 TRUES:            140 --       28.40 %
+               RANDOMS:            154 --       31.24 %
+               SCATTER:             29 --        5.88 %
+               PILE-UP:             35 --        7.10 %
+            SELF-COINC:            135 --       27.38 %
+                   NEC:        5418.88
+
+            COINC/SING:   0.0035
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  1.11980858487798068E-002
+ FRAME:           1  FRAME TIME [SEC]=  1.11980858487798068E-002
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.011 DECAYS:         180500 BUFFER STATUS:   3.77 %
+TIME [SEC]:          0.011 DECAYS:         181000 BUFFER STATUS:   8.34 %
+TIME [SEC]:          0.011 DECAYS:         181500 BUFFER STATUS:  13.20 %
+TIME [SEC]:          0.011 DECAYS:         182000 BUFFER STATUS:  18.09 %
+TIME [SEC]:          0.011 DECAYS:         182500 BUFFER STATUS:  22.87 %
+TIME [SEC]:          0.011 DECAYS:         183000 BUFFER STATUS:  27.81 %
+TIME [SEC]:          0.011 DECAYS:         183500 BUFFER STATUS:  32.61 %
+TIME [SEC]:          0.011 DECAYS:         184000 BUFFER STATUS:  37.41 %
+TIME [SEC]:          0.011 DECAYS:         184500 BUFFER STATUS:  42.17 %
+TIME [SEC]:          0.012 DECAYS:         185000 BUFFER STATUS:  46.94 %
+TIME [SEC]:          0.012 DECAYS:         185500 BUFFER STATUS:  51.59 %
+TIME [SEC]:          0.012 DECAYS:         186000 BUFFER STATUS:  56.48 %
+TIME [SEC]:          0.012 DECAYS:         186500 BUFFER STATUS:  61.25 %
+TIME [SEC]:          0.012 DECAYS:         187000 BUFFER STATUS:  66.14 %
+TIME [SEC]:          0.012 DECAYS:         187500 BUFFER STATUS:  70.89 %
+TIME [SEC]:          0.012 DECAYS:         188000 BUFFER STATUS:  75.56 %
+TIME [SEC]:          0.012 DECAYS:         189000 BUFFER STATUS:  85.10 %
+TIME [SEC]:          0.012 DECAYS:         189500 BUFFER STATUS:  90.13 %
+TIME [SEC]:          0.012 DECAYS:         190000 BUFFER STATUS:  94.76 %
+TIME [SEC]:          0.012 DECAYS:         190500 BUFFER STATUS:  99.41 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990387
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS         180054
+
+->             SINGLES:         148923
+          SINGLES RATE: 12575734.13 SINGLES/SEC
+            EFFICIENCY:                   41.36 %
+  TRIGGERS   SING/TRIG:         148923        1.00
+   COINCIDENCE SINGLES:           8787
+           ENERGY LOST:          50194 --      571.23 %
+               PILE-UP:           1153 --       13.12 %
+                GAMMAS:              1 --        0.01 %
+
+->        COINCIDENCES:            517
+     COINCIDENCIE RATE:    43657.83 COINC/SEC
+            EFFICIENCY:                    0.29 %
+                 TRUES:            145 --       28.05 %
+               RANDOMS:            159 --       30.75 %
+               SCATTER:             30 --        5.80 %
+               PILE-UP:             37 --        7.16 %
+            SELF-COINC:            146 --       28.24 %
+                   NEC:        5315.71
+
+            COINC/SING:   0.0035
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  1.18420919532774994E-002
+ FRAME:           1  FRAME TIME [SEC]=  1.18420919532774994E-002
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.012 DECAYS:         191000 BUFFER STATUS:   4.35 %
+TIME [SEC]:          0.012 DECAYS:         191500 BUFFER STATUS:   8.89 %
+TIME [SEC]:          0.012 DECAYS:         192000 BUFFER STATUS:  13.49 %
+TIME [SEC]:          0.012 DECAYS:         192500 BUFFER STATUS:  17.83 %
+TIME [SEC]:          0.012 DECAYS:         193000 BUFFER STATUS:  22.81 %
+TIME [SEC]:          0.012 DECAYS:         193500 BUFFER STATUS:  27.36 %
+TIME [SEC]:          0.012 DECAYS:         194000 BUFFER STATUS:  32.03 %
+TIME [SEC]:          0.012 DECAYS:         194500 BUFFER STATUS:  36.87 %
+TIME [SEC]:          0.012 DECAYS:         195000 BUFFER STATUS:  41.50 %
+TIME [SEC]:          0.012 DECAYS:         195500 BUFFER STATUS:  46.06 %
+TIME [SEC]:          0.012 DECAYS:         196000 BUFFER STATUS:  50.67 %
+TIME [SEC]:          0.012 DECAYS:         196500 BUFFER STATUS:  55.30 %
+TIME [SEC]:          0.012 DECAYS:         197000 BUFFER STATUS:  60.23 %
+TIME [SEC]:          0.012 DECAYS:         197500 BUFFER STATUS:  64.86 %
+TIME [SEC]:          0.012 DECAYS:         198000 BUFFER STATUS:  69.57 %
+TIME [SEC]:          0.012 DECAYS:         198500 BUFFER STATUS:  74.26 %
+TIME [SEC]:          0.012 DECAYS:         199000 BUFFER STATUS:  78.94 %
+TIME [SEC]:          0.012 DECAYS:         199500 BUFFER STATUS:  83.90 %
+TIME [SEC]:          0.012 DECAYS:         200000 BUFFER STATUS:  88.59 %
+TIME [SEC]:          0.012 DECAYS:         200500 BUFFER STATUS:  93.38 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990415
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS         190108
+
+->             SINGLES:         157244
+          SINGLES RATE: 12581448.11 SINGLES/SEC
+            EFFICIENCY:                   41.36 %
+  TRIGGERS   SING/TRIG:         157245        1.00
+   COINCIDENCE SINGLES:           9288
+           ENERGY LOST:          52942 --      570.00 %
+               PILE-UP:           1212 --       13.05 %
+                GAMMAS:              1 --        0.01 %
+
+->        COINCIDENCES:            544
+     COINCIDENCIE RATE:    43526.67 COINC/SEC
+            EFFICIENCY:                    0.29 %
+                 TRUES:            149 --       27.39 %
+               RANDOMS:            167 --       30.70 %
+               SCATTER:             33 --        6.07 %
+               PILE-UP:             41 --        7.54 %
+            SELF-COINC:            154 --       28.31 %
+                   NEC:        5089.83
+
+            COINC/SING:   0.0035
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  1.24980843720410885E-002
+ FRAME:           1  FRAME TIME [SEC]=  1.24980843720410885E-002
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.013 DECAYS:         201500 BUFFER STATUS:   3.16 %
+TIME [SEC]:          0.013 DECAYS:         202000 BUFFER STATUS:   7.61 %
+TIME [SEC]:          0.013 DECAYS:         202500 BUFFER STATUS:  12.17 %
+TIME [SEC]:          0.013 DECAYS:         203000 BUFFER STATUS:  16.88 %
+TIME [SEC]:          0.013 DECAYS:         203500 BUFFER STATUS:  21.44 %
+TIME [SEC]:          0.013 DECAYS:         204000 BUFFER STATUS:  26.18 %
+TIME [SEC]:          0.013 DECAYS:         204500 BUFFER STATUS:  30.92 %
+TIME [SEC]:          0.013 DECAYS:         205500 BUFFER STATUS:  40.45 %
+TIME [SEC]:          0.013 DECAYS:         206000 BUFFER STATUS:  45.08 %
+TIME [SEC]:          0.013 DECAYS:         206500 BUFFER STATUS:  49.56 %
+TIME [SEC]:          0.013 DECAYS:         207000 BUFFER STATUS:  54.25 %
+TIME [SEC]:          0.013 DECAYS:         207500 BUFFER STATUS:  58.86 %
+TIME [SEC]:          0.013 DECAYS:         208000 BUFFER STATUS:  63.56 %
+TIME [SEC]:          0.013 DECAYS:         208500 BUFFER STATUS:  68.51 %
+TIME [SEC]:          0.013 DECAYS:         209000 BUFFER STATUS:  73.08 %
+TIME [SEC]:          0.013 DECAYS:         209500 BUFFER STATUS:  78.06 %
+TIME [SEC]:          0.013 DECAYS:         210000 BUFFER STATUS:  82.81 %
+TIME [SEC]:          0.013 DECAYS:         210500 BUFFER STATUS:  87.61 %
+TIME [SEC]:          0.013 DECAYS:         211000 BUFFER STATUS:  92.44 %
+TIME [SEC]:          0.013 DECAYS:         211500 BUFFER STATUS:  97.09 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990346
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS         200127
+
+->             SINGLES:         165559
+          SINGLES RATE: 12591839.54 SINGLES/SEC
+            EFFICIENCY:                   41.36 %
+  TRIGGERS   SING/TRIG:         165560        1.00
+   COINCIDENCE SINGLES:           9786
+           ENERGY LOST:          55757 --      569.76 %
+               PILE-UP:           1289 --       13.17 %
+                GAMMAS:              1 --        0.01 %
+
+->        COINCIDENCES:            575
+     COINCIDENCIE RATE:    43732.49 COINC/SEC
+            EFFICIENCY:                    0.29 %
+                 TRUES:            154 --       26.78 %
+               RANDOMS:            176 --       30.61 %
+               SCATTER:             37 --        6.43 %
+               PILE-UP:             46 --        8.00 %
+            SELF-COINC:            162 --       28.17 %
+                   NEC:        4914.87
+
+            COINC/SING:   0.0035
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  1.31481186218177139E-002
+ FRAME:           1  FRAME TIME [SEC]=  1.31481186218177139E-002
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.013 DECAYS:         212000 BUFFER STATUS:   2.06 %
+TIME [SEC]:          0.013 DECAYS:         212500 BUFFER STATUS:   6.78 %
+TIME [SEC]:          0.013 DECAYS:         213500 BUFFER STATUS:  16.00 %
+TIME [SEC]:          0.013 DECAYS:         214500 BUFFER STATUS:  25.72 %
+TIME [SEC]:          0.013 DECAYS:         215000 BUFFER STATUS:  30.50 %
+TIME [SEC]:          0.013 DECAYS:         216000 BUFFER STATUS:  39.93 %
+TIME [SEC]:          0.013 DECAYS:         216500 BUFFER STATUS:  44.40 %
+TIME [SEC]:          0.013 DECAYS:         217000 BUFFER STATUS:  49.04 %
+TIME [SEC]:          0.014 DECAYS:         217500 BUFFER STATUS:  53.73 %
+TIME [SEC]:          0.014 DECAYS:         218000 BUFFER STATUS:  58.35 %
+TIME [SEC]:          0.014 DECAYS:         218500 BUFFER STATUS:  63.16 %
+TIME [SEC]:          0.014 DECAYS:         219000 BUFFER STATUS:  67.90 %
+TIME [SEC]:          0.014 DECAYS:         219500 BUFFER STATUS:  72.64 %
+TIME [SEC]:          0.014 DECAYS:         220500 BUFFER STATUS:  81.92 %
+TIME [SEC]:          0.014 DECAYS:         221000 BUFFER STATUS:  86.74 %
+TIME [SEC]:          0.014 DECAYS:         221500 BUFFER STATUS:  91.64 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990403
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS         210181
+
+->             SINGLES:         173875
+          SINGLES RATE: 12591563.06 SINGLES/SEC
+            EFFICIENCY:                   41.36 %
+  TRIGGERS   SING/TRIG:         173876        1.00
+   COINCIDENCE SINGLES:          10247
+           ENERGY LOST:          58561 --      571.49 %
+               PILE-UP:           1346 --       13.14 %
+                GAMMAS:              1 --        0.01 %
+
+->        COINCIDENCES:            596
+     COINCIDENCIE RATE:    43160.73 COINC/SEC
+            EFFICIENCY:                    0.28 %
+                 TRUES:            162 --       27.18 %
+               RANDOMS:            178 --       29.87 %
+               SCATTER:             38 --        6.38 %
+               PILE-UP:             49 --        8.22 %
+            SELF-COINC:            169 --       28.36 %
+                   NEC:        5027.83
+
+            COINC/SING:   0.0034
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  1.38088495534086590E-002
+ FRAME:           1  FRAME TIME [SEC]=  1.38088495534086590E-002
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.014 DECAYS:         222500 BUFFER STATUS:   1.06 %
+TIME [SEC]:          0.014 DECAYS:         223000 BUFFER STATUS:   5.81 %
+TIME [SEC]:          0.014 DECAYS:         223500 BUFFER STATUS:  10.43 %
+TIME [SEC]:          0.014 DECAYS:         224000 BUFFER STATUS:  15.36 %
+TIME [SEC]:          0.014 DECAYS:         224500 BUFFER STATUS:  20.16 %
+TIME [SEC]:          0.014 DECAYS:         225000 BUFFER STATUS:  24.86 %
+TIME [SEC]:          0.014 DECAYS:         225500 BUFFER STATUS:  29.61 %
+TIME [SEC]:          0.014 DECAYS:         226000 BUFFER STATUS:  34.03 %
+TIME [SEC]:          0.014 DECAYS:         226500 BUFFER STATUS:  38.89 %
+TIME [SEC]:          0.014 DECAYS:         227000 BUFFER STATUS:  43.67 %
+TIME [SEC]:          0.014 DECAYS:         227500 BUFFER STATUS:  48.54 %
+TIME [SEC]:          0.014 DECAYS:         228000 BUFFER STATUS:  53.13 %
+TIME [SEC]:          0.014 DECAYS:         228500 BUFFER STATUS:  58.01 %
+TIME [SEC]:          0.014 DECAYS:         229000 BUFFER STATUS:  62.44 %
+TIME [SEC]:          0.014 DECAYS:         229500 BUFFER STATUS:  67.17 %
+TIME [SEC]:          0.014 DECAYS:         230000 BUFFER STATUS:  71.82 %
+TIME [SEC]:          0.014 DECAYS:         230500 BUFFER STATUS:  76.61 %
+TIME [SEC]:          0.014 DECAYS:         231000 BUFFER STATUS:  81.33 %
+TIME [SEC]:          0.014 DECAYS:         231500 BUFFER STATUS:  85.92 %
+TIME [SEC]:          0.014 DECAYS:         232000 BUFFER STATUS:  90.65 %
+TIME [SEC]:          0.014 DECAYS:         232500 BUFFER STATUS:  95.45 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990196
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS         220133
+
+->             SINGLES:         182178
+          SINGLES RATE: 12584815.03 SINGLES/SEC
+            EFFICIENCY:                   41.38 %
+  TRIGGERS   SING/TRIG:         182179        1.00
+   COINCIDENCE SINGLES:          10704
+           ENERGY LOST:          61393 --      573.55 %
+               PILE-UP:           1413 --       13.20 %
+                GAMMAS:              1 --        0.01 %
+
+->        COINCIDENCES:            613
+     COINCIDENCIE RATE:    42345.90 COINC/SEC
+            EFFICIENCY:                    0.28 %
+                 TRUES:            167 --       27.24 %
+               RANDOMS:            185 --       30.18 %
+               SCATTER:             38 --        6.20 %
+               PILE-UP:             50 --        8.16 %
+            SELF-COINC:            173 --       28.22 %
+                   NEC:        4939.91
+
+            COINC/SING:   0.0034
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  1.44760172904759149E-002
+ FRAME:           1  FRAME TIME [SEC]=  1.44760172904759149E-002
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.014 DECAYS:         233000 BUFFER STATUS:   0.54 %
+TIME [SEC]:          0.015 DECAYS:         233500 BUFFER STATUS:   5.41 %
+TIME [SEC]:          0.015 DECAYS:         234000 BUFFER STATUS:  10.24 %
+TIME [SEC]:          0.015 DECAYS:         234500 BUFFER STATUS:  14.74 %
+TIME [SEC]:          0.015 DECAYS:         235000 BUFFER STATUS:  19.45 %
+TIME [SEC]:          0.015 DECAYS:         235500 BUFFER STATUS:  24.11 %
+TIME [SEC]:          0.015 DECAYS:         236000 BUFFER STATUS:  28.72 %
+TIME [SEC]:          0.015 DECAYS:         236500 BUFFER STATUS:  33.43 %
+TIME [SEC]:          0.015 DECAYS:         237000 BUFFER STATUS:  37.88 %
+TIME [SEC]:          0.015 DECAYS:         237500 BUFFER STATUS:  42.59 %
+TIME [SEC]:          0.015 DECAYS:         238000 BUFFER STATUS:  46.95 %
+TIME [SEC]:          0.015 DECAYS:         238500 BUFFER STATUS:  51.51 %
+TIME [SEC]:          0.015 DECAYS:         239000 BUFFER STATUS:  56.11 %
+TIME [SEC]:          0.015 DECAYS:         239500 BUFFER STATUS:  60.86 %
+TIME [SEC]:          0.015 DECAYS:         240000 BUFFER STATUS:  65.44 %
+TIME [SEC]:          0.015 DECAYS:         240500 BUFFER STATUS:  70.08 %
+TIME [SEC]:          0.015 DECAYS:         241000 BUFFER STATUS:  74.77 %
+TIME [SEC]:          0.015 DECAYS:         241500 BUFFER STATUS:  79.32 %
+TIME [SEC]:          0.015 DECAYS:         242000 BUFFER STATUS:  84.19 %
+TIME [SEC]:          0.015 DECAYS:         242500 BUFFER STATUS:  88.76 %
+TIME [SEC]:          0.015 DECAYS:         243000 BUFFER STATUS:  93.38 %
+TIME [SEC]:          0.015 DECAYS:         243500 BUFFER STATUS:  98.27 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990382
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS         230270
+
+->             SINGLES:         190362
+          SINGLES RATE: 12569792.23 SINGLES/SEC
+            EFFICIENCY:                   41.33 %
+  TRIGGERS   SING/TRIG:         190363        1.00
+   COINCIDENCE SINGLES:          11181
+           ENERGY LOST:          64114 --      573.42 %
+               PILE-UP:           1469 --       13.14 %
+                GAMMAS:              1 --        0.01 %
+
+->        COINCIDENCES:            637
+     COINCIDENCIE RATE:    42061.74 COINC/SEC
+            EFFICIENCY:                    0.28 %
+                 TRUES:            176 --       27.63 %
+               RANDOMS:            192 --       30.14 %
+               SCATTER:             39 --        6.12 %
+               PILE-UP:             51 --        8.01 %
+            SELF-COINC:            179 --       28.10 %
+                   NEC:        5025.49
+
+            COINC/SING:   0.0033
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  1.51444030660319792E-002
+ FRAME:           1  FRAME TIME [SEC]=  1.51444030660319792E-002
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.015 DECAYS:         244000 BUFFER STATUS:   3.02 %
+TIME [SEC]:          0.015 DECAYS:         244500 BUFFER STATUS:   7.74 %
+TIME [SEC]:          0.015 DECAYS:         245000 BUFFER STATUS:  12.46 %
+TIME [SEC]:          0.015 DECAYS:         245500 BUFFER STATUS:  17.29 %
+TIME [SEC]:          0.015 DECAYS:         246000 BUFFER STATUS:  22.08 %
+TIME [SEC]:          0.015 DECAYS:         246500 BUFFER STATUS:  26.63 %
+TIME [SEC]:          0.015 DECAYS:         247000 BUFFER STATUS:  31.01 %
+TIME [SEC]:          0.015 DECAYS:         247500 BUFFER STATUS:  35.69 %
+TIME [SEC]:          0.015 DECAYS:         248000 BUFFER STATUS:  40.51 %
+TIME [SEC]:          0.015 DECAYS:         248500 BUFFER STATUS:  44.97 %
+TIME [SEC]:          0.015 DECAYS:         249000 BUFFER STATUS:  49.49 %
+TIME [SEC]:          0.015 DECAYS:         249500 BUFFER STATUS:  54.29 %
+TIME [SEC]:          0.016 DECAYS:         250000 BUFFER STATUS:  59.02 %
+TIME [SEC]:          0.016 DECAYS:         250500 BUFFER STATUS:  63.89 %
+TIME [SEC]:          0.016 DECAYS:         251000 BUFFER STATUS:  68.57 %
+TIME [SEC]:          0.016 DECAYS:         251500 BUFFER STATUS:  73.31 %
+TIME [SEC]:          0.016 DECAYS:         252000 BUFFER STATUS:  77.74 %
+TIME [SEC]:          0.016 DECAYS:         252500 BUFFER STATUS:  82.42 %
+TIME [SEC]:          0.016 DECAYS:         253000 BUFFER STATUS:  87.48 %
+TIME [SEC]:          0.016 DECAYS:         253500 BUFFER STATUS:  92.38 %
+TIME [SEC]:          0.016 DECAYS:         254000 BUFFER STATUS:  96.79 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990220
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS         240340
+
+->             SINGLES:         198645
+          SINGLES RATE: 12572648.22 SINGLES/SEC
+            EFFICIENCY:                   41.33 %
+  TRIGGERS   SING/TRIG:         198646        1.00
+   COINCIDENCE SINGLES:          11693
+           ENERGY LOST:          66902 --      572.15 %
+               PILE-UP:           1534 --       13.12 %
+                GAMMAS:              1 --        0.01 %
+
+->        COINCIDENCES:            666
+     COINCIDENCIE RATE:    42152.50 COINC/SEC
+            EFFICIENCY:                    0.28 %
+                 TRUES:            186 --       27.93 %
+               RANDOMS:            199 --       29.88 %
+               SCATTER:             41 --        6.16 %
+               PILE-UP:             53 --        7.96 %
+            SELF-COINC:            187 --       28.08 %
+                   NEC:        5140.03
+
+            COINC/SING:   0.0034
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  1.57997739647377546E-002
+ FRAME:           1  FRAME TIME [SEC]=  1.57997739647377546E-002
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.016 DECAYS:         254500 BUFFER STATUS:   1.74 %
+TIME [SEC]:          0.016 DECAYS:         255000 BUFFER STATUS:   6.40 %
+TIME [SEC]:          0.016 DECAYS:         255500 BUFFER STATUS:  11.06 %
+TIME [SEC]:          0.016 DECAYS:         256500 BUFFER STATUS:  20.65 %
+TIME [SEC]:          0.016 DECAYS:         257000 BUFFER STATUS:  25.27 %
+TIME [SEC]:          0.016 DECAYS:         257500 BUFFER STATUS:  30.04 %
+TIME [SEC]:          0.016 DECAYS:         258000 BUFFER STATUS:  34.45 %
+TIME [SEC]:          0.016 DECAYS:         258500 BUFFER STATUS:  39.49 %
+TIME [SEC]:          0.016 DECAYS:         259000 BUFFER STATUS:  44.24 %
+TIME [SEC]:          0.016 DECAYS:         259500 BUFFER STATUS:  48.95 %
+TIME [SEC]:          0.016 DECAYS:         260000 BUFFER STATUS:  53.58 %
+TIME [SEC]:          0.016 DECAYS:         260500 BUFFER STATUS:  58.40 %
+TIME [SEC]:          0.016 DECAYS:         261000 BUFFER STATUS:  63.01 %
+TIME [SEC]:          0.016 DECAYS:         261500 BUFFER STATUS:  67.86 %
+TIME [SEC]:          0.016 DECAYS:         262000 BUFFER STATUS:  72.36 %
+TIME [SEC]:          0.016 DECAYS:         262500 BUFFER STATUS:  77.31 %
+TIME [SEC]:          0.016 DECAYS:         263000 BUFFER STATUS:  81.95 %
+TIME [SEC]:          0.016 DECAYS:         263500 BUFFER STATUS:  86.78 %
+TIME [SEC]:          0.016 DECAYS:         264000 BUFFER STATUS:  91.46 %
+TIME [SEC]:          0.016 DECAYS:         264500 BUFFER STATUS:  95.87 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990005
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS         250378
+
+->             SINGLES:         206846
+          SINGLES RATE: 12560572.80 SINGLES/SEC
+            EFFICIENCY:                   41.31 %
+  TRIGGERS   SING/TRIG:         206847        1.00
+   COINCIDENCE SINGLES:          12181
+           ENERGY LOST:          69702 --      572.22 %
+               PILE-UP:           1597 --       13.11 %
+                GAMMAS:              1 --        0.01 %
+
+->        COINCIDENCES:            696
+     COINCIDENCIE RATE:    42264.09 COINC/SEC
+            EFFICIENCY:                    0.28 %
+                 TRUES:            193 --       27.73 %
+               RANDOMS:            206 --       29.60 %
+               SCATTER:             42 --        6.03 %
+               PILE-UP:             56 --        8.05 %
+            SELF-COINC:            199 --       28.59 %
+                   NEC:        5129.07
+
+            COINC/SING:   0.0034
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  1.64678795560217403E-002
+ FRAME:           1  FRAME TIME [SEC]=  1.64678795560217403E-002
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.016 DECAYS:         265000 BUFFER STATUS:   0.51 %
+TIME [SEC]:          0.017 DECAYS:         265500 BUFFER STATUS:   5.28 %
+TIME [SEC]:          0.017 DECAYS:         266000 BUFFER STATUS:   9.85 %
+TIME [SEC]:          0.017 DECAYS:         266500 BUFFER STATUS:  14.67 %
+TIME [SEC]:          0.017 DECAYS:         267000 BUFFER STATUS:  19.37 %
+TIME [SEC]:          0.017 DECAYS:         267500 BUFFER STATUS:  24.18 %
+TIME [SEC]:          0.017 DECAYS:         268500 BUFFER STATUS:  33.51 %
+TIME [SEC]:          0.017 DECAYS:         269000 BUFFER STATUS:  38.18 %
+TIME [SEC]:          0.017 DECAYS:         269500 BUFFER STATUS:  42.94 %
+TIME [SEC]:          0.017 DECAYS:         270000 BUFFER STATUS:  47.63 %
+TIME [SEC]:          0.017 DECAYS:         270500 BUFFER STATUS:  52.30 %
+TIME [SEC]:          0.017 DECAYS:         271000 BUFFER STATUS:  56.85 %
+TIME [SEC]:          0.017 DECAYS:         271500 BUFFER STATUS:  61.46 %
+TIME [SEC]:          0.017 DECAYS:         272000 BUFFER STATUS:  66.28 %
+TIME [SEC]:          0.017 DECAYS:         272500 BUFFER STATUS:  70.98 %
+TIME [SEC]:          0.017 DECAYS:         273000 BUFFER STATUS:  75.62 %
+TIME [SEC]:          0.017 DECAYS:         273500 BUFFER STATUS:  80.25 %
+TIME [SEC]:          0.017 DECAYS:         274000 BUFFER STATUS:  85.22 %
+TIME [SEC]:          0.017 DECAYS:         274500 BUFFER STATUS:  90.11 %
+TIME [SEC]:          0.017 DECAYS:         275000 BUFFER STATUS:  94.93 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990196
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS         260395
+
+->             SINGLES:         214968
+          SINGLES RATE: 12543702.80 SINGLES/SEC
+            EFFICIENCY:                   41.28 %
+  TRIGGERS   SING/TRIG:         214969        1.00
+   COINCIDENCE SINGLES:          12640
+           ENERGY LOST:          72435 --      573.06 %
+               PILE-UP:           1650 --       13.05 %
+                GAMMAS:              1 --        0.01 %
+
+->        COINCIDENCES:            717
+     COINCIDENCIE RATE:    41838.02 COINC/SEC
+            EFFICIENCY:                    0.28 %
+                 TRUES:            200 --       27.89 %
+               RANDOMS:            211 --       29.43 %
+               SCATTER:             44 --        6.14 %
+               PILE-UP:             57 --        7.95 %
+            SELF-COINC:            205 --       28.59 %
+                   NEC:        5129.80
+
+            COINC/SING:   0.0033
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  1.71375233805400942E-002
+ FRAME:           1  FRAME TIME [SEC]=  1.71375233805400942E-002
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.017 DECAYS:         275500 BUFFER STATUS:   0.03 %
+TIME [SEC]:          0.017 DECAYS:         276500 BUFFER STATUS:   9.54 %
+TIME [SEC]:          0.017 DECAYS:         277000 BUFFER STATUS:  14.31 %
+TIME [SEC]:          0.017 DECAYS:         277500 BUFFER STATUS:  19.04 %
+TIME [SEC]:          0.017 DECAYS:         278000 BUFFER STATUS:  24.03 %
+TIME [SEC]:          0.017 DECAYS:         278500 BUFFER STATUS:  28.70 %
+TIME [SEC]:          0.017 DECAYS:         279000 BUFFER STATUS:  33.70 %
+TIME [SEC]:          0.017 DECAYS:         279500 BUFFER STATUS:  38.47 %
+TIME [SEC]:          0.017 DECAYS:         280000 BUFFER STATUS:  43.19 %
+TIME [SEC]:          0.017 DECAYS:         280500 BUFFER STATUS:  47.92 %
+TIME [SEC]:          0.017 DECAYS:         281000 BUFFER STATUS:  52.64 %
+TIME [SEC]:          0.018 DECAYS:         282000 BUFFER STATUS:  61.82 %
+TIME [SEC]:          0.018 DECAYS:         282500 BUFFER STATUS:  66.45 %
+TIME [SEC]:          0.018 DECAYS:         283000 BUFFER STATUS:  71.14 %
+TIME [SEC]:          0.018 DECAYS:         283500 BUFFER STATUS:  75.98 %
+TIME [SEC]:          0.018 DECAYS:         284000 BUFFER STATUS:  80.34 %
+TIME [SEC]:          0.018 DECAYS:         284500 BUFFER STATUS:  85.19 %
+TIME [SEC]:          0.018 DECAYS:         285000 BUFFER STATUS:  89.98 %
+TIME [SEC]:          0.018 DECAYS:         285500 BUFFER STATUS:  94.62 %
+TIME [SEC]:          0.018 DECAYS:         286000 BUFFER STATUS:  99.15 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990491
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS         270441
+
+->             SINGLES:         223195
+          SINGLES RATE: 12540285.40 SINGLES/SEC
+            EFFICIENCY:                   41.27 %
+  TRIGGERS   SING/TRIG:         223196        1.00
+   COINCIDENCE SINGLES:          13140
+           ENERGY LOST:          75207 --      572.35 %
+               PILE-UP:           1708 --       13.00 %
+                GAMMAS:              1 --        0.01 %
+
+->        COINCIDENCES:            752
+     COINCIDENCIE RATE:    42251.37 COINC/SEC
+            EFFICIENCY:                    0.28 %
+                 TRUES:            212 --       28.19 %
+               RANDOMS:            221 --       29.39 %
+               SCATTER:             48 --        6.38 %
+               PILE-UP:             61 --        8.11 %
+            SELF-COINC:            210 --       27.93 %
+                   NEC:        5249.88
+
+            COINC/SING:   0.0034
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  1.77982392695660747E-002
+ FRAME:           1  FRAME TIME [SEC]=  1.77982392695660747E-002
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.018 DECAYS:         286500 BUFFER STATUS:   3.99 %
+TIME [SEC]:          0.018 DECAYS:         287000 BUFFER STATUS:   8.78 %
+TIME [SEC]:          0.018 DECAYS:         287500 BUFFER STATUS:  13.29 %
+TIME [SEC]:          0.018 DECAYS:         288000 BUFFER STATUS:  17.91 %
+TIME [SEC]:          0.018 DECAYS:         288500 BUFFER STATUS:  22.35 %
+TIME [SEC]:          0.018 DECAYS:         289000 BUFFER STATUS:  26.93 %
+TIME [SEC]:          0.018 DECAYS:         289500 BUFFER STATUS:  31.58 %
+TIME [SEC]:          0.018 DECAYS:         290000 BUFFER STATUS:  36.07 %
+TIME [SEC]:          0.018 DECAYS:         290500 BUFFER STATUS:  40.67 %
+TIME [SEC]:          0.018 DECAYS:         291000 BUFFER STATUS:  45.29 %
+TIME [SEC]:          0.018 DECAYS:         292000 BUFFER STATUS:  54.58 %
+TIME [SEC]:          0.018 DECAYS:         292500 BUFFER STATUS:  59.14 %
+TIME [SEC]:          0.018 DECAYS:         293000 BUFFER STATUS:  63.81 %
+TIME [SEC]:          0.018 DECAYS:         293500 BUFFER STATUS:  68.67 %
+TIME [SEC]:          0.018 DECAYS:         294000 BUFFER STATUS:  73.49 %
+TIME [SEC]:          0.018 DECAYS:         294500 BUFFER STATUS:  77.95 %
+TIME [SEC]:          0.018 DECAYS:         295000 BUFFER STATUS:  82.70 %
+TIME [SEC]:          0.018 DECAYS:         295500 BUFFER STATUS:  87.36 %
+TIME [SEC]:          0.018 DECAYS:         296000 BUFFER STATUS:  92.14 %
+TIME [SEC]:          0.018 DECAYS:         296500 BUFFER STATUS:  96.72 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990036
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS         280598
+
+->             SINGLES:         231324
+          SINGLES RATE: 12522026.83 SINGLES/SEC
+            EFFICIENCY:                   41.22 %
+  TRIGGERS   SING/TRIG:         231325        1.00
+   COINCIDENCE SINGLES:          13583
+           ENERGY LOST:          77911 --      573.59 %
+               PILE-UP:           1760 --       12.96 %
+                GAMMAS:              1 --        0.01 %
+
+->        COINCIDENCES:            779
+     COINCIDENCIE RATE:    42168.81 COINC/SEC
+            EFFICIENCY:                    0.28 %
+                 TRUES:            219 --       28.11 %
+               RANDOMS:            226 --       29.01 %
+               SCATTER:             52 --        6.68 %
+               PILE-UP:             64 --        8.22 %
+            SELF-COINC:            218 --       27.98 %
+                   NEC:        5223.79
+
+            COINC/SING:   0.0034
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  1.84733672242499182E-002
+ FRAME:           1  FRAME TIME [SEC]=  1.84733672242499182E-002
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.018 DECAYS:         297000 BUFFER STATUS:   1.69 %
+TIME [SEC]:          0.019 DECAYS:         297500 BUFFER STATUS:   6.37 %
+TIME [SEC]:          0.019 DECAYS:         298000 BUFFER STATUS:  10.88 %
+TIME [SEC]:          0.019 DECAYS:         298500 BUFFER STATUS:  15.43 %
+TIME [SEC]:          0.019 DECAYS:         299000 BUFFER STATUS:  20.29 %
+TIME [SEC]:          0.019 DECAYS:         299500 BUFFER STATUS:  25.15 %
+TIME [SEC]:          0.019 DECAYS:         300000 BUFFER STATUS:  29.78 %
+TIME [SEC]:          0.019 DECAYS:         300500 BUFFER STATUS:  34.31 %
+TIME [SEC]:          0.019 DECAYS:         301000 BUFFER STATUS:  38.98 %
+TIME [SEC]:          0.019 DECAYS:         301500 BUFFER STATUS:  43.67 %
+TIME [SEC]:          0.019 DECAYS:         302000 BUFFER STATUS:  48.36 %
+TIME [SEC]:          0.019 DECAYS:         302500 BUFFER STATUS:  53.14 %
+
+ANGLE:     0.00 DEG
+
+TIME [SEC]:          0.019 DECAYS:            500 BUFFER STATUS:  60.01 %
+TIME [SEC]:          0.019 DECAYS:           1000 BUFFER STATUS:  64.76 %
+TIME [SEC]:          0.019 DECAYS:           1500 BUFFER STATUS:  69.41 %
+TIME [SEC]:          0.019 DECAYS:           2000 BUFFER STATUS:  74.11 %
+TIME [SEC]:          0.019 DECAYS:           2500 BUFFER STATUS:  78.72 %
+TIME [SEC]:          0.019 DECAYS:           3000 BUFFER STATUS:  83.55 %
+TIME [SEC]:          0.019 DECAYS:           3500 BUFFER STATUS:  88.41 %
+TIME [SEC]:          0.019 DECAYS:           4000 BUFFER STATUS:  93.26 %
+TIME [SEC]:          0.019 DECAYS:           4500 BUFFER STATUS:  97.97 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990028
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS         290615
+
+->             SINGLES:         239581
+          SINGLES RATE: 12521302.83 SINGLES/SEC
+            EFFICIENCY:                   41.22 %
+  TRIGGERS   SING/TRIG:         239583        1.00
+   COINCIDENCE SINGLES:          14075
+           ENERGY LOST:          80795 --      574.03 %
+               PILE-UP:           1828 --       12.99 %
+                GAMMAS:              1 --        0.01 %
+
+->        COINCIDENCES:            806
+     COINCIDENCIE RATE:    42124.25 COINC/SEC
+            EFFICIENCY:                    0.28 %
+                 TRUES:            227 --       28.16 %
+               RANDOMS:            232 --       28.78 %
+               SCATTER:             54 --        6.70 %
+               PILE-UP:             66 --        8.19 %
+            SELF-COINC:            227 --       28.16 %
+                   NEC:        5249.66
+
+            COINC/SING:   0.0034
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  1.91338715442392580E-002
+ FRAME:           1  FRAME TIME [SEC]=  1.91338715442392580E-002
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.019 DECAYS:           5000 BUFFER STATUS:   2.72 %
+TIME [SEC]:          0.019 DECAYS:           5500 BUFFER STATUS:   7.43 %
+TIME [SEC]:          0.019 DECAYS:           6000 BUFFER STATUS:  12.00 %
+TIME [SEC]:          0.019 DECAYS:           6500 BUFFER STATUS:  16.62 %
+TIME [SEC]:          0.019 DECAYS:           7000 BUFFER STATUS:  21.60 %
+TIME [SEC]:          0.019 DECAYS:           7500 BUFFER STATUS:  26.26 %
+TIME [SEC]:          0.019 DECAYS:           8000 BUFFER STATUS:  31.34 %
+TIME [SEC]:          0.019 DECAYS:           8500 BUFFER STATUS:  35.95 %
+TIME [SEC]:          0.019 DECAYS:           9000 BUFFER STATUS:  40.42 %
+TIME [SEC]:          0.019 DECAYS:           9500 BUFFER STATUS:  45.06 %
+TIME [SEC]:          0.019 DECAYS:          10000 BUFFER STATUS:  49.55 %
+TIME [SEC]:          0.020 DECAYS:          11000 BUFFER STATUS:  58.93 %
+TIME [SEC]:          0.020 DECAYS:          11500 BUFFER STATUS:  63.43 %
+TIME [SEC]:          0.020 DECAYS:          12000 BUFFER STATUS:  67.97 %
+TIME [SEC]:          0.020 DECAYS:          12500 BUFFER STATUS:  72.43 %
+TIME [SEC]:          0.020 DECAYS:          13500 BUFFER STATUS:  81.66 %
+TIME [SEC]:          0.020 DECAYS:          14000 BUFFER STATUS:  86.24 %
+TIME [SEC]:          0.020 DECAYS:          14500 BUFFER STATUS:  90.85 %
+TIME [SEC]:          0.020 DECAYS:          15000 BUFFER STATUS:  95.61 %
+
+ HITS ANALYSIS...
+ NBUFF =      4990763
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS         300740
+
+->             SINGLES:         247815
+          SINGLES RATE: 12512337.57 SINGLES/SEC
+            EFFICIENCY:                   41.20 %
+  TRIGGERS   SING/TRIG:         247817        1.00
+   COINCIDENCE SINGLES:          14542
+           ENERGY LOST:          83548 --      574.53 %
+               PILE-UP:           1884 --       12.96 %
+                GAMMAS:              1 --        0.01 %
+
+->        COINCIDENCES:            831
+     COINCIDENCIE RATE:    41957.72 COINC/SEC
+            EFFICIENCY:                    0.28 %
+                 TRUES:            235 --       28.28 %
+               RANDOMS:            239 --       28.76 %
+               SCATTER:             58 --        6.98 %
+               PILE-UP:             67 --        8.06 %
+            SELF-COINC:            232 --       27.92 %
+                   NEC:        5241.25
+
+            COINC/SING:   0.0034
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  1.98056517046072932E-002
+ FRAME:           1  FRAME TIME [SEC]=  1.98056517046072932E-002
+ ANALYSIS COMPLETED.
+
+TIME [SEC]:          0.020 DECAYS:          15500 BUFFER STATUS:   0.34 %
+TIME [SEC]:          0.020 DECAYS:          16000 BUFFER STATUS:   5.04 %
+TIME [SEC]:          0.020 DECAYS:          16500 BUFFER STATUS:   9.71 %
+TIME [SEC]:          0.020 DECAYS:          17000 BUFFER STATUS:  14.50 %
+TIME [SEC]:          0.020 DECAYS:          17500 BUFFER STATUS:  19.09 %
+ END OF FRAME:           1
+
+ HITS ANALYSIS...
+ NBUFF =      1431967
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS         303630
+
+->             SINGLES:         250182
+          SINGLES RATE: 12509117.10 SINGLES/SEC
+            EFFICIENCY:                   41.20 %
+  TRIGGERS   SING/TRIG:         250184        1.00
+   COINCIDENCE SINGLES:          14696
+           ENERGY LOST:          84358 --      574.02 %
+               PILE-UP:           1901 --       12.94 %
+                GAMMAS:              1 --        0.01 %
+
+->        COINCIDENCES:            845
+     COINCIDENCIE RATE:    42250.06 COINC/SEC
+            EFFICIENCY:                    0.28 %
+                 TRUES:            237 --       28.05 %
+               RANDOMS:            243 --       28.76 %
+               SCATTER:             59 --        6.98 %
+               PILE-UP:             69 --        8.17 %
+            SELF-COINC:            237 --       28.05 %
+                   NEC:        5210.49
+
+            COINC/SING:   0.0034
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  1.99999726678207167E-002
+ FRAME:           1  FRAME TIME [SEC]=  2.00000786855439386E-002
+ WRITING log.dat FILE
+ WRITING OUTPUT FILES IN fanT_Ga68/
+ WRITING FILE histo_row.dat
+ WRITING FILE histo_row_row.dat
+ WRITING FILE histo_bodyscatt.dat
+ WRITING FILE histo_scatter.dat
+ WRITING FILE image.raw
+ fanT_Ga68/image_decay.raw                                                                                                                                                                                                                                               220         220          31
+         220         220          31
+ fanT_Ga68/image_decay.raw                                                                                                                                                                                                                                      
+ Opening.. fanT_Ga68/image_decay.raw                                                                           
+
+         220         220          31
+ fanT_Ga68/image_emiss.raw                                                                                                                                                                                                                                      
+ Opening.. fanT_Ga68/image_emiss.raw                                                                           
+
+         220         220          31
+ fanT_Ga68/image_detec.raw                                                                                                                                                                                                                                      
+ Opening.. fanT_Ga68/image_detec.raw                                                                           
+
+         220         220          31
+ ANALYSIS COMPLETED.
+
+
+
+ TOTAL SIMULATION TIME:
+                 0  DAYS
+                 0  HOURS
+                33  MINUTES
+         37.563238143920898       SECONDS
+
+ ---------------------------------------------
+ |            END OF SIMULATION              |
+ ---------------------------------------------

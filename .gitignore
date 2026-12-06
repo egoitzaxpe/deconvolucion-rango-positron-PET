@@ -1,0 +1,9 @@
+# salidas grandes de PeneloPET
+*.raw
+*.dat
+annihilation*
+# Python / LaTeX
+__pycache__/
+*.aux
+*.log
+*.out

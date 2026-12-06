@@ -1,0 +1,249 @@
+
+ ------------------------------------------------------------------
+ PPPPP   EEEEEE  N    N  EEEEEE L      OOOOOO PPPPP  EEEEEE TTTTTTT
+ P    P  E       NN   N  E      L      0    0 P    P E         T   
+ P    P  E       N N  N  E      L      0    0 P    P E         T   
+ PPPPP   EEEE    N  N N  EEEEE  L      0    0 PPPPP  EEEEE     T   
+ P       E       N   NN  E      L      0    0 P      E         T   
+ P       EEEEEE  N    N  EEEEEE LLLLLL 000000 P      EEEEEE    T   
+ ------------------------------------------------------------------
+                    VERSION 3.0
+ ------------------------------------------------------------------
+
+ WORKING DIRECTORY: psfT2_Ga68/
+
+ --> GENERAL SIMULATION PARAMETERS. READING main.inp FILE...
+
+                           RANDOM SEEDS:     12345      54321
+                  REAL TIME TO SIMULATE:     0.01 SEC
+                        FRAME & TIME [SEC]:   1     0.01
+                        READ ALIGNMENTS:F
+                READ COINCIDENCE MATRIX:F
+                     READ MODULE MATRIX:F
+         MAXIMUM NUMBER OF INTERACTIONS: 1000
+                         POSITRON RANGE:T
+                      NON-COLLINERARITY:T
+                 START ANGULAR POSITION:     0.00
+                   END ANGULAR POSITION:     0.00
+    NUMBER OF SCANNER ANGULAR POSITIONS:      1
+                         TIME PER CYCLE:     1.00
+          SECONDARY PARTICLE SIMULATION:T
+ Warning! Positron range option has been turned off
+ to avoid taking it twice into account as you are
+ simulating secondary particle
+               RANGE PROFILE SIMULATION:F
+                          ENERGY WINDOW:  425000.00 -   650000.00 eV
+                COINCIDENCE TIME WINDOW:     4.50 ns
+                              DEAD_TIME:     0.10 ns
+                       INTEGRATION TIME:    80.00 ns
+                              DEAD_TIME:     0.10 ns
+                    WRITE BUFFER OUTPUT:F
+              WRITE LIST SINGLES OUTPUT:F
+         WRITE LIST COINCIDENCES OUTPUT:F
+                            WRITE IMAGE:T
+                              X Y Z VOXELS:  201  201  201
+                  TRANSAXIAL AND AXIAL FOV:     4.02     4.02  CM
+                           WRITE POINTS:F
+                         VERBOSE OPTION:T
+              GET RID MULTICOINCIDENCES:T
+
+ --> SCANNER PARATEMERS (file=scanner.inp)...
+
+                        DETECTOR NUMBER:    6
+       DETECTORS IN COINCIDENCE BY RING:    3
+                                    FROM    2  TO    4
+               DETECTOR ANGLE [DEGREES]:    60.00
+                            RING NUMBER:    2
+                          RING GAP [cm]:     0.62
+                        CRYSTAL COLUMNS:   13
+                           CRYSTAL ROWS:   13
+                           LAYER NUMBER:    2
+                                  LAYER: 0
+                                  MATERIAL:   13
+                               LENGTH [cm]:     0.70
+              ENERGY RESOLUTION AT 511 KEV:18.00 %
+                            RISE TIME [ns]:     1.00
+                            FALL TIME [ns]:    40.00
+                         TIMING RESOLUTION:     0.01 NS
+                                  LAYER: 1
+                                  MATERIAL:    6
+                               LENGTH [cm]:     0.80
+              ENERGY RESOLUTION AT 511 KEV:33.00 %
+                            RISE TIME [ns]:    10.00
+                            FALL TIME [ns]:    60.00
+                         TIMING RESOLUTION:     0.01 NS
+                  TRANSAXIAL PITCH [cm]:     0.15
+                       AXIAL PITCH [cm]:     0.15
+               REFLECTOR THICKNESS [cm]:     0.01
+                    DETECTOR RADIO [cm]:     2.00
+                AXIAL FIEL OF VIEW [cm]:     4.65
+           TOTAL NUMBER OF LORS BY RING:   1028196
+                   TOTAL NUMBER OF LORS:   4112784
+ !
+                       NUMBER OF MATERIALS:            3
+
+ --> MATERIAL DEFINITION...
+
+                             MATERIAL FILE:../mat/lyso_0.9.mat 
+                             MATERIAL FILE:../mat/gso.mat      
+                             MATERIAL FILE:../mat/water.mat    
+
+
+ --> READING FILE WITH SOURCE PARAMETERS(source.inp)...
+
+                     READ SOURCE NUMBER:    1
+                                      TYPE:  P
+          CONCENTRATION UNITS FOR ACTIVITY:F
+                             SOURCE VOLUME:     0.00          CC
+                                  ACTIVITY:    1000000.00 BECQUERELS
+                                   ISOTOPE:    6
+               MATERIAL CONTAINING ISOTOPE:    1
+                                  X CENTER:     0.00 centimeters
+                                  Y CENTER:     0.00 centimeters
+                                  Z CENTER:     0.00 centimeters
+                           PHI INCLINATION:     0.00       [DEG]
+                         THETA INCLINATION:     0.00       [DEG]
+                             DIRECTION PHI:     0.00 [DEG]
+                           DIRECTION THETA:     0.00 [DEG]
+                             INITIAL THETA:     0.00 [DEG]
+                               FINAL THETA:   180.00 [DEG]
+                            TOTAL ACTIVITY:    1000000.00 BECQUERELS
+ -------------- NSOURCES =            1
+ SOURCE FILE HAS BEEN READ
+
+ --> ISOTOPE DEFINITION. READING FILE isotope.inp...
+
+ READING INFORMATION FOR ISOTOPE:           6
+                          ATOMIC MASS Z:   31
+                           ISOTOPE NAME:Ga68   
+                      LIST OF PARTICLES:
+                                   CASCADE:    1
+                                      TYPE:   B+
+                    INITIAL OR MEAN ENERGY:1899100.00000 eV
+                   FRACTION(CASCADE/TOTAL):      0.87900      0.87900
+                                   CASCADE:    2
+                                      TYPE:   B+
+                    INITIAL OR MEAN ENERGY: 821800.00000 eV
+                   FRACTION(CASCADE/TOTAL):      0.01200      0.01200
+                                      TYPE:   G 
+                    INITIAL OR MEAN ENERGY:1077300.00000 eV
+                   FRACTION(CASCADE/TOTAL):      0.01200      0.01200
+                                   CASCADE:    3
+                                   CASCADE:    4
+                                      TYPE:   G 
+                    INITIAL OR MEAN ENERGY:1077300.00000 eV
+                   FRACTION(CASCADE/TOTAL):      0.01800      0.01800
+
+ THE MAXIMUM ENERGY IS:   2917431.0000000000       eV
+
+ --> CREATING PENELOPE CROSS SECTION DATABASE... 
+ C_ALLOW =            0
+ IFORB =            0
+ IENERGY(NISOT,IN),NISOT,IN   1899100.0000000000                1           1
+ C_ALLOW =            0
+ IFORB =            0
+ IENERGY(NISOT,IN),NISOT,IN   821800.00000000000                1           2
+ NUMBER OF BETA SPECTRA:           2
+
+ ---------------------------------------------
+ |            START SIMULATION               |
+ ---------------------------------------------
+
+ANGLE:     0.00 DEG
+
+TIME [SEC]:          0.001 DECAYS:            500 BUFFER STATUS:   4.58 %
+TIME [SEC]:          0.001 DECAYS:           1000 BUFFER STATUS:   9.09 %
+TIME [SEC]:          0.002 DECAYS:           1500 BUFFER STATUS:  13.62 %
+TIME [SEC]:          0.002 DECAYS:           2000 BUFFER STATUS:  17.74 %
+TIME [SEC]:          0.003 DECAYS:           2500 BUFFER STATUS:  22.38 %
+TIME [SEC]:          0.003 DECAYS:           3000 BUFFER STATUS:  27.17 %
+TIME [SEC]:          0.004 DECAYS:           3500 BUFFER STATUS:  31.67 %
+TIME [SEC]:          0.004 DECAYS:           4000 BUFFER STATUS:  36.18 %
+TIME [SEC]:          0.004 DECAYS:           4500 BUFFER STATUS:  40.79 %
+TIME [SEC]:          0.005 DECAYS:           5000 BUFFER STATUS:  45.21 %
+TIME [SEC]:          0.005 DECAYS:           5500 BUFFER STATUS:  49.53 %
+TIME [SEC]:          0.006 DECAYS:           6000 BUFFER STATUS:  54.10 %
+TIME [SEC]:          0.006 DECAYS:           6500 BUFFER STATUS:  58.71 %
+TIME [SEC]:          0.007 DECAYS:           7000 BUFFER STATUS:  63.41 %
+TIME [SEC]:          0.007 DECAYS:           7500 BUFFER STATUS:  68.39 %
+TIME [SEC]:          0.008 DECAYS:           8000 BUFFER STATUS:  73.00 %
+TIME [SEC]:          0.008 DECAYS:           8500 BUFFER STATUS:  77.45 %
+TIME [SEC]:          0.009 DECAYS:           9000 BUFFER STATUS:  81.89 %
+TIME [SEC]:          0.009 DECAYS:           9500 BUFFER STATUS:  86.62 %
+TIME [SEC]:          0.010 DECAYS:          10000 BUFFER STATUS:  91.45 %
+ END OF FRAME:           1
+
+ HITS ANALYSIS...
+ NBUFF =      4613629
+ ANALIZED EVENTS:      500000
+ ANALIZED EVENTS:     1000000
+ ANALIZED EVENTS:     1500000
+ ANALIZED EVENTS:     2000000
+ ANALIZED EVENTS:     2500000
+ ANALIZED EVENTS:     3000000
+ ANALIZED EVENTS:     3500000
+ ANALIZED EVENTS:     4000000
+ ANALIZED EVENTS:     4500000
+
+ -_-_-_-_-_-_-_-_- RESULTS -_-_-_-_-_-_-_-_-_-
+ _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+
+NUMBER OF DECAY PROCESS          10088
+
+->             SINGLES:           6858
+          SINGLES RATE:   685863.86 SINGLES/SEC
+            EFFICIENCY:                   33.99 %
+  TRIGGERS   SING/TRIG:           6858        1.00
+   COINCIDENCE SINGLES:            458
+           ENERGY LOST:           2649 --      578.38 %
+               PILE-UP:              1 --        0.22 %
+                GAMMAS:              0 --        0.00 %
+
+->        COINCIDENCES:             20
+     COINCIDENCIE RATE:     2000.19 COINC/SEC
+            EFFICIENCY:                    0.20 %
+                 TRUES:              7 --       35.00 %
+               RANDOMS:              1 --        5.00 %
+               SCATTER:              3 --       15.00 %
+               PILE-UP:              0 --        0.00 %
+            SELF-COINC:              9 --       45.00 %
+                   NEC:         445.50
+
+            COINC/SING:   0.0029
+
+ REALISTIC TIME FOR THE ADQUISITION [SEC]:  9.99906894946482605E-003
+ FRAME:           1  FRAME TIME [SEC]=  1.00002910474898798E-002
+ WRITING log.dat FILE
+ WRITING OUTPUT FILES IN psfT2_Ga68/
+ WRITING FILE histo_row.dat
+ WRITING FILE histo_row_row.dat
+ WRITING FILE histo_bodyscatt.dat
+ WRITING FILE histo_scatter.dat
+ WRITING FILE image.raw
+ psfT2_Ga68/image_decay.raw                                                                                                                                                                                                                                              201         201         201
+         201         201         201
+ psfT2_Ga68/image_decay.raw                                                                                                                                                                                                                                     
+ Opening.. psfT2_Ga68/image_decay.raw                                                                          
+
+         201         201         201
+ psfT2_Ga68/image_emiss.raw                                                                                                                                                                                                                                     
+ Opening.. psfT2_Ga68/image_emiss.raw                                                                          
+
+         201         201         201
+ psfT2_Ga68/image_detec.raw                                                                                                                                                                                                                                     
+ Opening.. psfT2_Ga68/image_detec.raw                                                                          
+
+         201         201         201
+ ANALYSIS COMPLETED.
+
+
+
+ TOTAL SIMULATION TIME:
+                 0  DAYS
+                 0  HOURS
+                 0  MINUTES
+         48.670840740203857       SECONDS
+
+ ---------------------------------------------
+ |            END OF SIMULATION              |
+ ---------------------------------------------

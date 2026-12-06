@@ -1,0 +1,18 @@
+Fotones prompt/des: 0.1185 (delta PSF=0.06236220347675969); con totales del maniquí saldría 0.0647 -> aniquilaciones fuera de la rejilla: 3.02 %
+fan_Ga68: 15160005 desintegraciones, emis/des=1.847, B+=0.8910 -> fotones prompt/des=0.119
+Losa |z|<=5.0 mm: 11 cortes, 5.560e+06 desintegraciones, 4.950e+06 aniquilaciones
+Orientación detectada: 'id' (correlación 0.999; siguiente 0.814)
+Ruido de bajas cuentas: 2.0e+06 cuentas en el corte
+Wiener: K óptimo = 3.16e-03
+RL: mínimo RMSE en k = 212
+
+Imagen                       STD     RC1     RC2     RC3     RC4     RC5 SORagua SORaire    CNR3    RMSE    PSNR    SSIM
+Ideal                      0.000   1.000   1.000   1.000   1.000   1.000   0.000   0.000     nan   0.000 132.041   1.000
+Verdad MC (desint.)        5.396   1.001   1.002   0.995   1.000   1.002   0.000   0.000  55.244   0.064  35.963   0.861
+Medida (aniq.)            10.350   0.309   0.415   0.539   0.643   0.714  36.798  37.573  11.166   0.530  17.560   0.466
+Wiener K=3.2e-03          11.432   0.441   0.754   1.013   1.120   1.084  -8.461  -8.772  26.714   0.315  22.080   0.654
+RL k=20                    3.644   0.338   0.521   0.785   1.018   1.148  10.218  10.849  58.742   0.371  20.657   0.755
+RL k=212 (óptimo)         10.789   0.470   0.895   1.216   1.246   1.112   0.843   0.959  35.830   0.309  22.251   0.720
+
+Validación del modelo LSI (aniq. PeneloPET frente a verdad MC * aPSF): sesgo +0.01 %, RMS de la diferencia en bloques de 0.8 mm 1.56 % (ruido de Poisson esperado ~2.06 %)
+Figura: fantoma_Ga68_det1.5_2e06.png   Métricas: metricas_Ga68_det1.5_2e06.csv   Datos: fantoma_Ga68_det1.5_2e06.npz
