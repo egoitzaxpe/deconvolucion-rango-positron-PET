@@ -1,6 +1,6 @@
 # Deconvolución del rango del positrón en PET con kernels Monte Carlo (PeneloPET): Wiener frente a Richardson-Lucy
 
-**Egoitz Axpe** · Procesado de Señales · Máster en Física Biomédica · Universidad Complutense de Madrid (2026)
+**Egoitz Axpe** · Procesado de Señales · Máster en Física Biomédica · Universidad Complutense de Madrid
 
 📄 **Póster:** [`poster/3_Egoitz_Axpe.pdf`](poster/3_Egoitz_Axpe.pdf)
 
