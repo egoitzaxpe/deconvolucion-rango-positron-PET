@@ -1,6 +1,6 @@
 # Deconvolución del rango del positrón en PET con kernels Monte Carlo (PeneloPET): Wiener frente a Richardson-Lucy
 
-**Egoitz Axpe** · Procesado de Señales · Máster Universitario en Física Biomédica · Universidad Complutense de Madrid (2026)
+**Egoitz Axpe** · Procesado de Señales · Máster en Física Biomédica · Universidad Complutense de Madrid (2026)
 
 📄 **Póster:** [`poster/3_Egoitz_Axpe.pdf`](poster/3_Egoitz_Axpe.pdf)
 
@@ -15,7 +15,7 @@ Antes de aniquilarse, el positrón recorre en agua un rango medio de 0.5 mm (¹�
 1. **Kernel del rango.** Con el simulador Monte Carlo **PeneloPET** se calcula la «mancha» que deja una fuente puntual en agua (Fig. 1).
 2. **Validación.** En medio homogéneo, la imagen de PeneloPET coincide, salvo ruido, con la verdad convolucionada con ese kernel. Es decir, se cumple el modelo lineal e invariante (LSI).
 3. **Deconvolución.** En un maniquí tipo NEMA NU4 de ⁶⁸Ga, con detector gaussiano de 1.5 mm y 2·10⁶ cuentas, se corrige la imagen con **Wiener** y con **Richardson-Lucy** (RL ≡ MLEM en espacio imagen).
-4. **Límite del modelo.** Con transporte completo, los positrones cruzan el aire, así que el kernel de agua deja de ser válido cerca de las interfaces (Fig. 4).
+4. **Límite del modelo.** Con transporte completo, los positrones cruzan el aire, así que el kernel de agua deja de ser válido cerca de las interfases (Fig. 4).
 
 | ⁶⁸Ga (detector 1.5 mm, 2·10⁶ cuentas) | SSIM | RMSE | RC 3 mm | SOR aire (%) | %STD |
 |---|---|---|---|---|---|
