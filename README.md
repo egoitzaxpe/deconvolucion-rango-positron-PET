@@ -31,7 +31,7 @@ Valores ideales: SSIM = 1, RMSE = 0, RC = 1, SOR = 0. K y k se eligen por el mí
 ## Estructura
 
 ```
-├── poster/                 Póster (PDF y fuente LaTeX/tikzposter) con sus figuras
+├── poster/                 Póster (PDF) con sus figuras
 ├── figuras/                Figuras del póster en PDF vectorial (Fig. 1–4)
 ├── simulacion/
 │   ├── entradas/           Ficheros de entrada de PeneloPET (*.inp) de cada simulación
