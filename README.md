@@ -104,6 +104,3 @@ Maniquí 2D simulado, sin reconstrucción tomográfica (imagen de aniquilaciones
 4. M. Conti, L. Eriksson, «Physics of pure and non-pure positron emitters for PET», *EJNMMI Phys.* 3, 8 (2016).
 5. NEMA NU 4-2008; A. Constantinescu, R. Mukherjee, *Phys. Med. Biol.* 54, 2885 (2009).
 
-## Licencia
-
-Código bajo licencia MIT (ver `LICENSE`). Figuras, póster y datos: CC BY 4.0.
